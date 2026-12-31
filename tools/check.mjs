@@ -237,7 +237,7 @@ const listPage = /^(work\/a2p-10dlc-approvals\/index\.(html|md)|llms-full\.txt)$
 for (const f of files) if (/\.(html|md|txt|json|vtt)$/.test(f) && !listPage.test(f)) { const s = readFileSync(join(out, f), 'utf8'); for (const name of data.clients.names) { const short = name.replace(/,? (LLC|Inc\.?)( \(.*\))?$/, ''); if (s.includes(short)) bad(f, `names a client outside the approvals list: ${short}`); } }
 
 // Files that must be there
-for (const f of [`${RESUME_FILE}.pdf`, `${RESUME_FILE}.docx`, `${RESUME_FILE}.txt`, 'resume.json', 'ali-hassan.vcf', 'robots.txt', 'llms.txt', 'llms-full.txt', 'site.webmanifest', '404.html', '.well-known/security.txt', ...(canonical ? ['sitemap.xml', 'feed.json'] : [])]) if (!files.has(f)) bad(f, 'is missing');
+for (const f of [`${RESUME_FILE}.pdf`, `${RESUME_FILE}.docx`, `${RESUME_FILE}.txt`, 'resume.json', 'ali-hassan.vcf', 'robots.txt', 'llms.txt', 'llms-full.txt', 'site.webmanifest', 'favicon.ico', '404.html', '.well-known/security.txt', ...(canonical ? ['sitemap.xml', 'feed.json'] : [])]) if (!files.has(f)) bad(f, 'is missing');
 const pdf = files.has(`${RESUME_FILE}.pdf`) ? readFileSync(join(out, `${RESUME_FILE}.pdf`)) : null;
 if (pdf) { const n = pdf.toString('latin1').match(/\/Type\s*\/Page\b/g)?.length ?? 0; if (n !== 1) bad(`${RESUME_FILE}.pdf`, `has ${n} pages. It must be one.`); }
 // A mistake in the content can stop this comparison. Then the mistake is already on the list.

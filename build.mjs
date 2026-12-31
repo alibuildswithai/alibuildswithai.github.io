@@ -33,6 +33,8 @@ const hash = (v, n = 8) => createHash('sha256').update(v).digest('hex').slice(0,
 const write = (file, content) => { mkdirSync(dirname(file), { recursive: true }); writeFileSync(file, content); };
 /** Writes only when something changed, so generated files don't show up as edits. */
 const writeIfNew = (file, content) => { if (!existsSync(file) || !readFileSync(file).equals(Buffer.from(content))) write(file, content); };
+/** The old icon format, with one PNG inside. Software that doesn't read the page asks for /favicon.ico. */
+const icoFrom = (png, size) => { const h = Buffer.alloc(22); h[2] = h[4] = h[10] = 1; h[6] = h[7] = size; h[12] = 32; h.writeUInt32LE(png.length, 14); h[18] = 22; return Buffer.concat([h, png]); };
 
 /* ---------- Styles and scripts ---------- */
 
@@ -161,6 +163,7 @@ export function build({ mode = 'deploy', out = join(root, 'docs'), siteUrl = '' 
   if (siteUrl) { write(join(out, 'sitemap.xml'), machine.sitemap(homeCtx, pages)); write(join(out, 'feed.json'), machine.feed(homeCtx)); }
   if (mode === 'deploy') {
     write(join(out, '.nojekyll'), '');
+    if (existsSync(gen('icon-48.png'))) write(join(out, 'favicon.ico'), icoFrom(readFileSync(gen('icon-48.png')), 48));
     // GitHub Pages keeps an own domain in this file. A github.io address doesn't need it.
     const host = siteUrl && new URL(siteUrl).hostname;
     if (host && !host.endsWith('.github.io')) write(join(out, 'CNAME'), `${host}\n`);

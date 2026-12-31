@@ -6,3 +6,4 @@ Newest first. The date of the first entry is shown in the site's footer and give
 
 - First version of the site: 22 case studies, 117 skills with levels and proof, 17 certificates, 14 recommendations, a video testimonial, a narrated demo, 6 role pages, a job match tool and a one-page resume in five formats.
 - Online at https://alibuildswithai.github.io/
+- An icon file for software that doesn't read the pages, such as link previews and feed readers.
