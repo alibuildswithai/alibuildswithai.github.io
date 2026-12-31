@@ -176,6 +176,9 @@
       v.play();
       v.scrollIntoView({ block: 'nearest' });
     });
+    // ?t=71 in the address starts the video at that second. Google links to the chapters this way.
+    const from = Number(new URLSearchParams(location.search).get('t'));
+    if (from > 0) { v.currentTime = from; v.scrollIntoView({ block: 'center' }); }
     v.addEventListener('timeupdate', () => { const t = v.currentTime; lines.forEach((b) => b.parentElement.classList.toggle('on', t >= b.dataset.seek && t < b.dataset.end)); });
     const own = () => {
       if (v.dataset.own) return;

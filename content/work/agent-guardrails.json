@@ -5,6 +5,7 @@
   "card": "A text agent was inventing arrival times for emergency customers. Reading nine calls and the full text history showed why.",
   "lead": "A US septic service company used a voice agent and a text agent for enquiries, including emergencies. The text agent had started to promise things it couldn't know, such as when a truck would arrive. I worked on finding out why and rewriting the rules.",
   "date": "2026-08",
+  "published": "2026-12-31",
   "period": "2026",
   "client": "US septic service company",
   "part": "I worked on it with the Skye AI team",

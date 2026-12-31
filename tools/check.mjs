@@ -50,9 +50,10 @@ const wordForWord = (q, where) => {
 
 for (const w of data.work) {
   const at = `content/work/${w.slug}.json`;
-  need(w, ['slug', 'title', 'short', 'card', 'lead', 'date', 'topics', 'skills', 'art', 'sections', 'seo'], at);
+  need(w, ['slug', 'title', 'short', 'card', 'lead', 'date', 'published', 'topics', 'skills', 'art', 'sections', 'seo'], at);
   if (!existsSync(join(root, at))) bad(at, 'the file name and the slug must be the same');
   if (!isMonth(w.date) && !isDay(w.date)) bad(at, 'date must look like 2027-01');
+  if (w.published && !isDay(w.published)) bad(at, 'published must be the day it goes online here, like 2027-01-31');
   known(data.skillBy, w.skills, at, 'skill'); known(data.roleBy, w.roles, at, 'role'); known(data.workBy, w.related, at, 'case study');
   (w.quotes ?? []).forEach((q) => wordForWord(q, at));
 }
@@ -104,6 +105,7 @@ for (const n of data.numbers) need(n, ['id', 'n', 'text', 'short', 'source', 'hr
 for (const v of data.videos) {
   const at = `videos.json, ${v.id}`;
   need(v, ['id', 'title', 'file', 'poster', 'width', 'height', 'seconds', 'uploaded'], at);
+  if (v.uploaded && !isDay(v.uploaded)) bad(at, 'uploaded must be the day it goes online here, like 2027-01-31');
   for (const f of [`video/${v.file}`, `video/${v.file?.replace(/\.mp4$/, '')}.en.vtt`, `img/${v.poster}`]) if (!existsSync(join(root, 'assets', f))) bad(at, `assets/${f} is missing`);
 }
 // The parts of a case study: drawings, charts, pictures and videos
@@ -220,7 +222,12 @@ for (const [f, { doc, tags, visible }] of pages) {
   for (const [, tag, attrs, inner] of doc.matchAll(/<(a|button)\b([^>]*)>([\s\S]*?)<\/\1>/g)) {
     if (!/aria-label="[^"]+"/.test(attrs) && !inner.replace(/<svg[\s\S]*?<\/svg>/g, '').replace(/<img[^>]*alt="([^"]*)"[^>]*>/g, '$1').replace(/<[^>]+>/g, '').trim()) bad(f, `a ${tag === 'a' ? 'link' : 'button'} has no name: ${attrs.slice(0, 80)}`);
   }
-  for (const [, json] of doc.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) try { JSON.parse(json); } catch { bad(f, 'the data for search engines is broken'); }
+  for (const [, json] of doc.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
+    let parts = [];
+    try { parts = JSON.parse(json)['@graph'] ?? []; } catch { bad(f, 'the data for search engines is broken'); }
+    // Google reports these when they come without a time and a time zone
+    for (const x of parts) if (x['@type'] !== 'ScholarlyArticle') for (const k of ['datePublished', 'dateModified', 'uploadDate']) if (x[k] && !/^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d[+-]\d\d:\d\d$/.test(x[k])) bad(f, `gives search engines a date without its time and time zone: ${k} ${x[k]}`);
+  }
 
   const slip = /\[object |\bundefined\b|\bNaN\b|\*\*|\]\(\/|\]\(https/.exec(visible);
   if (slip) bad(f, `shows a mistake: "${visible.slice(Math.max(0, slip.index - 40), slip.index + 40).replace(/\s+/g, ' ')}"`);

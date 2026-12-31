@@ -6,6 +6,7 @@
   "lead": "An AI agent answered after-hours calls for a US service business and texted a summary to the team. Some summaries never arrived, and no system reported a problem. I worked on finding the cause, then on an audit of everything around it.",
   "featured": 6,
   "date": "2026-08",
+  "published": "2026-12-31",
   "period": "August 2026",
   "client": "US service business",
   "part": "I worked on it with the Skye AI team",

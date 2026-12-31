@@ -41,6 +41,9 @@ export function fmtDate(iso, long = false) {
 /** "Sep 2025 to Present" */
 export const fmtRange = (from, to) => [fmtDate(from), to === 'present' ? 'Present' : fmtDate(to)].filter(Boolean).join(' to ');
 
+/** The start of a day in a time zone, the way search engines want a date: "2026-12-31T00:00:00+05:00". */
+export const dayStart = (day, timeZone) => `${day}T00:00:00${new Intl.DateTimeFormat('en-US', { timeZone, timeZoneName: 'longOffset' }).formatToParts(new Date(`${day}T00:00:00Z`)).find((x) => x.type === 'timeZoneName').value.slice(3) || '+00:00'}`;
+
 export const timeTag = (iso, long) => html`<time datetime="${iso}">${fmtDate(iso, long)}</time>`;
 
 export const fmtNum = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ',');

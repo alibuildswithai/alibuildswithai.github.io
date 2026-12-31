@@ -163,7 +163,8 @@ Good quotes can also go on a case study (`quotes`) or a role page (`quote`). The
 | `card` | One or two sentences for the card. |
 | `lead` | The whole story in two or three sentences: the problem, his part, the result. |
 | `featured` | 1 is the big story on the home page, 2 to 7 are the six cards. Leave it out for the others. |
-| `date`, `period` | `2027-02` for sorting, and the words people read. |
+| `date`, `period` | When the work happened: `2027-02` for sorting, and the words people read. |
+| `published` | The day it goes online here, such as `2027-02-14`, for search engines. It never changes after that. |
 | `client`, `part`, `state` | The industry, his role ("I built this", "I worked on it with the Skye AI team"), and the status ("Live", "Delivered", "Design"). |
 | `metrics` | Two or three real numbers: `n` and `t`. |
 | `topics` | For the filters: `ai-agents`, `crm`, `twilio`, `python`, `marketing`, `sales`, `integrations`, `security`, `research`. |
@@ -206,7 +207,7 @@ The file goes to `assets/img/` as WebP, without camera data. Numbers can be pixe
 
 ### A video
 
-Put three files in place: the video in `assets/video/` as MP4 (H.264, up to 1280 pixels wide, under 25 MB), its captions next to it with the same name ending in `.en.vtt`, and a still picture in `assets/img/` with the same shape. Add an entry to `content/videos.json`, then set `video` to its id in the case study. Longer recordings are better as a link.
+Put three files in place: the video in `assets/video/` as MP4 (H.264, up to 1280 pixels wide, under 25 MB), its captions next to it with the same name ending in `.en.vtt`, and a still picture in `assets/img/` with the same shape. Add an entry to `content/videos.json`, then set `video` to its id in the case study. Longer recordings are better as a link. To send someone to one moment in a video, add the second to the address: `/work/ai-sales-system/?t=71`.
 
 ### A new kind of role
 

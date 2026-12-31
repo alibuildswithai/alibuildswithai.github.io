@@ -1,5 +1,5 @@
 {
-  "_help": "Every video on the site. file is in assets/video, with captions next to it (same name, ending in .en.vtt). poster is a picture in assets/img with the same shape as the video. chapters: at = the second it starts, t = its name. To put a video on a case study, set \"video\" to the id in that case study's file. Watch it to the end first: no customer names, phone numbers, emails or tokens may show.",
+  "_help": "Every video on the site. file is in assets/video, with captions next to it (same name, ending in .en.vtt). poster is a picture in assets/img with the same shape as the video. uploaded is the day it goes online here, for search engines. chapters: at = the second it starts, t = its name. To put a video on a case study, set \"video\" to the id in that case study's file. Watch it to the end first: no customer names, phone numbers, emails or tokens may show.",
   "items": [
     {
       "id": "demo",
@@ -28,7 +28,7 @@
       "width": 960,
       "height": 640,
       "seconds": 125,
-      "uploaded": "2026-09-29"
+      "uploaded": "2026-12-31"
     }
   ]
 }

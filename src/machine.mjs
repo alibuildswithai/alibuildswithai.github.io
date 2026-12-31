@@ -1,5 +1,8 @@
 // Everything made for machines: structured data, plain text copies, sitemap, llms.txt, contact card.
-import { fmtDate, plain, unesc } from './lib.mjs';
+import { dayStart, fmtDate, plain, unesc } from './lib.mjs';
+
+/** A day with its time and time zone. Google reports dates that come without them. */
+const since = (data, day) => dayStart(day, data.profile.location.timeZone);
 
 /* ---------- Structured data (schema.org) ---------- */
 
@@ -30,7 +33,7 @@ export function schemaFor(ctx, page) {
   const pageNode = {
     '@type': isProfile ? 'ProfilePage' : page.path === '/contact/' ? 'ContactPage' : page.path === '/work/' || page.path === '/certifications/' ? 'CollectionPage' : 'WebPage',
     '@id': `${url}#page`, ...(url && { url }), name: page.ogTitle ?? page.title, description: page.description, inLanguage: 'en', isPartOf: { '@id': site }, about: { '@id': me },
-    dateModified: data.updated, ...(isProfile && { mainEntity: { '@id': me } }),
+    dateModified: since(data, data.updated), ...(isProfile && { mainEntity: { '@id': me } }),
   };
   const graph = [person, { '@type': 'WebSite', '@id': site, ...(home && { url: home }), name: data.config.siteName, inLanguage: 'en', author: { '@id': me } }, pageNode];
 
@@ -42,15 +45,15 @@ export function schemaFor(ctx, page) {
   const film = (id, description) => {
     const v = data.videoBy.get(id), base = v.file.replace('.mp4', '');
     return {
-      '@type': 'VideoObject', name: v.title, description, uploadDate: v.uploaded, duration: `PT${Math.floor(v.seconds / 60)}M${Math.round(v.seconds % 60)}S`, inLanguage: 'en',
+      '@type': 'VideoObject', name: v.title, description, uploadDate: since(data, v.uploaded), duration: `PT${Math.floor(v.seconds / 60)}M${Math.round(v.seconds % 60)}S`, inLanguage: 'en',
       contentUrl: file(`/assets/video/${v.file}`), thumbnailUrl: file(`/assets/img/${v.poster}`), transcript: data.captions(`${base}.en.vtt`).map((c) => c.text).join(' '),
-      ...(v.chapters && { hasPart: v.chapters.map((c, i) => ({ '@type': 'Clip', name: c.t, startOffset: Math.floor(c.at), endOffset: Math.floor(v.chapters[i + 1]?.at ?? v.seconds), url: `${url}#video` })) }),
+      ...(v.chapters && { hasPart: v.chapters.map((c, i) => ({ '@type': 'Clip', name: c.t, startOffset: Math.floor(c.at), endOffset: Math.floor(v.chapters[i + 1]?.at ?? v.seconds), url: `${url}?t=${Math.floor(c.at)}` })) }),
     };
   };
   if (page.work) {
     const w = page.work;
     const cite = w.sections.flatMap((s) => s.blocks).find((b) => b.cite)?.cite;
-    graph.push({ '@type': 'Article', '@id': `${url}#article`, headline: w.title, description: w.seo.description, author: { '@id': me }, datePublished: w.date, dateModified: data.updated, mainEntityOfPage: { '@id': `${url}#page` }, image: file(`/assets/generated/og/work-${w.slug}.jpg`), keywords: w.skills.map((s) => data.skillBy.get(s).name).join(', '), articleBody: plain([w.lead, ...w.sections.flatMap((s) => [s.h, ...s.blocks.map((b) => b.p ?? (b.list ? b.list.join(' ') : ''))])].filter(Boolean).join(' ')) });
+    graph.push({ '@type': 'Article', '@id': `${url}#article`, headline: w.title, description: w.seo.description, author: { '@id': me }, datePublished: since(data, w.published), dateModified: since(data, data.updated), temporalCoverage: w.date, mainEntityOfPage: { '@id': `${url}#page` }, image: file(`/assets/generated/og/work-${w.slug}.jpg`), keywords: w.skills.map((s) => data.skillBy.get(s).name).join(', '), articleBody: plain([w.lead, ...w.sections.flatMap((s) => [s.h, ...s.blocks.map((b) => b.p ?? (b.list ? b.list.join(' ') : ''))])].filter(Boolean).join(' ')) });
     if (cite) graph.push({ '@type': 'ScholarlyArticle', name: cite.title, headline: cite.title, datePublished: cite.date, isPartOf: { '@type': 'Periodical', name: cite.venue.split(',')[0] }, sameAs: cite.href, author: cite.authors.split(/, | and /).map((n) => ({ '@type': 'Person', name: n })) });
     if (w.video) graph.push(film(w.video, w.card));
   }
@@ -163,7 +166,7 @@ export function feed(ctx) {
   const { data } = ctx, p = data.profile;
   return JSON.stringify({
     version: 'https://jsonfeed.org/version/1.1', title: `${data.config.siteName}: case studies`, home_page_url: ctx.abs('/'), feed_url: ctx.abs('/feed.json'), language: 'en', authors: [{ name: p.name, url: ctx.abs('/about/') }],
-    items: [...data.work].sort((a, b) => b.date.localeCompare(a.date)).map((w) => ({ id: ctx.abs(`/work/${w.slug}/`), url: ctx.abs(`/work/${w.slug}/`), title: w.title, summary: w.card, content_text: plain(w.lead), date_published: `${w.date.length === 7 ? `${w.date}-01` : w.date}T00:00:00Z`, tags: w.topics })),
+    items: [...data.work].sort((a, b) => (b.published + b.date).localeCompare(a.published + a.date)).map((w) => ({ id: ctx.abs(`/work/${w.slug}/`), url: ctx.abs(`/work/${w.slug}/`), title: w.title, summary: w.card, content_text: plain(w.lead), date_published: since(data, w.published), tags: w.topics })),
   }, null, 1);
 }
 

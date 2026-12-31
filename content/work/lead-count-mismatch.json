@@ -5,6 +5,7 @@
   "card": "The client, the CRM and the workflow each reported a different number for the same 20 days. All three were right.",
   "lead": "For 1 to 20 March 2026, the client reported 136 leads, the CRM filter showed 140 and the workflow showed 143. Nobody trusts a report when the numbers don't match, so I traced the difference lead by lead.",
   "date": "2026-03",
+  "published": "2026-12-31",
   "period": "March 2026",
   "client": "US service business",
   "part": "I found the cause and made the fix",

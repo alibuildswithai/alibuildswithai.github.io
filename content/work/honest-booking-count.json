@@ -5,6 +5,7 @@
   "card": "Bookings were being counted from alerts, and alerts can repeat. We matched them to people and reported the smaller, true number.",
   "lead": "A US financial advisory firm's campaign reported 18 bookings. The number came from counting notification texts, and those can repeat. I worked on the audit that matched every booking to a real person.",
   "date": "2026-09",
+  "published": "2026-12-31",
   "period": "September 2026",
   "client": "US financial advisory firm",
   "part": "I worked on it with the Skye AI team",

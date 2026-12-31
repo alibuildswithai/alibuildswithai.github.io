@@ -145,6 +145,6 @@ export function resumeJson(data, siteUrl) {
     languages: p.languages.map((l) => ({ language: l.name, fluency: l.level })),
     references: data.linkedinRecs.map((x) => ({ name: x.name, reference: x.text.join(' ') })),
     projects: data.work.map((w) => ({ name: w.short, description: w.card, url: siteUrl ? `${siteUrl.replace(/\/$/, '')}/work/${w.slug}/` : undefined, keywords: w.topics })),
-    meta: { lastModified: data.updated },
+    meta: { lastModified: `${data.updated}T00:00:00` },
   };
 }

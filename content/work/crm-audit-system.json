@@ -6,6 +6,7 @@
   "lead": "With dozens of client accounts, faults hide. A broken workflow or a weak AI script can lose leads for weeks before anyone notices. I built a repeatable audit: Python pulls everything out of GoHighLevel, Claude helps find the gaps, and I check each finding by hand before anything changes.",
   "featured": 2,
   "date": "2026-09",
+  "published": "2026-12-31",
   "period": "2026",
   "client": "Skye AI and its client accounts",
   "part": "I designed it, built it with AI help and tested it on real accounts",

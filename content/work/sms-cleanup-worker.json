@@ -5,6 +5,7 @@
   "card": "AI agents like curly quotes and emojis. One of them can turn a one-part text into three. A small Worker cleans them first.",
   "lead": "AI agents like curly quotes, long dashes and emojis. A single one switches a text to a format that fits 70 characters instead of 160, so the same message is billed as more parts. I designed a small Cloudflare Worker that cleans every AI-written text before it's sent.",
   "date": "2026-06",
+  "published": "2026-12-31",
   "period": "2026",
   "client": "Skye AI messaging",
   "part": "I designed it and wrote the code with AI help",

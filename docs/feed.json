@@ -17,7 +17,7 @@
    "title": "A complete AI sales system for a personal training studio",
    "summary": "It texts and calls new leads, asks the qualifying questions, books the consultation, sends reminders and follows up with no-shows. Watch the 3-minute demo.",
    "content_text": "A US personal training studio runs Facebook ads for adults over 40. Every lead needs a quick reply, a few careful questions and a booked phone consultation, without the owner chasing everyone by hand. I built the whole system, from the form to the no-show follow-up.",
-   "date_published": "2026-12-01T00:00:00Z",
+   "date_published": "2026-12-31T00:00:00+05:00",
    "tags": [
     "ai-agents",
     "crm",
@@ -31,7 +31,7 @@
    "title": "A Python and Claude audit system that reads a whole CRM",
    "summary": "Exports every workflow and conversation, looks for dead ends and weak scripts, and turns them into a ranked list of fixes.",
    "content_text": "With dozens of client accounts, faults hide. A broken workflow or a weak AI script can lose leads for weeks before anyone notices. I built a repeatable audit: Python pulls everything out of GoHighLevel, Claude helps find the gaps, and I check each finding by hand before anything changes.",
-   "date_published": "2026-09-01T00:00:00Z",
+   "date_published": "2026-12-31T00:00:00+05:00",
    "tags": [
     "python",
     "crm",
@@ -45,7 +45,7 @@
    "title": "15 A2P 10DLC campaigns approved for 14 US companies",
    "summary": "Mortgage lending, debt help, financial planning, roofing, auto repair and more. The full process, the rejection codes and how I fix them.",
    "content_text": "US carriers want every business registered before it texts customers from a normal 10-digit number. That registration is called A2P 10DLC, and unclear consent gets it rejected. I handle all of it: business verification, brand, website consent, campaign writing, resubmission when needed, and connecting the approved number to GoHighLevel.",
-   "date_published": "2026-09-01T00:00:00Z",
+   "date_published": "2026-12-31T00:00:00+05:00",
    "tags": [
     "twilio",
     "crm"
@@ -57,7 +57,7 @@
    "title": "Why one campaign got 20 of the 27 appointments",
    "summary": "Same company, very different results. A comparison across 415,772 messages showed what the winner did differently.",
    "content_text": "A US financial group ran several texting campaigns. One of them produced 20 of the 27 appointments in 30 days. I worked on finding out what it did differently, then on rewriting the weaker ones.",
-   "date_published": "2026-09-01T00:00:00Z",
+   "date_published": "2026-12-31T00:00:00+05:00",
    "tags": [
     "marketing",
     "sales",
@@ -70,7 +70,7 @@
    "title": "18 reported bookings were really 12 people",
    "summary": "Bookings were being counted from alerts, and alerts can repeat. We matched them to people and reported the smaller, true number.",
    "content_text": "A US financial advisory firm's campaign reported 18 bookings. The number came from counting notification texts, and those can repeat. I worked on the audit that matched every booking to a real person.",
-   "date_published": "2026-09-01T00:00:00Z",
+   "date_published": "2026-12-31T00:00:00+05:00",
    "tags": [
     "crm",
     "python",
@@ -83,7 +83,7 @@
    "title": "Reading 465,861 messages to check that \"stop\" means stop",
    "summary": "A quality check of a whole recruiting campaign: opt-outs, timing, delivery and repeats across 23,839 conversations.",
    "content_text": "A team had cleaned up its workflows by hand and wanted to know whether the fixes held up in the real message history. I worked on an audit of the complete campaign: 23,839 conversations and 465,861 messages.",
-   "date_published": "2026-09-01T00:00:00Z",
+   "date_published": "2026-12-31T00:00:00+05:00",
    "tags": [
     "python",
     "crm",
@@ -96,7 +96,7 @@
    "title": "Cutting repeat texts by more than 90%",
    "summary": "Leads were slipping from one campaign into another and getting the same message twice. An audit of 17,923 conversations showed the fixes were holding.",
    "content_text": "A US recruiting agency had leads passing from one campaign into another, and a faulty condition that sent some messages more than once. I worked on the fixes, then on checking the full message history to see whether they held.",
-   "date_published": "2026-09-01T00:00:00Z",
+   "date_published": "2026-12-31T00:00:00+05:00",
    "tags": [
     "crm",
     "python",
@@ -109,7 +109,7 @@
    "title": "The booking system behind 353 appointments in one month",
    "summary": "Follow-up stopped after three days and quiet leads were lost. I rebuilt the whole path, from the first text to no-show recovery.",
    "content_text": "A US debt relief and credit repair company was losing leads that went quiet after three days. I rebuilt its follow-up in GoHighLevel with AI agents that text, call, qualify and book. In August 2026 the system booked 353 qualified appointments. It averages 200+ a month.",
-   "date_published": "2026-08-01T00:00:00Z",
+   "date_published": "2026-12-31T00:00:00+05:00",
    "tags": [
     "ai-agents",
     "crm",
@@ -123,7 +123,7 @@
    "title": "The failure nobody could see",
    "summary": "An AI receptionist was taking after-hours calls, but some of its summaries never reached the team. Nothing showed an error.",
    "content_text": "An AI agent answered after-hours calls for a US service business and texted a summary to the team. Some summaries never arrived, and no system reported a problem. I worked on finding the cause, then on an audit of everything around it.",
-   "date_published": "2026-08-01T00:00:00Z",
+   "date_published": "2026-12-31T00:00:00+05:00",
    "tags": [
     "ai-agents",
     "twilio",
@@ -136,7 +136,7 @@
    "title": "Fixing an AI agent that made promises",
    "summary": "A text agent was inventing arrival times for emergency customers. Reading nine calls and the full text history showed why.",
    "content_text": "A US septic service company used a voice agent and a text agent for enquiries, including emergencies. The text agent had started to promise things it couldn't know, such as when a truck would arrive. I worked on finding out why and rewriting the rules.",
-   "date_published": "2026-08-01T00:00:00Z",
+   "date_published": "2026-12-31T00:00:00+05:00",
    "tags": [
     "ai-agents"
    ]
@@ -147,7 +147,7 @@
    "title": "Why a financial firm kept getting double-booked",
    "summary": "The advisors' Outlook calendar reached the CRM through a feed that refreshed only every 8 to 24 hours.",
    "content_text": "Leads kept booking times when the advisors were already busy. The CRM wasn't broken and neither was Outlook. The problem was the slow road between them.",
-   "date_published": "2026-08-01T00:00:00Z",
+   "date_published": "2026-12-31T00:00:00+05:00",
    "tags": [
     "integrations",
     "crm"
@@ -159,7 +159,7 @@
    "title": "Looking after 70 Twilio accounts, 40 of them live",
    "summary": "Numbers, AI calling, carrier registration, SIP trunks, delivery problems and support cases for US clients.",
    "content_text": "Every client needs its own number, its own registration and its own sending reputation. One rejected campaign can stop that client's texts completely. I managed 70 Twilio accounts for US clients, 40 of them live, and kept them sending.",
-   "date_published": "2026-08-01T00:00:00Z",
+   "date_published": "2026-12-31T00:00:00+05:00",
    "tags": [
     "twilio",
     "ai-agents"
@@ -171,7 +171,7 @@
    "title": "A 13-workflow booking system for an auto repair shop",
    "summary": "Calls, texts, reminders and return visits in one build-ready design, plus a small investigation into a Google button.",
    "content_text": "A US auto repair shop needed calls, texts, reminders and return visits handled in one place. I worked on the complete design: 13 workflows, two AI agents and every message, ready to build.",
-   "date_published": "2026-07-01T00:00:00Z",
+   "date_published": "2026-12-31T00:00:00+05:00",
    "tags": [
     "ai-agents",
     "crm"
@@ -183,7 +183,7 @@
    "title": "Arabic and English AI receptionists for four industries",
    "summary": "Sara, Noura, Faisal and Reem: four receptionist designs for Saudi businesses, built around local habits as much as language.",
    "content_text": "A clinic, an air conditioning company, a car business and a real estate office in Saudi Arabia need different receptionists. I designed all four, with Saudi Arabic by default and English on request: the prompts, the call tools, the phone line options and the launch plan.",
-   "date_published": "2026-06-01T00:00:00Z",
+   "date_published": "2026-12-31T00:00:00+05:00",
    "tags": [
     "ai-agents"
    ]
@@ -194,7 +194,7 @@
    "title": "Stopping odd characters from raising SMS costs",
    "summary": "AI agents like curly quotes and emojis. One of them can turn a one-part text into three. A small Worker cleans them first.",
    "content_text": "AI agents like curly quotes, long dashes and emojis. A single one switches a text to a format that fits 70 characters instead of 160, so the same message is billed as more parts. I designed a small Cloudflare Worker that cleans every AI-written text before it's sent.",
-   "date_published": "2026-06-01T00:00:00Z",
+   "date_published": "2026-12-31T00:00:00+05:00",
    "tags": [
     "twilio",
     "integrations",
@@ -207,7 +207,7 @@
    "title": "What gets a reply: a study of 203,829 texts",
    "summary": "Which opener works, which touch earns the answer, and who keeps getting texts after they've already replied.",
    "content_text": "A financial recruiting firm sent cold texts to advisors and wanted to know what to change. Instead of guessing, I worked on an analysis of 16,787 conversations and 203,829 texts, then delivered a rewritten eight-touch sequence.",
-   "date_published": "2026-05-01T00:00:00Z",
+   "date_published": "2026-12-31T00:00:00+05:00",
    "tags": [
     "marketing",
     "sales",
@@ -220,7 +220,7 @@
    "title": "When to text, and how far ahead to book",
    "summary": "Texts were going out at 7 AM. The client's own data said the afternoon earned far more replies.",
    "content_text": "Texts were leaving at 7 AM, and the AI could offer appointments several days away. We used 710 of the client's own conversations to set better rules for both.",
-   "date_published": "2026-04-01T00:00:00Z",
+   "date_published": "2026-12-31T00:00:00+05:00",
    "tags": [
     "marketing",
     "crm"
@@ -232,7 +232,7 @@
    "title": "136, 140 or 143? Why three lead counts disagreed",
    "summary": "The client, the CRM and the workflow each reported a different number for the same 20 days. All three were right.",
    "content_text": "For 1 to 20 March 2026, the client reported 136 leads, the CRM filter showed 140 and the workflow showed 143. Nobody trusts a report when the numbers don't match, so I traced the difference lead by lead.",
-   "date_published": "2026-03-01T00:00:00Z",
+   "date_published": "2026-12-31T00:00:00+05:00",
    "tags": [
     "crm",
     "marketing"
@@ -244,7 +244,7 @@
    "title": "First text in 30 seconds, first call within a minute",
    "summary": "A follow-up sequence that is fast without being annoying, built after one lead complained about four calls in a day.",
    "content_text": "Leads go cold in minutes, but too many calls annoy people. This client had already received a complaint about four calls in one day. I built a sequence that answers fast, then slows down.",
-   "date_published": "2026-03-01T00:00:00Z",
+   "date_published": "2026-12-31T00:00:00+05:00",
    "tags": [
     "crm",
     "marketing",
@@ -258,7 +258,7 @@
    "title": "Three lead sources, several reps, one pipeline",
    "summary": "A complete lead-to-consultation system for an outdoor living contractor, with a voice agent that books the right rep for each area.",
    "content_text": "An outdoor living contractor in the US Southwest sells several services through representatives who each cover a different area. Leads came from a Facebook form, an online estimate tool and the website. I built one system that sorts them, talks to them and books the right person.",
-   "date_published": "2026-01-01T00:00:00Z",
+   "date_published": "2026-12-31T00:00:00+05:00",
    "tags": [
     "ai-agents",
     "crm",
@@ -272,7 +272,7 @@
    "title": "Spotting fake websites and fake brand profiles",
    "summary": "My final-year project: a tool that finds lookalike domains, compares them with the real site and watches for fake profiles.",
    "content_text": "Phishing pages copy a real company's name, look and web address. For my final-year project and university internship, I worked on a tool that finds those copies and checks how close they are to the original.",
-   "date_published": "2025-07-01T00:00:00Z",
+   "date_published": "2026-12-31T00:00:00+05:00",
    "tags": [
     "security",
     "python",
@@ -285,7 +285,7 @@
    "title": "How safe are electric vehicle apps? A peer-reviewed study",
    "summary": "Published in the World Electric Vehicle Journal: 20 mobile apps, tested from the inside and the outside.",
    "content_text": "Electric car owners unlock, charge and track their vehicles from a phone. Our team compared the security of 20 of those apps, some made by the car makers and some by third parties. The study was peer reviewed and published by MDPI in June 2025.",
-   "date_published": "2025-06-01T00:00:00Z",
+   "date_published": "2026-12-31T00:00:00+05:00",
    "tags": [
     "security",
     "research"
