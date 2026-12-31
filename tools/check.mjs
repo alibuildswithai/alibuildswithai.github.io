@@ -243,8 +243,12 @@ if (pdf) { const n = pdf.toString('latin1').match(/\/Type\s*\/Page\b/g)?.length 
 // A mistake in the content can stop this comparison. Then the mistake is already on the list.
 try { for (const f of outdated({ root, data, siteUrl: canonical })) bad(`assets/generated/${f}`, 'is missing or older than the content. Run node build.mjs, without --no-media, on a computer with Edge or Chrome.'); } catch (e) { if (!problems.length) throw e; }
 
+// Google takes the site out of Ali's Search Console when this line goes missing
+const proof = data.config.googleVerification;
+if (proof && !pages.get('index.html').tags.some((t) => /^<meta name="google-site-verification"/.test(t) && attr(t, 'content') === proof)) bad('index.html', 'has lost the line that shows Google who owns the site. See googleVerification in site.config.json.');
+
 // Weight
-const LIMIT = { css: 80, js: 40, webp: 400, jpg: 500, png: 300, svg: 120, woff2: 60, mp4: 25000 };
+const LIMIT ={ css: 80, js: 40, webp: 400, jpg: 500, png: 300, svg: 120, woff2: 60, mp4: 25000 };
 for (const f of files) {
   count.files++;
   const ext = f.split('.').pop(), size = kb(statSync(join(out, f)).size);

@@ -93,7 +93,7 @@ Every file in `content/` starts with a `_help` line that explains it, except the
 | Question recruiters ask | `content/faq.json` |
 | Words at the top of a page, Google title and description | `content/pages.json` |
 | Contact details, links, availability, services, first screen, about text, the introduction recruiters copy | `content/profile.json` |
-| Open to work, client names, public address, calendar link, link to the code | `site.config.json` |
+| Open to work, client names, public address, calendar link, link to the code, code for Google Search Console | `site.config.json` |
 | What the job match page looks for | `content/match.json` |
 | Example conversation on the home page | `content/demo-lead.json` |
 | Video | `content/videos.json` |
@@ -301,7 +301,9 @@ It builds and checks everything, saves the change in git, uploads it, and waits 
 
 Run `node tools/check.mjs --links` now and then. It opens every outside link and names the ones that stopped working.
 
-**An own domain:** Ali buys it. Put the new address in `siteUrl` in `site.config.json` and publish. Every page, the sitemap, the share pictures and the resume then use it, and the build writes the `CNAME` file that GitHub Pages needs. In the repository, enter the domain under Settings, Pages, "Custom domain", and set the DNS records as GitHub describes there. Change the address in `README.md`, in this part, and in the About box of the repository too.
+**Google Search Console** shows Ali which pages Google lists and what people searched for. Google knows the site is his through `googleVerification` in `site.config.json`, which becomes a line on the home page. Never take it off. Google comes back to read the sitemap by itself, so an update needs no extra step there.
+
+**An own domain:** Ali buys it. Put the new address in `siteUrl` in `site.config.json` and publish. Every page, the sitemap, the share pictures and the resume then use it, and the build writes the `CNAME` file that GitHub Pages needs. In the repository, enter the domain under Settings, Pages, "Custom domain", and set the DNS records as GitHub describes there. Change the address in `README.md`, in this part, and in the About box of the repository too. Then add the new address in Google Search Console, with the same Google account, and send it the new sitemap.
 
 **How it was set up**, on 31 December 2026: a public repository called `alibuildswithai.github.io`, because that name gives the shortest address. This folder is its `main` branch, and nothing else goes there, because the folders above it hold private files. Under Settings, Pages, the source is "Deploy from a branch", `main`, `/docs`.
 

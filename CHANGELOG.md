@@ -8,3 +8,4 @@ Newest first. The date of the first entry is shown in the site's footer and give
 - Online at https://alibuildswithai.github.io/
 - An icon file for software that doesn't read the pages, such as link previews and feed readers.
 - Clearer words at the start of the 353 appointments case study, and an error page that also fits small screens.
+- A line on the home page that shows Google who owns the site, for Google Search Console.

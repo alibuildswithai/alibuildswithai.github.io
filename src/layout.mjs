@@ -28,6 +28,7 @@ ${mode === 'deploy' && html`<meta http-equiv="Content-Security-Policy" content="
 <meta name="author" content="${p.name}">
 ${page.noindex ? html`<meta name="robots" content="noindex">` : html`<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">`}
 ${url && !page.noindex && html`<link rel="canonical" href="${url}">`}
+${mode === 'deploy' && page.path === '/' && config.googleVerification && html`<meta name="google-site-verification" content="${config.googleVerification}">`}
 <meta property="og:site_name" content="${config.siteName}">
 <meta property="og:type" content="${page.type ?? 'website'}">
 <meta property="og:title" content="${page.ogTitle ?? page.title}">
