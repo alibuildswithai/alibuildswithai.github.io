@@ -1,0 +1,25 @@
+{
+  "_help": "Sentences that are only true for a while. After the date, the checker prints a reminder. Read each place again, correct it if needed, then set a new date.",
+  "items": [
+    {
+      "until": "2027-01-31",
+      "what": "The GoHighLevel Certified Admin exam is \"planned for January 2027\"",
+      "where": ["certifications.json (next)", "faq.json (certified)", "roles.json (gohighlevel-crm-specialist, honest)", "skills.json (notYet)"]
+    },
+    {
+      "until": "2027-03-31",
+      "what": "\"A little over a year\" of full-time agency work",
+      "where": ["faq.json (experience)", "match.json (years)", "roles.json (honest)", "resume.json (summary, \"1+ year\")"]
+    },
+    {
+      "until": "2027-03-31",
+      "what": "Ali is available immediately and open to new roles",
+      "where": ["site.config.json (openToWork)", "profile.json (availability)", "faq.json (roles)", "match.json (start)", "resume.json (summary)"]
+    },
+    {
+      "until": "2027-03-31",
+      "what": "Ali still works at Skye AI",
+      "where": ["experience.json", "resume.json", "profile.json (introduction, bioMedium)", "pages.json (experience, recommendations)"]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "lead-count-mismatch",
+  "title": "136, 140 or 143? Why three lead counts disagreed",
+  "short": "Lead count mismatch",
+  "card": "The client, the CRM and the workflow each reported a different number for the same 20 days. All three were right.",
+  "lead": "For 1 to 20 March 2026, the client reported 136 leads, the CRM filter showed 140 and the workflow showed 143. Nobody trusts a report when the numbers don't match, so I traced the difference lead by lead.",
+  "date": "2026-03",
+  "period": "March 2026",
+  "client": "US service business",
+  "part": "I found the cause and made the fix",
+  "state": "Fixed",
+  "metrics": [
+    { "n": "3", "t": "late leads that missed their tag" },
+    { "n": "4", "t": "organic leads counted with paid ones" },
+    { "n": "2", "t": "rules changed, so it can't happen again" }
+  ],
+  "topics": ["crm", "marketing"],
+  "skills": ["gohighlevel", "lead-tracking", "debugging", "crm-data-hygiene", "reporting"],
+  "roles": ["gohighlevel-crm-specialist", "marketing-automation-specialist"],
+  "art": { "kind": "counts", "values": [136, 140, 143] },
+  "sections": [
+    {
+      "h": "Where the seven leads went",
+      "blocks": [
+        { "visual": { "kind": "bars", "caption": "Leads counted for 1 to 20 March 2026", "max": 150, "rows": [
+          { "label": "Client's ad report", "value": 136, "note": "paid leads only" },
+          { "label": "CRM tag filter", "value": 140, "note": "includes organic leads" },
+          { "label": "Workflow", "value": 143, "note": "includes three late leads" }
+        ] } },
+        { "list": [
+          "**143 to 140:** the workflow ran only from 8 AM to 8 PM. Three leads arrived late, so they weren't tagged in time.",
+          "**140 to 136:** the CRM also counted organic leads, which the ad report doesn't include."
+        ] }
+      ]
+    },
+    {
+      "h": "What changed",
+      "blocks": [
+        { "p": "I removed the time window from the tagging step and set a rule that a lead keeps its original source tag for good. Later counts could then match the real number of leads." }
+      ]
+    }
+  ],
+  "quotes": [],
+  "related": ["honest-booking-count", "double-bookings", "speed-to-lead"],
+  "seo": {
+    "title": "Lead count mismatch in GoHighLevel: how it was traced",
+    "description": "Why a client, a CRM filter and a workflow showed 136, 140 and 143 leads for the same 20 days, and the two GoHighLevel rules that fixed the reporting."
+  }
+}

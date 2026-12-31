@@ -1,0 +1,49 @@
+{
+  "slug": "campaign-comparison",
+  "title": "Why one campaign got 20 of the 27 appointments",
+  "short": "Campaign comparison",
+  "card": "Same company, very different results. A comparison across 415,772 messages showed what the winner did differently.",
+  "lead": "A US financial group ran several texting campaigns. One of them produced 20 of the 27 appointments in 30 days. I worked on finding out what it did differently, then on rewriting the weaker ones.",
+  "date": "2026-09",
+  "period": "November 2025 to September 2026",
+  "client": "US financial group",
+  "part": "I worked on it with the Skye AI team",
+  "state": "Delivered",
+  "metrics": [
+    { "n": "20 of 27", "t": "appointments came from one campaign" },
+    { "n": "415,772", "t": "messages compared in 30,343 conversations" },
+    { "n": "8", "t": "touches in the winning sequence, each with a new angle" }
+  ],
+  "topics": ["marketing", "sales", "python"],
+  "skills": ["copywriting", "sms-marketing", "data-analysis", "python", "claude", "gohighlevel", "campaign-analysis", "customer-segmentation"],
+  "roles": ["marketing-automation-specialist", "sales-development-representative"],
+  "art": { "kind": "dots", "total": 27, "on": 20 },
+  "sections": [
+    {
+      "h": "The pattern behind the winner",
+      "blocks": [
+        { "visual": { "kind": "dots", "caption": "Appointments in the last 30 days, by campaign", "total": 27, "on": 20, "onLabel": "20 from the winning campaign", "offLabel": "7 from all the others" } },
+        { "list": [
+          "**Real numbers.** It said something specific instead of something nice.",
+          "**A named person.** The messages came from someone with a name, not from a company.",
+          "**Eight touches, eight angles.** Each message gave a new reason to answer.",
+          "**A direct ask.** Each message made the next step obvious."
+        ] }
+      ]
+    },
+    {
+      "h": "What the weaker campaigns got wrong",
+      "blocks": [
+        { "p": "In 742 conversations, 2.4% of the total, the sender's name changed partway through. A lead who had been talking to one person was suddenly hearing from another." },
+        { "p": "The weaker sequences were rewritten around the same four habits, using plain characters so that each text costs less to send." },
+        { "note": "The new sequences were ready to test when this audit closed. I don't have their results, so I don't claim any." }
+      ]
+    }
+  ],
+  "quotes": [],
+  "related": ["what-gets-a-reply", "when-to-text", "sms-cleanup-worker"],
+  "seo": {
+    "title": "SMS campaign analysis: what the winning sequence did",
+    "description": "A comparison of 415,772 messages found why one SMS campaign booked 20 of 27 appointments: real numbers, a named sender, eight new angles and a direct ask."
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "when-to-text",
+  "title": "When to text, and how far ahead to book",
+  "short": "When to text",
+  "card": "Texts were going out at 7 AM. The client's own data said the afternoon earned far more replies.",
+  "lead": "Texts were leaving at 7 AM, and the AI could offer appointments several days away. We used 710 of the client's own conversations to set better rules for both.",
+  "date": "2026-04",
+  "period": "April 2026",
+  "client": "US consumer finance company",
+  "part": "I worked on it with the Skye AI team",
+  "state": "Rules delivered",
+  "metrics": [
+    { "n": "45.5%", "t": "reply rate in the afternoon" },
+    { "n": "27.0%", "t": "reply rate at 7 AM" },
+    { "n": "48 h", "t": "recommended limit for AI bookings" }
+  ],
+  "topics": ["marketing", "crm"],
+  "skills": ["sms-marketing", "data-analysis", "ab-testing", "gohighlevel", "reporting", "appointment-setting"],
+  "roles": ["marketing-automation-specialist", "sales-development-representative"],
+  "art": { "kind": "bars", "values": [45.5, 27.0, 9.5] },
+  "sections": [
+    {
+      "h": "The best and worst times",
+      "blocks": [
+        { "visual": { "kind": "bars", "caption": "Reply rate by send time, 710 conversations", "unit": "%", "rows": [
+          { "label": "Afternoon", "value": 45.5, "tone": "good" },
+          { "label": "7 AM", "value": 27.0 },
+          { "label": "Sunday, any time", "value": 9.5, "tone": "bad" }
+        ] } }
+      ]
+    },
+    {
+      "h": "The rules that came out of it",
+      "blocks": [
+        { "list": [
+          "**Text in the afternoon**, not at 7 AM.",
+          "**Book within 48 hours.** Appointments three or more days away tended not to happen.",
+          "**Send every reschedule request to a person.** Rescheduled leads showed up about half as often, so they deserve more care than an automated reply.",
+          "**Test it properly.** A 50/50 split with tags and one clear measure, so nobody argues about the result."
+        ] },
+        { "note": "These are rules from one client's data, not laws of nature. I'd run the same check before using them somewhere else." }
+      ]
+    }
+  ],
+  "quotes": [],
+  "related": ["what-gets-a-reply", "speed-to-lead", "campaign-comparison"],
+  "seo": {
+    "title": "Best time to text leads: 710 conversations analyzed",
+    "description": "Afternoon texts got 45.5% replies against 27.0% at 7 AM. How one client's own data set the rules for SMS timing, AI bookings and rescheduling."
+  }
+}

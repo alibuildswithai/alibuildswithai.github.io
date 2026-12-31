@@ -1,0 +1,50 @@
+{
+  "slug": "speed-to-lead",
+  "title": "First text in 30 seconds, first call within a minute",
+  "short": "Speed to lead",
+  "card": "A follow-up sequence that is fast without being annoying, built after one lead complained about four calls in a day.",
+  "lead": "Leads go cold in minutes, but too many calls annoy people. This client had already received a complaint about four calls in one day. I built a sequence that answers fast, then slows down.",
+  "date": "2026-03",
+  "period": "March 2026",
+  "client": "US service business",
+  "part": "I built the sequence",
+  "state": "Delivered",
+  "metrics": [
+    { "n": "30 sec", "t": "to the first text" },
+    { "n": "1 min", "t": "to the first AI call" },
+    { "n": "10", "t": "touchpoints over the next 30 days" }
+  ],
+  "topics": ["crm", "marketing", "ai-agents", "sales"],
+  "skills": ["gohighlevel", "assistable-ai", "twilio", "speed-to-lead", "lead-nurturing", "sms-marketing", "ai-voice-agents", "inbound-leads"],
+  "roles": ["marketing-automation-specialist", "gohighlevel-crm-specialist", "sales-development-representative"],
+  "art": { "kind": "clock" },
+  "sections": [
+    {
+      "h": "The timing",
+      "blocks": [
+        { "visual": { "kind": "axis", "caption": "One lead's first month, if they never reply. Any reply stops the sequence.", "points": [
+          { "at": "30 seconds", "t": "First text" },
+          { "at": "1 minute", "t": "First AI call" },
+          { "at": "20 minutes", "t": "Second call" },
+          { "at": "Days 2 to 6", "t": "Once a day" },
+          { "at": "Next 30 days", "t": "10 touches" },
+          { "at": "After that", "t": "Once a week" }
+        ] } },
+        { "p": "Once someone books, the reminders go out 24 hours, 2 hours and 30 minutes before the appointment. A no-show gets its own sequence." }
+      ]
+    },
+    {
+      "h": "The part I took out",
+      "blocks": [
+        { "p": "The first version called too often. One person complained about four calls in a day, so I removed a call step and kept the spacing that was left. Speed matters most in the first hour. After that, respect does." },
+        { "note": "There is no before-and-after figure on record for this one, so I don't claim one." }
+      ]
+    }
+  ],
+  "quotes": [],
+  "related": ["353-appointments", "when-to-text", "what-gets-a-reply"],
+  "seo": {
+    "title": "Speed to lead: a 30-second text and 1-minute AI call",
+    "description": "A speed-to-lead sequence in GoHighLevel, Assistable AI and Twilio: first text in 30 seconds, first AI call within a minute, then a 30-day and weekly follow-up."
+  }
+}

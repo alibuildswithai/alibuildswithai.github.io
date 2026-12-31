@@ -1,0 +1,132 @@
+{
+  "_help": "One entry per kind of job Ali applies for. Each becomes a page at /hire/<slug>/. need = what the job usually asks for, have = the true evidence, href = where to check it. honest = the gap he still has. method and plan are optional lists of steps, shown side by side on the page: use both or neither.",
+  "items": [
+    {
+      "slug": "ai-automation-engineer",
+      "title": "AI Automation Engineer",
+      "also": ["AI Engineer (junior)", "AI Agent Developer", "Automation Engineer", "Integrations Engineer"],
+      "lead": "You need someone who can turn a messy process into a system that runs on its own, and who notices when it stops. That's my daily work: AI agents, CRM workflows and the code between them.",
+      "evidence": [
+        { "need": "AI agents in production", "have": "200+ voice and chat agents with Assistable AI, Retell AI, CloseBot and ElevenLabs", "href": "/builds/#agents" },
+        { "need": "APIs and integrations", "have": "GoHighLevel connected with Zoho, HubSpot, Spectora and Priceguide AI through APIs, webhooks, Zapier, Make and n8n", "href": "/builds/#integrations" },
+        { "need": "Python", "have": "Two export tools of about 970 and 1,260 lines, with retries, rate limits and resume", "href": "/work/crm-audit-system/" },
+        { "need": "LLM tools", "have": "Claude, Claude Code and MCP in a working audit process, plus three Claude Academy courses", "href": "/certifications/" },
+        { "need": "Debugging", "have": "Traced vanishing call summaries to a 1,600-character limit nobody was watching", "href": "/work/silent-failure/" }
+      ],
+      "work": ["crm-audit-system", "353-appointments", "silent-failure", "agent-guardrails"],
+      "skills": ["ai-voice-agents", "ai-chat-agents", "prompt-engineering", "agent-tools", "gohighlevel", "zapier", "make", "n8n", "python", "rest-apis", "webhooks", "mcp", "claude", "claude-code"],
+      "quote": { "id": "daniel-ricalday", "text": "No matter what I threw at him, he'd figure it out and explain it in a way that actually made sense." },
+      "honest": "I design and test my scripts, and use AI to help write them. I haven't shipped LangChain or a production RAG system yet.",
+      "seo": { "title": "AI Automation Engineer, remote", "description": "Ali Hassan is a remote AI automation engineer: 200+ AI voice and chat agents in production, GoHighLevel, Zapier, Make, n8n, Python, webhooks, MCP and Claude." }
+    },
+    {
+      "slug": "gohighlevel-crm-specialist",
+      "title": "GoHighLevel and CRM Specialist",
+      "also": ["GHL Specialist", "CRM Manager", "CRM Administrator", "GoHighLevel Expert"],
+      "lead": "You need a CRM that does the work: it captures every lead, follows up on time and shows a pipeline people trust. I've built 2,000+ GoHighLevel workflows, including snapshot deployments.",
+      "evidence": [
+        { "need": "Workflows and automations", "have": "Nine real workflows you can look at, from first response to no-show recovery", "href": "/builds/#workflows" },
+        { "need": "Results", "have": "353 qualified appointments in one month for a debt relief company", "href": "/work/353-appointments/" },
+        { "need": "Calendars, pipelines and assignment", "have": "Lead assignment by town and service for an outdoor living contractor", "href": "/work/outdoor-living-contractor/" },
+        { "need": "Clean data and reporting", "have": "Found why three lead counts for the same 20 days disagreed, and fixed it", "href": "/work/lead-count-mismatch/" },
+        { "need": "Phone, texting and A2P", "have": "70 Twilio accounts managed and 15 A2P 10DLC campaigns approved", "href": "/work/a2p-10dlc-approvals/" }
+      ],
+      "work": ["353-appointments", "ai-sales-system", "outdoor-living-contractor", "crm-audit-system"],
+      "skills": ["gohighlevel", "workflow-automation", "snapshots", "crm-management", "calendar-integrations", "pipeline-management", "crm-data-hygiene", "workflow-auditing", "landing-pages", "twilio", "zapier", "hubspot", "zoho-crm"],
+      "quote": { "id": "sohaib-khalil", "text": "He came in eager to learn and leaves as a strong GoHighLevel and AI automation specialist who handles client accounts on his own." },
+      "honest": "I'm preparing for the GoHighLevel Certified Admin exam, planned for January 2027. I haven't used SaaS mode.",
+      "seo": { "title": "GoHighLevel (GHL) and CRM specialist, remote", "description": "Remote GoHighLevel specialist: 2,000+ GHL workflows including snapshots, 30+ end-to-end builds, AI agents, A2P 10DLC, Zapier, HubSpot and Zoho CRM." }
+    },
+    {
+      "slug": "sales-development-representative",
+      "title": "Sales Development Representative",
+      "also": ["SDR", "BDR", "Appointment Setter", "Inbound Sales", "Lead Generation Specialist"],
+      "lead": "You need meetings with the right people and a pipeline that's always up to date. I started in B2B sales, and since then I've built the systems that do the outreach. I know both sides of the job.",
+      "evidence": [
+        { "need": "Prospecting", "have": "Found and qualified US business owners by phone, email and LinkedIn, with Sales Navigator and Apollo", "href": "/experience/#ghl-success-path" },
+        { "need": "Qualification", "have": "Question flows built on NEPQ, a consultative sales method, in a system that booked 353 appointments in a month", "href": "/work/353-appointments/" },
+        { "need": "Fast response to inbound leads", "have": "Systems that text a new lead within 30 seconds and call within a minute", "href": "/work/speed-to-lead/" },
+        { "need": "Messages that get replies", "have": "Worked on a study of 203,829 cold texts: which opener wins and which touch earns the answer", "href": "/work/what-gets-a-reply/" },
+        { "need": "CRM discipline", "have": "Kept pipelines current by hand in sales, then automated it for clients", "href": "/builds/#workflows" }
+      ],
+      "method": {
+        "title": "How I work an outbound list",
+        "steps": [
+          { "t": "Define the customer", "d": "Industry, size, role and the problem they have." },
+          { "t": "Build the list", "d": "LinkedIn Sales Navigator and Apollo." },
+          { "t": "Research the person", "d": "One real reason to write to them." },
+          { "t": "Write short", "d": "One point and one request." },
+          { "t": "Follow up in order", "d": "Call, email, LinkedIn, with every result recorded." },
+          { "t": "Hand over well", "d": "Qualified, with clean notes for the closer." }
+        ]
+      },
+      "plan": {
+        "title": "My first 90 days",
+        "steps": [
+          { "t": "First 30 days", "d": "Learn the customers, the offer, the scripts and the CRM rules. You get clean lists and accurate notes." },
+          { "t": "Days 31 to 60", "d": "Adjust the messages using real replies and objections. You get better conversations and clear reports." },
+          { "t": "Days 61 to 90", "d": "Make what works repeatable. You get steady meetings and written lessons for the team." }
+        ]
+      },
+      "work": ["353-appointments", "speed-to-lead", "what-gets-a-reply", "campaign-comparison"],
+      "skills": ["lead-generation", "outbound-prospecting", "inbound-leads", "lead-qualification", "appointment-setting", "consultative-selling", "objection-handling", "cold-calling", "email-outreach", "linkedin-outreach", "linkedin-sales-navigator", "apollo", "clay", "pipeline-management", "lead-nurturing"],
+      "quote": { "id": "michaell-nichols", "text": "He can jump on a call with a US business owner and explain exactly what's going on in plain English, which is rare." },
+      "honest": "I've made 20 to 40 calls a day to qualified leads, for a brief period, and I haven't closed software deals myself. The 353 appointments came from a system using texts, AI calls and email, not from cold calling.",
+      "seo": { "title": "Remote SDR and appointment setter", "description": "Remote SDR for US hours: B2B prospecting, inbound and outbound leads, qualification, appointment setting, Sales Navigator, Apollo and clean CRM work." }
+    },
+    {
+      "slug": "marketing-automation-specialist",
+      "title": "Marketing Automation Specialist",
+      "also": ["Lifecycle Marketing Specialist", "Email and SMS Marketing Specialist", "Marketing Operations"],
+      "lead": "You need campaigns that react to what people do, and numbers you can trust. I build the journeys, then read the message data to see what really worked.",
+      "evidence": [
+        { "need": "Customer journeys", "have": "Follow-up from day 1 to day 30, with a different path for each kind of reply", "href": "/builds/#patterns" },
+        { "need": "Campaign analysis", "have": "Compared 415,772 messages to find out why one campaign won 20 of 27 appointments", "href": "/work/campaign-comparison/" },
+        { "need": "Testing", "have": "Used 710 real conversations to set better send times and booking rules", "href": "/work/when-to-text/" },
+        { "need": "SMS and email", "have": "Rewrote an eight-touch sequence from its own reply data", "href": "/work/what-gets-a-reply/" },
+        { "need": "Honest reporting", "have": "Showed that 18 reported bookings were really 12 people", "href": "/work/honest-booking-count/" }
+      ],
+      "work": ["campaign-comparison", "what-gets-a-reply", "353-appointments", "repeat-texts"],
+      "skills": ["marketing-automation", "digital-marketing", "sms-marketing", "email-marketing", "campaign-analysis", "customer-segmentation", "ab-testing", "copywriting", "lead-nurturing", "lead-tracking", "reporting", "hubspot", "gohighlevel", "zapier"],
+      "quote": { "id": "mike-audit", "text": "Loving these detail audit reports gents. Very helpful. thanks!" },
+      "honest": "I connect lead forms and report on campaigns. I don't manage ad accounts or SEO.",
+      "seo": { "title": "Marketing automation specialist, remote", "description": "Remote marketing automation specialist: SMS and email journeys, segmentation, A/B testing and campaign analysis in GoHighLevel, HubSpot and Zapier." }
+    },
+    {
+      "slug": "twilio-voice-ai-specialist",
+      "title": "Twilio and Voice AI Specialist",
+      "also": ["A2P 10DLC Specialist", "Voice AI Developer", "Messaging Compliance Specialist", "Telephony Engineer (junior)"],
+      "lead": "You need numbers that are approved, calls that connect and texts that arrive. I've managed 70 Twilio accounts and taken 15 A2P 10DLC campaigns through to approval.",
+      "evidence": [
+        { "need": "A2P 10DLC", "have": "15 campaigns approved for 14 US companies, including a Standard Mixed campaign", "href": "/work/a2p-10dlc-approvals/" },
+        { "need": "Account health", "have": "A 97 out of 100 messaging health score, one week in August 2026", "href": "/work/twilio-accounts/" },
+        { "need": "Voice agents", "have": "Phone agents with their own tools: check the calendar, book, transfer, opt out", "href": "/builds/#agents" },
+        { "need": "Reliability", "have": "Found the silent fault that made long call summaries disappear", "href": "/work/silent-failure/" },
+        { "need": "Consent and opt-outs", "have": "Checked 332 opt-outs in one campaign and fixed the one that slipped through", "href": "/work/opt-out-audit/" }
+      ],
+      "work": ["a2p-10dlc-approvals", "twilio-accounts", "silent-failure", "sms-cleanup-worker"],
+      "skills": ["twilio", "a2p-10dlc", "sms-compliance", "telephony", "sip-trunking", "dns", "ai-voice-agents", "assistable-ai", "retell-ai", "elevenlabs", "webhooks", "debugging"],
+      "quote": { "id": "muhammad-saeed-raza", "text": "If you need someone who can take an A2P registration from start to approval, Ali can do it." },
+      "honest": "Approval times depend on the carriers and the client's paperwork, so I don't promise dates. I haven't used Vapi.",
+      "seo": { "title": "Twilio, A2P 10DLC and voice AI specialist, remote", "description": "Remote Twilio specialist: 70 accounts managed, 15 A2P 10DLC campaigns approved for 14 US companies, AI voice agents, SIP, opt-outs and message health." }
+    },
+    {
+      "slug": "implementation-onboarding-specialist",
+      "title": "Implementation and Onboarding Specialist",
+      "also": ["Implementation Specialist", "Customer Onboarding Specialist", "Solutions Consultant", "Technical Customer Success"],
+      "lead": "You need new clients live, trained and calm. I take an account from the first form to a working system, explain it in plain English and write down how it works.",
+      "evidence": [
+        { "need": "End-to-end builds", "have": "Took part in 30+ full builds, alone or in a team", "href": "/work/" },
+        { "need": "Client calls", "have": "I lead calls with US business owners and explain technical problems without jargon", "href": "/recommendations/" },
+        { "need": "Onboarding process", "have": "An onboarding form that collects everything the carriers ask for in one go", "href": "/builds/#templates" },
+        { "need": "Solving problems live", "have": "Found why a financial firm kept getting double-booked, and wrote up two ways out", "href": "/work/double-bookings/" },
+        { "need": "Training", "have": "Trained two teammates on client accounts, AI agents, Twilio and DNS", "href": "/recommendations/#asad-rehman" }
+      ],
+      "work": ["outdoor-living-contractor", "double-bookings", "a2p-10dlc-approvals", "auto-shop-booking-design"],
+      "skills": ["client-onboarding", "client-communication", "technical-support", "technical-writing", "teaching", "solution-design", "debugging", "gohighlevel", "calendar-integrations", "crm-management", "project-management"],
+      "quote": { "id": "mueez-khan", "text": "He took ownership of his work and his clients, and I could hand him something knowing it would be handled without me following up." },
+      "honest": "I have a little over a year of full-time agency work, all of it with US clients.",
+      "seo": { "title": "Implementation and onboarding specialist, remote", "description": "Remote implementation specialist: 30+ end-to-end CRM and AI builds, client calls with US business owners, onboarding forms, documentation and training." }
+    }
+  ]
+}

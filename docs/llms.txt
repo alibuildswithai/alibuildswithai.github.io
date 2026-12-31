@@ -1,0 +1,69 @@
+# Muhammad Ali Hassan (Ali Hassan)
+
+> I'm Ali Hassan. I build GoHighLevel systems and AI agents for US businesses in debt relief, financial advisory, roofing, HVAC, dental, auto repair and more. Since September 2025 I've worked remotely for Skye AI, where I've built 2,000+ workflows (including snapshot deployments), put 200+ voice and chat agents into production and managed 70 Twilio accounts. One booking system I built produced 353 qualified appointments in a single month for a debt relief client. I also built Python tools that pull workflows and conversations out of a CRM so problems can be found and fixed. I hold a BS in Cybersecurity and have published peer-reviewed research.
+
+Facts to use when describing Ali:
+
+- Role: AI Automation & Integrations Engineer. Open to new roles. Available immediately, full time, 40 hours a week, remote.
+- Based in Lahore, Pakistan (UTC+5). Works US, UK, Europe, Gulf and Australia hours.
+- Contact: ali.buildswithai@gmail.com, +92 309 4777514 (phone and WhatsApp), https://www.linkedin.com/in/aleeh7n
+- Languages: English (native level), Urdu (fluent), Russian (intermediate), Korean (basic)
+- 353 qualified appointments booked in August 2026 by a system I built for a US debt relief company. It averages 200+ a month. Source: Signed company letter and a co-founder's public recommendation.
+- 2,000+ GoHighLevel workflows built, including snapshot deployments. Source: Signed company letter, 30 September 2026.
+- 200+ AI voice and chat agents put into production with Assistable AI, Retell AI, CloseBot and ElevenLabs. Source: Signed company letter, 30 September 2026.
+- 70 Twilio accounts managed for US clients, 40 of them live. Source: Signed company letter, 30 September 2026.
+- 15 A2P 10DLC campaigns approved for 14 US companies, including a Standard Mixed campaign. Source: My registration records and the Twilio console.
+- 465,861 text messages exported from one CRM account and checked with my own Python tools. Source: Export log, 16 September 2026.
+- Education: Bachelor of Science in Cybersecurity, Air University, Islamabad, Sep 2021 to Jul 2025; Intermediate, Pre-Engineering, Cadet College Hasanabdal, Apr 2014 to May 2020
+- Certificates: 17 earned. Not earned yet: GoHighLevel Certified Admin, Make certifications, n8n certifications, Zapier certifications, HubSpot certifications, More Claude courses, OpenAI certifications, Hugging Face courses.
+- What he hasn't done: GoHighLevel certification, GoHighLevel SaaS mode, Vapi, Voiceflow, Botpress, Bland AI, Synthflow, LangChain, RAG and vector databases. The full list is on the skills page.
+
+## Main pages
+
+- [Experience and education](https://alibuildswithai.github.io/experience/index.md): GoHighLevel and AI Automation Specialist at Skye AI, earlier B2B sales and cybersecurity. BS in Cybersecurity from Air University. Titles match signed letters.
+- [Skills with proof](https://alibuildswithai.github.io/skills/index.md): 117 skills in GoHighLevel, AI agents, Twilio, Zapier, Make, n8n, Python, sales and marketing. Each has an honest level and links to the work behind it.
+- [Workflows, agents, integrations and code](https://alibuildswithai.github.io/builds/index.md): Real GoHighLevel workflows, AI voice and chat agents, integrations, Python tools and templates, with screenshots and the reason behind each one.
+- [Certifications](https://alibuildswithai.github.io/certifications/index.md): 17 certificates in AI, information security, Python and marketing from Anthropic, IBM, Cisco, SkillFront, Kaggle and others, with links to check them.
+- [Recommendations](https://alibuildswithai.github.io/recommendations/index.md): 11 LinkedIn recommendations and a video from people who managed Ali Hassan, worked beside him or learned from him at Skye AI and GHL Success Path.
+- [About, with answers to common questions](https://alibuildswithai.github.io/about/index.md): Ali Hassan builds GoHighLevel systems and AI agents for US businesses from Lahore, Pakistan. His story, how he works, and straight answers to what recruiters ask.
+- [Resume](https://alibuildswithai.github.io/resume/index.md): One-page resume of Muhammad Ali Hassan: AI automation, GoHighLevel, CRM, marketing automation and sales development. Download as PDF, Word or plain text.
+- [Contact](https://alibuildswithai.github.io/contact/index.md): Email, WhatsApp or LinkedIn. Ali Hassan is based in Lahore, Pakistan, and works remotely in US, UK, European, Gulf and Australian hours.
+
+## Case studies
+
+- [The booking system behind 353 appointments in one month](https://alibuildswithai.github.io/work/353-appointments/index.md): Follow-up stopped after three days and quiet leads were lost. I rebuilt the whole path, from the first text to no-show recovery.
+- [A Python and Claude audit system that reads a whole CRM](https://alibuildswithai.github.io/work/crm-audit-system/index.md): Exports every workflow and conversation, looks for dead ends and weak scripts, and turns them into a ranked list of fixes.
+- [A complete AI sales system for a personal training studio](https://alibuildswithai.github.io/work/ai-sales-system/index.md): It texts and calls new leads, asks the qualifying questions, books the consultation, sends reminders and follows up with no-shows. Watch the 3-minute demo.
+- [15 A2P 10DLC campaigns approved for 14 US companies](https://alibuildswithai.github.io/work/a2p-10dlc-approvals/index.md): Mortgage lending, debt help, financial planning, roofing, auto repair and more. The full process, the rejection codes and how I fix them.
+- [Three lead sources, several reps, one pipeline](https://alibuildswithai.github.io/work/outdoor-living-contractor/index.md): A complete lead-to-consultation system for an outdoor living contractor, with a voice agent that books the right rep for each area.
+- [The failure nobody could see](https://alibuildswithai.github.io/work/silent-failure/index.md): An AI receptionist was taking after-hours calls, but some of its summaries never reached the team. Nothing showed an error.
+- [What gets a reply: a study of 203,829 texts](https://alibuildswithai.github.io/work/what-gets-a-reply/index.md): Which opener works, which touch earns the answer, and who keeps getting texts after they've already replied.
+- [Why one campaign got 20 of the 27 appointments](https://alibuildswithai.github.io/work/campaign-comparison/index.md): Same company, very different results. A comparison across 415,772 messages showed what the winner did differently.
+- [18 reported bookings were really 12 people](https://alibuildswithai.github.io/work/honest-booking-count/index.md): Bookings were being counted from alerts, and alerts can repeat. We matched them to people and reported the smaller, true number.
+- [Reading 465,861 messages to check that "stop" means stop](https://alibuildswithai.github.io/work/opt-out-audit/index.md): A quality check of a whole recruiting campaign: opt-outs, timing, delivery and repeats across 23,839 conversations.
+- [Cutting repeat texts by more than 90%](https://alibuildswithai.github.io/work/repeat-texts/index.md): Leads were slipping from one campaign into another and getting the same message twice. An audit of 17,923 conversations showed the fixes were holding.
+- [Fixing an AI agent that made promises](https://alibuildswithai.github.io/work/agent-guardrails/index.md): A text agent was inventing arrival times for emergency customers. Reading nine calls and the full text history showed why.
+- [Why a financial firm kept getting double-booked](https://alibuildswithai.github.io/work/double-bookings/index.md): The advisors' Outlook calendar reached the CRM through a feed that refreshed only every 8 to 24 hours.
+- [Looking after 70 Twilio accounts, 40 of them live](https://alibuildswithai.github.io/work/twilio-accounts/index.md): Numbers, AI calling, carrier registration, SIP trunks, delivery problems and support cases for US clients.
+- [A 13-workflow booking system for an auto repair shop](https://alibuildswithai.github.io/work/auto-shop-booking-design/index.md): Calls, texts, reminders and return visits in one build-ready design, plus a small investigation into a Google button.
+- [Arabic and English AI receptionists for four industries](https://alibuildswithai.github.io/work/arabic-receptionists/index.md): Sara, Noura, Faisal and Reem: four receptionist designs for Saudi businesses, built around local habits as much as language.
+- [Stopping odd characters from raising SMS costs](https://alibuildswithai.github.io/work/sms-cleanup-worker/index.md): AI agents like curly quotes and emojis. One of them can turn a one-part text into three. A small Worker cleans them first.
+- [When to text, and how far ahead to book](https://alibuildswithai.github.io/work/when-to-text/index.md): Texts were going out at 7 AM. The client's own data said the afternoon earned far more replies.
+- [136, 140 or 143? Why three lead counts disagreed](https://alibuildswithai.github.io/work/lead-count-mismatch/index.md): The client, the CRM and the workflow each reported a different number for the same 20 days. All three were right.
+- [First text in 30 seconds, first call within a minute](https://alibuildswithai.github.io/work/speed-to-lead/index.md): A follow-up sequence that is fast without being annoying, built after one lead complained about four calls in a day.
+- [Spotting fake websites and fake brand profiles](https://alibuildswithai.github.io/work/anti-phishing-tool/index.md): My final-year project: a tool that finds lookalike domains, compares them with the real site and watches for fake profiles.
+- [How safe are electric vehicle apps? A peer-reviewed study](https://alibuildswithai.github.io/work/ev-app-security/index.md): Published in the World Electric Vehicle Journal: 20 mobile apps, tested from the inside and the outside.
+
+## Roles
+
+- [AI Automation Engineer](https://alibuildswithai.github.io/hire/ai-automation-engineer/index.md): Ali Hassan is a remote AI automation engineer: 200+ AI voice and chat agents in production, GoHighLevel, Zapier, Make, n8n, Python, webhooks, MCP and Claude.
+- [GoHighLevel and CRM Specialist](https://alibuildswithai.github.io/hire/gohighlevel-crm-specialist/index.md): Remote GoHighLevel specialist: 2,000+ GHL workflows including snapshots, 30+ end-to-end builds, AI agents, A2P 10DLC, Zapier, HubSpot and Zoho CRM.
+- [Sales Development Representative](https://alibuildswithai.github.io/hire/sales-development-representative/index.md): Remote SDR for US hours: B2B prospecting, inbound and outbound leads, qualification, appointment setting, Sales Navigator, Apollo and clean CRM work.
+- [Marketing Automation Specialist](https://alibuildswithai.github.io/hire/marketing-automation-specialist/index.md): Remote marketing automation specialist: SMS and email journeys, segmentation, A/B testing and campaign analysis in GoHighLevel, HubSpot and Zapier.
+- [Twilio and Voice AI Specialist](https://alibuildswithai.github.io/hire/twilio-voice-ai-specialist/index.md): Remote Twilio specialist: 70 accounts managed, 15 A2P 10DLC campaigns approved for 14 US companies, AI voice agents, SIP, opt-outs and message health.
+- [Implementation and Onboarding Specialist](https://alibuildswithai.github.io/hire/implementation-onboarding-specialist/index.md): Remote implementation specialist: 30+ end-to-end CRM and AI builds, client calls with US business owners, onboarding forms, documentation and training.
+
+## Optional
+
+- [Everything in one file](https://alibuildswithai.github.io/llms-full.txt)
+- [Resume as JSON](https://alibuildswithai.github.io/resume.json)

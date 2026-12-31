@@ -1,0 +1,74 @@
+/* Fonts, colours and plain text. Change a colour here and it changes everywhere. */
+
+@font-face{font-family:"Funnel Display";src:url(fonts/funnel-display.woff2) format("woff2");font-weight:300 800;font-display:swap}
+@font-face{font-family:"Funnel Sans";src:url(fonts/funnel-sans.woff2) format("woff2");font-weight:300 800;font-display:swap}
+@font-face{font-family:"Funnel Sans";src:url(fonts/funnel-sans-italic.woff2) format("woff2");font-weight:300 800;font-style:italic;font-display:swap}
+/* Shown for a moment while the fonts load: Arial, sized to take the same space, so nothing jumps */
+@font-face{font-family:"Funnel Display Fallback";src:local("Arial Bold"),local("Arial-BoldMT");size-adjust:100.5%;ascent-override:99.5%;descent-override:24.9%;line-gap-override:0%}
+@font-face{font-family:"Funnel Sans Fallback";src:local("Arial"),local("ArialMT");font-weight:300 500;size-adjust:100.2%;ascent-override:99.9%;descent-override:25%;line-gap-override:0%}
+@font-face{font-family:"Funnel Sans Fallback";src:local("Arial Bold"),local("Arial-BoldMT");font-weight:600 800;size-adjust:94.4%;ascent-override:105.9%;descent-override:26.5%;line-gap-override:0%}
+
+:root{
+  color-scheme:light;
+  --page:#fff; --card:#fff; --ink:#0c1633; --muted:#4b5674; --line:#d7dff0;
+  --tint:#eaf1ff; --peach:#fff0e6; --chip:#e4ecff; --chip-ink:#17307f;
+  --brand:#1b4fff; --link:#1741d4; --good:#0f8a5f; --good-ink:#0b7049; --bad:#d9482b; --bad-ink:#b53a1c; --soft:#a9bdf5;
+  --good-bg:#e0f5ec; --bad-bg:#ffe9e2; --mark:#ffd3b8;
+  --night:#0e1d52; --night2:#16297a; --dusk:#1f3fa6; --horizon:#ffc2a0;
+  --lift:0 1px 2px rgb(12 22 51/.07),0 14px 34px -10px rgb(12 22 51/.2);
+  --display:"Funnel Display","Funnel Display Fallback",system-ui,-apple-system,Arial,sans-serif;
+  --sans:"Funnel Sans","Funnel Sans Fallback",system-ui,-apple-system,Arial,sans-serif;
+  --mono:ui-monospace,"Cascadia Code",Consolas,Menlo,monospace;
+}
+@dark{
+  color-scheme:dark;
+  --page:#0b1126; --card:#141d3b; --ink:#e9edf9; --muted:#aab6d8; --line:#2a3661;
+  --tint:#101a38; --peach:#231b33; --chip:#1c2a58; --chip-ink:#c5d3ff;
+  --brand:#3f68ff; --link:#93b2ff; --good:#2fb583; --good-ink:#6fd9ae; --bad:#f0704f; --bad-ink:#ff9d82; --soft:#3d528f;
+  --good-bg:#12322f; --bad-bg:#3a1f2a; --mark:#6a3d44;
+  --lift:0 1px 2px rgb(0 0 0/.3),0 14px 34px -10px rgb(0 0 0/.55);
+}
+
+*,::before,::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:88px;background:var(--page)}
+body{margin:0;background:var(--page);color:var(--ink);font:400 1.0625rem/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-wrap:break-word}
+h1,h2,h3{margin:0;font-family:var(--display);font-weight:650;line-height:1.1;letter-spacing:-.018em;text-wrap:balance}
+h1{font-size:clamp(2.1rem,1.3rem + 3vw,3.25rem);line-height:1.05}
+h2{font-size:clamp(1.65rem,1.2rem + 1.7vw,2.4rem)}
+h3{font-size:1.25rem;line-height:1.25;letter-spacing:-.01em}
+p,ul,ol,dl,dd,figure,blockquote,fieldset{margin:0;padding:0}
+p,li,dd{text-wrap:pretty}
+ul,ol{list-style:none}
+fieldset{border:0;min-width:0}
+b,strong{font-weight:650}
+small{font-size:.875rem}
+img,svg,video{display:block;max-width:100%;height:auto}
+a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+code{font-family:var(--mono);font-size:.88em;background:var(--chip);padding:.1em .35em;border-radius:5px}
+[hidden]{display:none!important}
+[id]{scroll-margin-top:16px}
+main:focus{outline:0}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:6px}
+::selection{background:#1b4fff;color:#fff}
+
+.wrap{width:100%;max-width:1320px;margin-inline:auto;padding-inline:clamp(20px,4.4vw,56px)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.nb{white-space:nowrap}
+.i{flex:none}
+.lead{font-size:clamp(1.1rem,1.04rem + .3vw,1.25rem);line-height:1.5;max-width:31.9em}
+.quiet{color:var(--muted);font-size:.9375rem}
+.skip{position:fixed;top:8px;left:8px;z-index:60;padding:12px 18px;border-radius:12px;background:#fff;color:#0c1633;font-weight:600;transform:translateY(-200%)}
+.skip:focus{transform:none}
+
+@media (prefers-reduced-motion:no-preference){
+  html{scroll-behavior:smooth}
+  @view-transition{navigation:auto}
+  ::view-transition-group(*){animation-duration:.32s}
+  ::view-transition-old(root),::view-transition-new(root){animation-duration:.2s}
+}
+@media (prefers-reduced-motion:reduce){
+  *,::before,::after{animation:none!important;transition:none!important}
+}

@@ -1,0 +1,86 @@
+{
+  "slug": "353-appointments",
+  "title": "The booking system behind 353 appointments in one month",
+  "short": "353 appointments in a month",
+  "card": "Follow-up stopped after three days and quiet leads were lost. I rebuilt the whole path, from the first text to no-show recovery.",
+  "lead": "A US debt relief and credit repair company was paying for leads that went quiet after three days. I rebuilt its follow-up in GoHighLevel with AI agents that text, call, qualify and book. In August 2026 the system booked 353 qualified appointments. It averages 200+ a month.",
+  "featured": 1,
+  "date": "2026-08",
+  "period": "2026",
+  "client": "US debt relief and credit repair company",
+  "part": "I designed and built all five parts",
+  "state": "Live",
+  "metrics": [
+    { "n": "353", "t": "qualified appointments booked in August 2026" },
+    { "n": "200+", "t": "appointments a month on average" },
+    { "n": "14 days", "t": "of follow-up instead of about three, then 30-day and weekly" }
+  ],
+  "topics": ["ai-agents", "crm", "marketing", "sales"],
+  "skills": ["gohighlevel", "assistable-ai", "twilio", "zoho-crm", "webhooks", "ai-voice-agents", "ai-chat-agents", "lead-nurturing", "appointment-setting", "objection-handling", "sms-marketing", "email-marketing"],
+  "roles": ["gohighlevel-crm-specialist", "ai-automation-engineer", "marketing-automation-specialist", "sales-development-representative"],
+  "art": { "kind": "marks", "n": 353 },
+  "sections": [
+    {
+      "h": "What was going wrong",
+      "blocks": [
+        { "p": "The company was spending money on leads from several sources, and its own team took the consultations. In between sat a couple of basic automations and no AI." },
+        { "p": "Before building anything, I looked at where leads were being lost. There were three places." },
+        { "list": [
+          "**Follow-up ended too early.** After about three days, a lead who wasn't ready was never contacted again in a planned way.",
+          "**Replies had no real conversation behind them.** Questions and objections need an answer while interest is high.",
+          "**Booked people didn't always show up.** A booking is only worth something if the person attends."
+        ] },
+        { "visual": {
+          "kind": "spans",
+          "caption": "How long the company kept in touch with a quiet lead, before and after",
+          "rows": [
+            { "label": "Before", "tone": "bad", "parts": [ { "t": "3 days", "w": 3 }, { "t": "No planned follow-up", "w": 27, "off": true } ] },
+            { "label": "After", "tone": "good", "parts": [ { "t": "14 days of texts, emails and AI calls", "w": 14 }, { "t": "30-day sequence, then weekly", "w": 16, "soft": true } ] }
+          ]
+        } }
+      ]
+    },
+    {
+      "h": "What I built",
+      "blocks": [
+        { "p": "One system that follows each lead from the first contact to the consultation. I built all five parts myself." },
+        { "visual": {
+          "kind": "flow",
+          "caption": "If someone doesn't reply, they move to a slower follow-up instead of being dropped",
+          "nodes": [
+            { "t": "Capture", "d": "Every lead source feeds one GoHighLevel account with several calendars." },
+            { "t": "Follow up", "d": "Texts, emails and AI calls over 14 days, then a 30-day sequence, then weekly." },
+            { "t": "Talk", "d": "Text and voice agents ask questions that help people explain their own problem." },
+            { "t": "Book", "d": "The agent books the calendar, and the lead syncs to the client's Zoho CRM." },
+            { "t": "Protect", "d": "A separate reminder agent asks for a \"yes\" 24 hours before the call." }
+          ]
+        } },
+        { "p": "The last part, Protect, is the one many systems leave out. Someone who misses the call gets two weeks of invitations to rebook, then a weekly check-in." }
+      ]
+    },
+    {
+      "h": "Three decisions that mattered more than the tools",
+      "blocks": [
+        { "list": [
+          "**Keep improving the first touch.** I kept refining the opening follow-up with the client after launch, because it's the first thing every lead sees.",
+          "**Fit the team, not the tool.** His team already managed leads well in Zoho, so I synced new and booked leads there, under the right appointment owner, instead of moving them.",
+          "**Be open about compliance.** Texting about debt relief is heavily restricted. We explained the business, the lead sources and the opt-in to Twilio openly, and the campaign was approved."
+        ] }
+      ]
+    },
+    {
+      "h": "The result",
+      "blocks": [
+        { "p": "353 qualified appointments in August 2026, and 200+ in an average month. Skye AI's co-founder mentions the same number in his public recommendation, and the company's signed letter confirms it." },
+        { "visual": { "kind": "image", "src": "proof-calendar.webp", "alt": "Part of a GoHighLevel calendar for August 2026, packed with booked appointments. Every name is blurred.", "caption": "Part of the client's calendar for August 2026, with names blurred" } },
+        { "note": "Did I book 353 meetings myself? No, the system did. I built the qualification questions, booking rules and follow-up, and worked with the client to improve it." }
+      ]
+    }
+  ],
+  "quotes": [ { "id": "michaell-nichols", "text": "One appointment-setting system he built booked 353 qualified appointments in a single month for one of our clients." } ],
+  "related": ["ai-sales-system", "speed-to-lead", "crm-audit-system"],
+  "seo": {
+    "title": "GoHighLevel case study: 353 appointments in one month",
+    "description": "How a GoHighLevel and AI agent system booked 353 qualified appointments in one month for a US debt relief company: capture, follow-up, booking and no-show recovery."
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "repeat-texts",
+  "title": "Cutting repeat texts by more than 90%",
+  "short": "Repeat texts cut by 90%",
+  "card": "Leads were slipping from one campaign into another and getting the same message twice. An audit of 17,923 conversations showed the fixes were holding.",
+  "lead": "A US recruiting agency had leads passing from one campaign into another, and a faulty condition that sent some messages more than once. I worked on the fixes, then on checking the full message history to see whether they held.",
+  "date": "2026-09",
+  "period": "July to September 2026",
+  "client": "US recruiting agency",
+  "part": "I worked on it with the Skye AI team",
+  "state": "Delivered",
+  "metrics": [
+    { "n": "90%+", "t": "fewer repeat messages from July to mid-September" },
+    { "n": "17,923", "t": "conversations checked" },
+    { "n": "96.3%", "t": "of messages delivered" }
+  ],
+  "topics": ["crm", "python", "marketing"],
+  "skills": ["python", "gohighlevel", "claude", "workflow-auditing", "sms-marketing", "sms-compliance", "data-analysis"],
+  "roles": ["marketing-automation-specialist", "gohighlevel-crm-specialist"],
+  "art": { "kind": "fall" },
+  "sections": [
+    {
+      "h": "What was changed",
+      "blocks": [
+        { "list": [
+          "A filter so that leads from one campaign aren't pulled into the other",
+          "Corrected wait conditions and message mapping in the weekly follow-ups",
+          "A response field repaired after a platform update broke it",
+          "One global opt-out workflow, and another that stops texting numbers that return errors"
+        ] }
+      ]
+    },
+    {
+      "h": "Checking that it held",
+      "blocks": [
+        { "p": "A fix isn't finished when it's published. It's finished when the message history shows it worked. The audit read every conversation in the period: repeat messages were down by more than 90%, 96.3% of messages were delivered, 18.8% of leads replied, and no text went out with a broken merge field." },
+        { "visual": { "kind": "bars", "caption": "Opt-outs in the period: 1,597 in total", "rows": [
+          { "label": "Handled correctly", "value": 1568, "tone": "good" },
+          { "label": "Missed, then flagged by the audit", "value": 29, "tone": "bad" }
+        ] } },
+        { "note": "The 29 missed opt-outs are the reason to run an audit like this. They were found because someone looked." }
+      ]
+    }
+  ],
+  "quotes": [ { "id": "mike-audit", "text": "Loving these detail audit reports gents. Very helpful. thanks!" } ],
+  "related": ["opt-out-audit", "crm-audit-system", "honest-booking-count"],
+  "seo": {
+    "title": "Fixing duplicate SMS in GoHighLevel: repeats down 90%",
+    "description": "How duplicate text messages between GoHighLevel campaigns were cut by more than 90%, and how an audit of 17,923 conversations proved the fixes held."
+  }
+}

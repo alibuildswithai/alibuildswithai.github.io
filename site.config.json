@@ -1,0 +1,9 @@
+{
+  "_help": "Settings for the whole site. siteUrl is the public address, with a slash at the end. Every page, the sitemap, the share pictures and the resume use it. openToWork: false takes the open to work lines off. showClientNames: false hides the list of approved companies. bookingUrl (a calendar link) adds a way to book a call. githubUrl is the code of this site, and the footer links to it. An empty value takes a link off.",
+  "siteUrl": "https://alibuildswithai.github.io/",
+  "siteName": "Ali Hassan",
+  "openToWork": true,
+  "showClientNames": true,
+  "bookingUrl": "",
+  "githubUrl": "https://github.com/alibuildswithai/alibuildswithai.github.io"
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "silent-failure",
+  "title": "The failure nobody could see",
+  "short": "The silent failure",
+  "card": "An AI receptionist was taking after-hours calls, but some of its summaries never reached the team. Nothing showed an error.",
+  "lead": "An AI agent answered after-hours calls for a US service business and texted a summary to the team. Some summaries never arrived, and no system reported a problem. I worked on finding the cause, then on an audit of everything around it.",
+  "featured": 6,
+  "date": "2026-08",
+  "period": "August 2026",
+  "client": "US service business",
+  "part": "I worked on it with the Skye AI team",
+  "state": "Delivered",
+  "metrics": [
+    { "n": "1,600", "t": "characters: the text limit that hid the fault" },
+    { "n": "18", "t": "findings, ranked by risk" },
+    { "n": "3", "t": "phases in the repair plan" }
+  ],
+  "topics": ["ai-agents", "twilio", "integrations"],
+  "skills": ["assistable-ai", "gohighlevel", "twilio", "webhooks", "debugging", "workflow-auditing", "ai-voice-agents", "technical-writing"],
+  "roles": ["twilio-voice-ai-specialist", "ai-automation-engineer", "implementation-onboarding-specialist"],
+  "art": { "kind": "break" },
+  "sections": [
+    {
+      "h": "Following the message",
+      "blocks": [
+        { "p": "When something disappears without an error, I follow it from the start and check each handover." },
+        { "visual": { "kind": "flow", "caption": "Every step worked. The last one dropped long messages without saying so.", "breakAt": 3, "nodes": [
+          { "t": "Phone call", "d": "The agent answers and takes the details." },
+          { "t": "Webhook", "d": "The call summary is sent to the CRM." },
+          { "t": "Workflow", "d": "The summary is joined with the caller's details." },
+          { "t": "Text message", "d": "Anything over 1,600 characters was dropped, with no error." },
+          { "t": "The team", "d": "Short summaries arrived. Long ones didn't." }
+        ] } },
+        { "p": "Twilio doesn't send a text body longer than [1,600 characters](https://www.twilio.com/docs/api/errors/21617). The longest calls made the longest summaries, so the most detailed ones were the most likely to vanish." }
+      ]
+    },
+    {
+      "h": "The fix, and what else turned up",
+      "blocks": [
+        { "p": "A hard limit on the summary length means every alert now gets through. The same audit listed 17 more findings, such as caller surnames that weren't captured and no backup when a text fails." },
+        { "visual": { "kind": "bars", "caption": "18 findings by severity", "unit": "", "rows": [
+          { "label": "Critical", "value": 2, "tone": "bad" },
+          { "label": "High", "value": 5, "tone": "bad" },
+          { "label": "Medium", "value": 7 },
+          { "label": "Low", "value": 4 }
+        ] } },
+        { "p": "The plan had three phases: this week, two weeks and 30 days, so the client could see what would change and when." }
+      ]
+    }
+  ],
+  "quotes": [ { "id": "daniel-ricalday", "text": "I was on the CSM team, and whenever something broke on the tech side, Ali was my guy." } ],
+  "related": ["agent-guardrails", "crm-audit-system", "twilio-accounts"],
+  "seo": {
+    "title": "Debugging an AI voice agent: the silent 1,600-character fault",
+    "description": "How an AI receptionist's call summaries vanished without an error, how the cause was traced to Twilio's 1,600-character limit, and the 18-point audit that followed."
+  }
+}

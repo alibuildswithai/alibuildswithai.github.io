@@ -1,0 +1,12 @@
+# Only useful on this computer
+.look/
+node_modules/
+
+# Never publish these
+*private*
+*PRIVATE*
+.env*
+*.log
+Thumbs.db
+desktop.ini
+.DS_Store

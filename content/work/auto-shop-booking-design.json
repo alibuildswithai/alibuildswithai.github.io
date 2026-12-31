@@ -1,0 +1,47 @@
+{
+  "slug": "auto-shop-booking-design",
+  "title": "A 13-workflow booking system for an auto repair shop",
+  "short": "13-workflow booking design",
+  "card": "Calls, texts, reminders and return visits in one build-ready design, plus a small investigation into a Google button.",
+  "lead": "A US auto repair shop needed calls, texts, reminders and return visits handled in one place. I worked on the complete design: 13 workflows, two AI agents and every message, ready to build.",
+  "date": "2026-07",
+  "period": "July 2026",
+  "client": "US auto repair shop",
+  "part": "I worked on the specification with the Skye AI team",
+  "state": "Design",
+  "metrics": [
+    { "n": "13", "t": "workflows specified" },
+    { "n": "2", "t": "AI agents, one for calls and one for texts" },
+    { "n": "190 and 350", "t": "days until oil and inspection reminders" }
+  ],
+  "topics": ["ai-agents", "crm"],
+  "skills": ["gohighlevel", "solution-design", "ai-voice-agents", "ai-chat-agents", "twilio", "google-business-profile", "technical-writing"],
+  "roles": ["implementation-onboarding-specialist", "gohighlevel-crm-specialist"],
+  "art": { "kind": "nodes", "n": 13 },
+  "sections": [
+    {
+      "h": "What the system covers",
+      "blocks": [
+        { "list": [
+          "Call and text intake, with a text back after every missed call",
+          "Confirmations and reminders that people answer with one letter: C to confirm, R to reschedule",
+          "No-show detection by text, a daily drop-off summary and review requests",
+          "Return visits: 190 days for oil and 350 days for inspection, plus safety alerts and win-back messages",
+          "The Twilio approval steps that had to come before the first text"
+        ] }
+      ]
+    },
+    {
+      "h": "The mystery button",
+      "blocks": [
+        { "p": "The shop's Google listing had a \"Book online\" button, and nobody knew who controlled it. The tracking codes in its link gave the answer: an outside booking provider. That had to be settled first, so that every booking would land in the new system." }
+      ]
+    }
+  ],
+  "quotes": [],
+  "related": ["silent-failure", "outdoor-living-contractor", "a2p-10dlc-approvals"],
+  "seo": {
+    "title": "Auto repair CRM design: 13 GoHighLevel workflows",
+    "description": "A build-ready GoHighLevel design for an auto repair shop: 13 workflows, two AI agents, missed-call text-back, reply-to-confirm reminders and return visits."
+  }
+}

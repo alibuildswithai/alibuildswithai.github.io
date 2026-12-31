@@ -1,0 +1,61 @@
+{
+  "_help": "The example conversation on the home page. Everything in it is made up. from: lead, agent, office (a note to the owner) or step (something the system does). sky: 1 is night, 0 is morning.",
+  "business": "Example Roofing Co.",
+  "label": "An example. The company, the names and the messages are made up. The steps are ones I build.",
+  "scenarios": [
+    {
+      "id": "replies",
+      "name": "Replies",
+      "end": "Booked in four minutes, on a Friday night.",
+      "events": [
+        { "at": "Friday, 8:42 PM", "from": "step", "sky": 1, "text": "Dana fills in the website form. The office closed at five.", "ran": "Form submitted" },
+        { "at": "Friday, 8:42 PM", "from": "agent", "sky": 1, "text": "Hi Dana, this is Ava, the AI assistant at Example Roofing Co. Thanks for asking about your roof. Is it leaking right now?", "ran": "Text sent in under 30 seconds" },
+        { "at": "Friday, 8:43 PM", "from": "lead", "sky": 1, "text": "Only when it rains. Can someone look at it soon?" },
+        { "at": "Friday, 8:43 PM", "from": "agent", "sky": 1, "text": "Yes. Is it a house you own?", "ran": "One question at a time" },
+        { "at": "Friday, 8:44 PM", "from": "lead", "sky": 1, "text": "Yes. The roof is about 15 years old." },
+        { "at": "Friday, 8:44 PM", "from": "step", "sky": 1, "text": "Homeowner, 15-year-old roof, leaks in rain. Saved to the CRM.", "ran": "Contact updated" },
+        { "at": "Friday, 8:44 PM", "from": "agent", "sky": 1, "text": "Thanks, that helps. I can offer Monday at 10:30 AM or Tuesday at 2 PM for an inspection. Which is better?", "ran": "Calendar checked" },
+        { "at": "Friday, 8:46 PM", "from": "lead", "sky": 1, "text": "Monday 10:30" },
+        { "at": "Friday, 8:46 PM", "from": "agent", "sky": 1, "good": true, "text": "You're booked for Monday at 10:30 AM. Reply R to move it, or STOP to end texts.", "ran": "Appointment booked" },
+        { "at": "Friday, 8:46 PM", "from": "office", "sky": 1, "text": "New booking: Dana, Monday 10:30 AM. Homeowner, 15-year-old roof, leaks in rain.", "ran": "Owner told, with the answers" },
+        { "at": "Monday, 8:30 AM", "from": "agent", "sky": 0.25, "text": "Good morning Dana. Your roof inspection is at 10:30 today. Reply C to confirm.", "ran": "Reminder" },
+        { "at": "Monday, 8:31 AM", "from": "lead", "sky": 0.2, "text": "C" },
+        { "at": "Monday, 9:00 AM", "from": "step", "sky": 0, "text": "The office opens. The first job of the week is already on the calendar." }
+      ]
+    },
+    {
+      "id": "quiet",
+      "name": "Goes quiet",
+      "end": "Five touches in four days. Nobody at the office had to remember any of it.",
+      "events": [
+        { "at": "Friday, 8:42 PM", "from": "step", "sky": 1, "text": "Dana fills in the website form. The office closed at five.", "ran": "Form submitted" },
+        { "at": "Friday, 8:42 PM", "from": "agent", "sky": 1, "text": "Hi Dana, this is Ava, the AI assistant at Example Roofing Co. Thanks for asking about your roof. Is it leaking right now?", "ran": "Text sent in under 30 seconds" },
+        { "at": "Friday, 8:43 PM", "from": "step", "sky": 1, "text": "No reply yet, so the AI agent calls. It reaches voicemail and leaves a short message.", "ran": "First call within a minute" },
+        { "at": "Friday, 8:56 PM", "from": "step", "sky": 1, "text": "One more call. Still no answer, and it's almost 9 PM, so it stops for the night.", "ran": "No calls after 9 PM" },
+        { "at": "Saturday, 11:15 AM", "from": "agent", "sky": 0.15, "text": "Hi Dana, it's Ava, the AI assistant at Example Roofing Co. A photo of the leak is enough for us to say how urgent it is. Want to send one?", "ran": "Day 1, a new angle" },
+        { "at": "Monday, 2:10 PM", "from": "agent", "sky": 0, "text": "Hi Dana, an inspection takes about 30 minutes and you don't need to be home. Would this week work?", "ran": "Day 3, a new angle" },
+        { "at": "Tuesday, 6:20 PM", "from": "lead", "sky": 0.55, "text": "Sorry, crazy week! Is Thursday possible?" },
+        { "at": "Tuesday, 6:20 PM", "from": "step", "sky": 0.55, "text": "A reply ends the sequence. No more automatic messages go out.", "ran": "Follow-up stopped" },
+        { "at": "Tuesday, 6:21 PM", "from": "agent", "sky": 0.6, "text": "No problem at all. Thursday at 11 AM or 3 PM?", "ran": "Calendar checked" },
+        { "at": "Tuesday, 6:22 PM", "from": "lead", "sky": 0.6, "text": "3 works" },
+        { "at": "Tuesday, 6:22 PM", "from": "agent", "sky": 0.6, "good": true, "text": "You're booked for Thursday at 3 PM. Reply R to move it, or STOP to end texts.", "ran": "Appointment booked" }
+      ]
+    },
+    {
+      "id": "no-show",
+      "name": "Doesn't show",
+      "end": "A missed visit became a finished one, two days later.",
+      "events": [
+        { "at": "Sunday, 10:30 AM", "from": "agent", "sky": 0.1, "text": "Hi Dana, a reminder from Example Roofing Co: your inspection is tomorrow at 10:30 AM. Reply C to confirm or R to move it.", "ran": "24-hour reminder" },
+        { "at": "Monday, 8:30 AM", "from": "agent", "sky": 0.2, "text": "Good morning Dana. See you at 10:30 today.", "ran": "2-hour reminder" },
+        { "at": "Monday, 10:30 AM", "from": "step", "sky": 0, "text": "The inspector arrives. Nobody is home." },
+        { "at": "Monday, 11:00 AM", "from": "office", "sky": 0, "text": "Did Dana show up? Yes / No / Undecided", "ran": "Owner taps No" },
+        { "at": "Monday, 11:05 AM", "from": "agent", "sky": 0, "text": "Hi Dana, it's Ava, the AI assistant. Sorry we missed you this morning. Would tomorrow at 2 PM or Wednesday at 9 AM be easier?", "ran": "No-show recovery" },
+        { "at": "Monday, 12:20 PM", "from": "lead", "sky": 0, "text": "So sorry, my son got sick. Wednesday 9 please" },
+        { "at": "Monday, 12:20 PM", "from": "agent", "sky": 0, "good": true, "text": "I hope he feels better soon. Wednesday at 9 AM is yours.", "ran": "New time booked" },
+        { "at": "Wednesday, 9:30 AM", "from": "office", "sky": 0, "text": "Did Dana show up? Yes / No / Undecided", "ran": "Owner taps Yes" },
+        { "at": "Wednesday, 9:31 AM", "from": "step", "sky": 0, "text": "Dana moves to Consultation complete.", "ran": "Pipeline updated" }
+      ]
+    }
+  ]
+}

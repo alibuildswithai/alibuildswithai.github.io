@@ -1,0 +1,154 @@
+{
+  "_help": "Newest first. from and to use YYYY-MM. Use \"present\" for a current job. Titles must match the signed letters. short = the degree in a few words, for the home page.",
+  "work": [
+    {
+      "id": "skye-ai",
+      "company": "Skye AI",
+      "url": "",
+      "title": "GoHighLevel (GHL) & AI Automation Specialist",
+      "place": "Miami / Fort Lauderdale, Florida",
+      "mode": "Remote, full time",
+      "from": "2025-09",
+      "to": "present",
+      "about": "An AI automation agency that builds and runs CRM, texting and AI agent systems for US businesses.",
+      "summary": "I build and run the client systems: GoHighLevel, AI voice and chat agents, Twilio and the integrations between them. I also join calls with US business owners and train teammates.",
+      "points": [
+        "Built an AI appointment-setting system that booked **353 qualified appointments in one month** for a debt relief client, and averages 200+ a month. [Case study](/work/353-appointments/)",
+        "Built **2,000+ GoHighLevel workflows**, including snapshot deployments, for lead capture, qualification, booking, rep assignment, follow-up and no-show recovery.",
+        "Put **200+ AI voice and chat agents** into production with Assistable AI, Retell AI, CloseBot and ElevenLabs, including call scripts, qualifying questions and objection handling.",
+        "Managed **70 Twilio accounts**, 40 of them live, and got **15 A2P 10DLC campaigns** approved for 14 US companies. [How it works](/work/a2p-10dlc-approvals/)",
+        "Built an audit process with Python, MCP and Claude Code. One account export covered 465,861 messages. [Case study](/work/crm-audit-system/)",
+        "Connected GoHighLevel with Zoho, HubSpot, Spectora and Priceguide AI through APIs, webhooks, Zapier, Make and n8n.",
+        "Lead client calls with US business owners, and trained two teammates on client accounts, agents, Twilio and DNS."
+      ],
+      "skills": ["gohighlevel", "assistable-ai", "retell-ai", "closebot", "elevenlabs", "twilio", "a2p-10dlc", "python", "mcp", "claude-code", "zapier", "make", "n8n", "zoho-crm", "hubspot"],
+      "proof": "Confirmed in a signed company letter and by colleagues on LinkedIn"
+    },
+    {
+      "id": "ghl-success-path",
+      "company": "GHL Success Path",
+      "url": "",
+      "title": "B2B Sales Representative, then GoHighLevel Specialist",
+      "place": "Remote",
+      "mode": "Part time",
+      "from": "2025-08",
+      "to": "2026-10",
+      "about": "A GoHighLevel agency that trains specialists and places them with client teams.",
+      "summary": "Started in sales, then moved into delivery. This team placed me on the Skye AI account.",
+      "points": [
+        "Researched, prospected and qualified US business owners for GoHighLevel and AI automation services, by phone, email and LinkedIn.",
+        "Booked discovery calls for senior staff and kept the CRM pipeline current.",
+        "Trained in consultative selling: finding the gap in how a business handles leads, and showing what it costs.",
+        "Moved into building workflows, funnels, calendars, snapshots, agents and Twilio registrations."
+      ],
+      "skills": ["outbound-prospecting", "cold-calling", "email-outreach", "linkedin-sales-navigator", "apollo", "lead-qualification", "appointment-setting", "pipeline-management", "consultative-selling", "gohighlevel"],
+      "proof": "My manager and my mentor there both recommend me on LinkedIn"
+    },
+    {
+      "id": "nexgen-guards",
+      "company": "NexGen Guards",
+      "url": "",
+      "title": "Cybersecurity Analyst Intern, then Chief Management Officer",
+      "place": "Islamabad, Pakistan",
+      "mode": "Startup",
+      "from": "2024-09",
+      "to": "2025-06",
+      "about": "An AI-driven cybersecurity startup.",
+      "summary": "Joined as an intern in September 2024 and ran the teams from December 2024.",
+      "points": [
+        "Managed cross-functional teams in AI and automation, cybersecurity, web development and research.",
+        "Led monthly strategy sessions for a 20-person team, lining up engineering, marketing and operations.",
+        "Used GoHighLevel and Zapier for the first time, for internal automation and the CRM.",
+        "As an intern, worked on security analysis, vulnerability assessment and incident response."
+      ],
+      "skills": ["team-leadership", "gohighlevel", "zapier", "vulnerability-assessment", "project-management"],
+      "proof": "Confirmed in a signed company letter"
+    }
+  ],
+  "teaching": [
+    {
+      "id": "preply",
+      "company": "Preply",
+      "title": "Python Tutor",
+      "mode": "Remote",
+      "from": "2025-07",
+      "to": "2025-09",
+      "points": ["Taught Python one to one, online."],
+      "skills": ["python", "teaching"]
+    },
+    {
+      "id": "ncsa",
+      "company": "National Cyber Security Academy",
+      "title": "Digital Forensics Trainer",
+      "mode": "10-day program",
+      "from": "2025-08",
+      "to": "2025-09",
+      "points": ["Taught digital forensics with FTK Imager, Autopsy, Volatility, Wireshark, ExifTool, RegRipper and TryHackMe."],
+      "skills": ["digital-forensics", "wireshark", "teaching"]
+    }
+  ],
+  "earlier": [
+    {
+      "id": "air-university-intern",
+      "company": "Air University",
+      "title": "Summer Intern",
+      "mode": "Islamabad",
+      "from": "2024-07",
+      "to": "2024-08",
+      "points": ["Worked on an anti-phishing and brand protection tool, supervised by Dr. Zunera Jalil and sponsored by Cytomate, a cybersecurity company in Qatar."],
+      "skills": ["python", "machine-learning-basics", "security-research"]
+    },
+    {
+      "id": "mlsa",
+      "company": "Microsoft Learn Student Ambassadors",
+      "title": "Quality and marketing",
+      "mode": "Air University chapter",
+      "from": "2021-11",
+      "to": "2023-11",
+      "points": ["Helped design and mark problems for the CodeAir coding contest."],
+      "skills": ["event-management", "digital-marketing"]
+    },
+    {
+      "id": "aucss",
+      "company": "Air University Cyber Security Society",
+      "title": "Head of the Technical Workshops Team",
+      "mode": "University years",
+      "from": "",
+      "to": "",
+      "points": ["Ran workshops and events as part of the management team. Captain of the department basketball team."],
+      "skills": ["team-leadership", "event-management"]
+    }
+  ],
+  "education": [
+    {
+      "id": "air-university",
+      "school": "Air University, Islamabad",
+      "degree": "Bachelor of Science in Cybersecurity",
+      "short": "BS in Cybersecurity",
+      "from": "2021-09",
+      "to": "2025-07",
+      "points": [
+        "Merit scholarship for the highest CGPA in the 2022 academic year.",
+        "Final-year project: anti-phishing and brand protection.",
+        "A grades in Introduction to Cybersecurity, Programming Fundamentals and Object-Oriented Programming."
+      ]
+    },
+    {
+      "id": "hasanabdal",
+      "school": "Cadet College Hasanabdal",
+      "degree": "Intermediate, Pre-Engineering",
+      "from": "2014-04",
+      "to": "2020-05",
+      "points": []
+    }
+  ],
+  "awards": [
+    { "t": "Merit scholarship, Air University", "d": "For the highest CGPA in the 2022 academic year.", "date": "2022" },
+    { "t": "Peer-reviewed publication", "d": "One of four authors of a study of 20 electric vehicle apps in the World Electric Vehicle Journal.", "date": "2025", "href": "/work/ev-app-security/" },
+    { "t": "CodeAir 2.0 organizer", "d": "Certificate of appreciation from Microsoft Learn Student Ambassadors.", "date": "" },
+    { "t": "Futuremakers Innovation Challenge", "d": "Certificate of appreciation for an event with 16 startups and 35 entrepreneurs with disabilities, by DeafTawk and Sightsavers.", "date": "" }
+  ],
+  "volunteering": [
+    { "t": "Akhuwat" }, { "t": "Al-Khidmat Foundation (Agosh)" }, { "t": "WWF" }
+  ]
+}

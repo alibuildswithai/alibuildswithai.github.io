@@ -1,0 +1,64 @@
+{
+  "_help": "The general one-page resume. It makes the PDF, Word, text and web versions. The build picks the largest text size that fits on one page and stops if it would get too small, so when something is added, shorten something else. Numbers must match numbers.json. Contact details come from profile.json, certificates from certifications.json (the ones with resume: true).",
+  "headline": "AI Automation & Integrations Engineer",
+  "subhead": "GoHighLevel and CRM, marketing automation, AI voice agents, sales development (SDR)",
+  "summary": "AI automation and CRM specialist with 1+ year of full-time agency work for US businesses. Builds GoHighLevel systems and AI voice and chat agents that capture, qualify, follow up with and book leads. One system booked 353 qualified appointments in a month. Started in B2B sales, and comfortable with prospecting, inbound and outbound leads, and client calls. Available immediately.",
+  "skills": [
+    { "t": "CRM and automation", "d": "GoHighLevel (GHL), HubSpot, Zoho CRM, Zapier, Make, n8n, workflow automation, REST APIs, funnels" },
+    { "t": "Sales and lead management", "d": "lead generation, outbound prospecting, inbound leads, lead qualification, lead routing, appointment setting, cold calling, email and LinkedIn outreach, objection handling, pipeline management, LinkedIn Sales Navigator, Apollo, Clay" },
+    { "t": "AI", "d": "AI voice agents, AI chat agents, prompt engineering, Assistable AI, Retell AI, CloseBot, ElevenLabs, Claude, Claude Code, MCP" },
+    { "t": "Marketing", "d": "marketing automation, SMS and email marketing, copywriting, segmentation, A/B testing, campaign analysis, reporting" },
+    { "t": "Technical", "d": "Twilio, A2P 10DLC registration, SIP trunking, DNS, Python, data analysis, troubleshooting, documentation (SOPs)" }
+  ],
+  "experience": [
+    {
+      "title": "GoHighLevel (GHL) & AI Automation Specialist",
+      "company": "Skye AI",
+      "place": "Miami / Fort Lauderdale, Florida (Remote)",
+      "from": "2025-09",
+      "to": "present",
+      "points": [
+        "Built an AI appointment-setting system that booked 353 qualified appointments in one month for a US debt relief client, and averages 200+ a month, through texts, AI calls and email.",
+        "Built 2,000+ GoHighLevel workflows, including snapshot deployments, for lead capture, qualification, booking and follow-up.",
+        "Put 200+ AI voice and chat agents into production and wrote their call scripts, qualifying questions and objection handling.",
+        "Managed 70 Twilio accounts (40 live) and got 15 A2P 10DLC campaigns approved for 14 US companies.",
+        "Connected GoHighLevel with Zoho CRM, HubSpot and other tools through REST APIs, webhooks, Zapier, Make and n8n.",
+        "Built Python and Claude audit tools, exported 465,861 CRM messages, then improved SMS campaigns and fixed opt-outs.",
+        "Lead client calls with US business owners, handle onboarding and technical support, and trained two teammates."
+      ]
+    },
+    {
+      "title": "B2B Sales Representative, then GoHighLevel Specialist",
+      "company": "GHL Success Path",
+      "place": "Remote, part time",
+      "from": "2025-08",
+      "to": "2026-10",
+      "points": [
+        "Prospected and qualified US business owners by phone, email and LinkedIn, and booked discovery calls for senior staff.",
+        "Kept the CRM pipeline current, and used consultative selling to show owners what slow lead follow-up costs them.",
+        "Moved into delivery: workflows, funnels, calendars, snapshots, AI agents and Twilio registrations."
+      ]
+    },
+    {
+      "title": "Chief Management Officer, previously Cybersecurity Analyst Intern",
+      "company": "NexGen Guards",
+      "place": "Islamabad, Pakistan",
+      "from": "2024-09",
+      "to": "2025-06",
+      "points": [
+        "Managed cross-functional teams and led monthly strategy sessions for a 20-person team at a cybersecurity startup.",
+        "Used GoHighLevel and Zapier for internal automation. As an intern, worked on vulnerability assessment and incident response."
+      ]
+    }
+  ],
+  "projects": [
+    { "t": "SMS study", "d": "Helped analyze 203,829 texts and rewrite the sequence around the opener with a 10.93% reply rate, against 6.26%." },
+    { "t": "Speed to lead", "d": "Built a follow-up sequence that texts a new lead within 30 seconds and calls within one minute." }
+  ],
+  "education": [
+    { "t": "Bachelor of Science in Cybersecurity", "at": "Air University, Islamabad", "from": "2021-09", "to": "2025-07", "d": "Merit scholarship for the highest CGPA in the 2022 academic year." },
+    { "t": "Intermediate, Pre-Engineering", "at": "Cadet College Hasanabdal", "from": "2014-04", "to": "2020-05" }
+  ],
+  "publication": "Research publication (peer reviewed): Cybersecurity Risks in EV Mobile Applications, World Electric Vehicle Journal (MDPI), 2025.",
+  "other": "Python Tutor, Preply (Jul 2025 - Sep 2025). Digital Forensics Trainer, National Cyber Security Academy (Aug 2025 - Sep 2025)."
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "anti-phishing-tool",
+  "title": "Spotting fake websites and fake brand profiles",
+  "short": "Anti-phishing tool",
+  "card": "My final-year project: a tool that finds lookalike domains, compares them with the real site and watches for fake profiles.",
+  "lead": "Phishing pages copy a real company's name, look and web address. For my final-year project and university internship, I worked on a tool that finds those copies and checks how close they are to the original.",
+  "date": "2025-07",
+  "period": "2024 to 2025",
+  "client": "Air University, sponsored by Cytomate (Qatar)",
+  "part": "I worked on it with my project team, supervised by Dr. Zunera Jalil",
+  "state": "University project, completed",
+  "metrics": [
+    { "n": "3", "t": "things compared: address, content and images" },
+    { "n": "2", "t": "public phishing sources used for data" },
+    { "n": "2", "t": "modules: phishing and brand protection" }
+  ],
+  "topics": ["security", "python", "research"],
+  "skills": ["python", "machine-learning-basics", "security-research", "information-security"],
+  "roles": [],
+  "art": { "kind": "lookalike" },
+  "sections": [
+    {
+      "h": "How it decides",
+      "blocks": [
+        { "visual": { "kind": "flow", "caption": "From a company's real address to a list of suspects", "nodes": [
+          { "t": "Generate", "d": "Lookalike versions of the real domain name." },
+          { "t": "Check", "d": "Which of them are registered and active." },
+          { "t": "Compare", "d": "Address, page content and images against the real site." },
+          { "t": "Score", "d": "Machine learning models and similarity search flag the close copies." }
+        ] } },
+        { "p": "The models were a support vector machine and a random forest, trained with phishing data from PhishTank and OpenPhish." }
+      ]
+    },
+    {
+      "h": "The brand side",
+      "blocks": [
+        { "p": "The second module looked at public social media posts about a brand: how people felt about it, and whether logos or profiles were fakes." },
+        { "note": "I leave out accuracy figures here, because I can't show the test results behind them." }
+      ]
+    }
+  ],
+  "quotes": [ { "id": "zunera-jalil", "text": "He approaches every task with unmatched discipline and a strong sense of responsibility." } ],
+  "related": ["ev-app-security", "opt-out-audit", "crm-audit-system"],
+  "seo": {
+    "title": "Anti-phishing and brand protection tool: university project",
+    "description": "A final-year cybersecurity project that finds lookalike domains, compares them with the real website and flags fake brand profiles using machine learning."
+  }
+}

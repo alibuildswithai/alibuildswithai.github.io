@@ -1,0 +1,50 @@
+{
+  "slug": "outdoor-living-contractor",
+  "title": "Three lead sources, several reps, one pipeline",
+  "short": "One pipeline for three lead sources",
+  "card": "A complete lead-to-consultation system for an outdoor living contractor, with a voice agent that books the right rep for each area.",
+  "lead": "An outdoor living contractor in the US Southwest sells several services through representatives who each cover a different area. Leads came from a Facebook form, an online estimate tool and the website. I built one system that sorts them, talks to them and books the right person.",
+  "featured": 5,
+  "date": "2026-01",
+  "period": "January 2026",
+  "client": "US outdoor living contractor",
+  "part": "I built the system and its voice agent",
+  "state": "Delivered",
+  "metrics": [
+    { "n": "3", "t": "lead sources in one master pipeline" },
+    { "n": "11", "t": "tools the voice agent can use" },
+    { "n": "1", "t": "calendar that assigns the right rep" }
+  ],
+  "topics": ["ai-agents", "crm", "integrations", "sales"],
+  "skills": ["gohighlevel", "assistable-ai", "priceguide-ai", "facebook-lead-forms", "webhooks", "ai-voice-agents", "lead-routing", "lead-qualification", "appointment-setting"],
+  "roles": ["gohighlevel-crm-specialist", "ai-automation-engineer", "implementation-onboarding-specialist", "sales-development-representative"],
+  "art": { "kind": "merge" },
+  "sections": [
+    {
+      "h": "How the pieces fit",
+      "blocks": [
+        { "visual": { "kind": "merge", "caption": "Every lead ends up in one place, then with one person", "from": ["Facebook form", "Estimate tool", "Website"], "via": ["Tag by area and service", "Master pipeline", "Sofia, the voice agent", "One calendar"], "to": "The right representative" } },
+        { "list": [
+          "Leads are tagged by area and service line, then move through one master pipeline.",
+          "The online estimate tool sends its leads in by webhook, so nobody retypes anything.",
+          "Every booking goes to one calendar, which assigns the representative who covers that area.",
+          "Leads outside the travel area are offered a phone consultation. Those too far away are declined politely.",
+          "When the first sequence ends, quiet leads move to a 30-day follow-up."
+        ] }
+      ]
+    },
+    {
+      "h": "Sofia, the voice agent",
+      "blocks": [
+        { "p": "Sofia qualifies homeowners and books visits. Her prompt sets a tone and clear limits, and she works through 11 tools, so what she says on the phone also happens in the CRM." },
+        { "tags": ["Record status", "Save qualifying answers", "Check availability", "Book", "Opt out", "Phone consultation", "Team alert", "After-hours alert", "Email", "Callback", "Update contact"] }
+      ]
+    }
+  ],
+  "quotes": [ { "id": "michaell-nichols", "text": "He can jump on a call with a US business owner and explain exactly what's going on in plain English, which is rare." } ],
+  "related": ["ai-sales-system", "speed-to-lead", "353-appointments"],
+  "seo": {
+    "title": "GoHighLevel build: lead routing and AI booking by area",
+    "description": "A GoHighLevel system for a US outdoor living contractor: three lead sources, one pipeline, an AI voice agent with 11 tools and booking by service area."
+  }
+}

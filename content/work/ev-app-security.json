@@ -1,0 +1,58 @@
+{
+  "slug": "ev-app-security",
+  "title": "How safe are electric vehicle apps? A peer-reviewed study",
+  "short": "EV app security study",
+  "card": "Published in the World Electric Vehicle Journal: 20 mobile apps, tested from the inside and the outside.",
+  "lead": "Electric car owners unlock, charge and track their vehicles from a phone. Our team compared the security of 20 of those apps, some made by the car makers and some by third parties. The study was peer reviewed and published by MDPI in June 2025.",
+  "date": "2025-06",
+  "period": "June 2025",
+  "client": "Air University research, published by MDPI",
+  "part": "I'm one of four authors, listed third",
+  "state": "Published, peer reviewed",
+  "metrics": [
+    { "n": "20", "t": "electric vehicle apps tested" },
+    { "n": "2", "t": "kinds of analysis, static and dynamic" },
+    { "n": "4", "t": "authors" }
+  ],
+  "topics": ["security", "research"],
+  "skills": ["security-research", "mobile-app-security", "owasp", "cwe", "academic-writing"],
+  "roles": [],
+  "art": { "kind": "apps", "n": 20 },
+  "sections": [
+    {
+      "h": "What we did",
+      "blocks": [
+        { "list": [
+          "**Static analysis:** what's inside each app before it runs, such as the permissions it asks for.",
+          "**Dynamic analysis:** what each app does while it runs.",
+          "**A common yardstick:** weaknesses were mapped to OWASP and CWE, the lists security teams use worldwide."
+        ] }
+      ]
+    },
+    {
+      "h": "The paper",
+      "blocks": [
+        { "cite": {
+          "title": "Cybersecurity Risks in EV Mobile Applications: A Comparative Assessment of OEM and Third-Party Solutions",
+          "authors": "Bilal Saleem, Alishba Rehman, Muhammad Ali Hassan, Zia Muhammad",
+          "venue": "World Electric Vehicle Journal, 16(7), 364",
+          "date": "2025-06-30",
+          "href": "https://www.mdpi.com/2032-6653/16/7/364",
+          "doi": "10.3390/wevj16070364"
+        } }
+      ]
+    },
+    {
+      "h": "Why it matters in my work now",
+      "blocks": [
+        { "p": "I spend my days inside systems that hold people's names, phone numbers and conversations. The habit of asking \"what could this expose?\" came from here. It's why my scripts mask phone numbers, why credentials never sit in the code, and why I check opt-outs instead of assuming them." }
+      ]
+    }
+  ],
+  "quotes": [ { "id": "zunera-jalil", "text": "He approaches every task with unmatched discipline and a strong sense of responsibility." } ],
+  "related": ["opt-out-audit", "crm-audit-system", "agent-guardrails"],
+  "seo": {
+    "title": "EV mobile app security study, peer reviewed (MDPI, 2025)",
+    "description": "A peer-reviewed study of 20 electric vehicle apps using static and dynamic analysis, mapped to OWASP and CWE. World Electric Vehicle Journal, 16(7), 364."
+  }
+}

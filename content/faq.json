@@ -1,0 +1,16 @@
+{
+  "_help": "Straight answers to what recruiters ask. Keep them short and true. They also feed the FAQ data that search engines and AI assistants read.",
+  "items": [
+    { "id": "roles", "q": "What roles are you looking for?", "a": "Full-time remote roles in AI automation, GoHighLevel and CRM, marketing automation, Twilio and voice AI, implementation and onboarding, and B2B sales development. I can start immediately." },
+    { "id": "hours", "q": "Where are you based, and what hours can you work?", "a": "Lahore, Pakistan (UTC+5). I work remotely and can cover US, UK, European, Gulf or Australian hours, 40 hours a week." },
+    { "id": "experience", "q": "How much experience do you have?", "a": "A little over a year of full-time agency work with US clients. I first used GoHighLevel and Zapier in September 2024, and before that I finished a BS in Cybersecurity." },
+    { "id": "353", "q": "Did you book the 353 appointments yourself?", "a": "No, the system did. I built the qualification questions, booking rules and follow-up, and worked with the client to improve it. The number is in a signed company letter and a co-founder's public recommendation." },
+    { "id": "code", "q": "Do you write your own code?", "a": "I decide what a tool should do, build it with AI help, test it on real accounts, and can walk you through how it works. For most client work I use GoHighLevel, webhooks, Zapier, Make and n8n." },
+    { "id": "calls", "q": "Have you done cold calling?", "a": "Yes, 20 to 40 calls a day to qualified leads, for a brief period. Most of my outreach work has been building the systems and AI agents that do it." },
+    { "id": "clients", "q": "Who are your clients?", "a": "I keep most client names private and describe the industry, the problem and what I built. For A2P registrations, I can [name the companies](/work/a2p-10dlc-approvals/#companies)." },
+    { "id": "certified", "q": "Are you GoHighLevel certified?", "a": "Not yet. I'm preparing for the Certified Admin exam, planned for January 2027. Until then, the work and the recommendations are my proof." },
+    { "id": "english", "q": "How is your English?", "a": "Native level. I lead client calls with US business owners, and several colleagues mention it in their [recommendations](/recommendations/)." },
+    { "id": "data", "q": "How do you treat client data?", "a": "Carefully. My scripts are read-only and mask phone numbers, credentials stay out of the code, and names are removed or blurred in everything on this site. My degree is in cybersecurity." },
+    { "id": "demo", "q": "Can I see something working?", "a": "Yes. There's a [three-minute recording of a complete AI sales system](/work/ai-sales-system/#video), with private details covered. I'm also happy to walk you through a build on a call." }
+  ]
+}

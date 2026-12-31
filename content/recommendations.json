@@ -1,0 +1,202 @@
+{
+  "_help": "Quotes are word for word. Never edit the text of a recommendation. source: linkedin = public on LinkedIn, letter = from a signed letter, chat = from a team chat, used with Ali's permission.",
+  "items": [
+    {
+      "id": "michaell-nichols",
+      "name": "Michaell Nichols",
+      "role": "Co-Founder at Skye AI",
+      "relation": "Senior to me at Skye AI",
+      "date": "2026-10-05",
+      "source": "linkedin",
+      "featured": 1,
+      "topics": ["results", "ai-agents", "twilio", "communication", "learning"],
+      "pull": "If you need someone who really knows GoHighLevel and AI automation, Ali is the real deal.",
+      "text": [
+        "Ali is a big part of our tech team at Skye AI. He handles the technical side that keeps our client accounts running: Twilio account management, A2P 10DLC compliance, AI calling number setup, domain and DNS configuration, and CRM integrations connecting GoHighLevel with Zoho, HubSpot, and Priceguide AI through Zapier, Make.com, and n8n. He's also built our AI voice and chat agents with Assistable AI, CloseBot, Retell AI, and ElevenLabs, plus an auditing system with custom Python code and MCP that helps us catch and fix issues across client builds. One appointment-setting system he built booked 353 qualified appointments in a single month for one of our clients.",
+        "What impresses me even more is how fast Ali keeps up with AI. He's always learning the newest tools, from the latest Claude models to the voice engines behind our agents, and he keeps refining our systems as AI and CRM platforms change. On top of that, he communicates really well. He can jump on a call with a US business owner and explain exactly what's going on in plain English, which is rare. Reliable, sharp, and easy to work with. If you need someone who really knows GoHighLevel and AI automation, Ali is the real deal."
+      ]
+    },
+    {
+      "id": "sohaib-khalil",
+      "name": "Sohaib Khalil",
+      "role": "GoHighLevel Consultant, GHL Success Path. Top Rated Plus on Upwork",
+      "relation": "Managed me directly",
+      "date": "2026-10-05",
+      "source": "linkedin",
+      "topics": ["ownership", "learning"],
+      "pull": "He came in eager to learn and leaves as a strong GoHighLevel and AI automation specialist who handles client accounts on his own.",
+      "text": [
+        "Ali joined GHL Success Path about a year ago and made good use of every opportunity he was given. He came in eager to learn and leaves as a strong GoHighLevel and AI automation specialist who handles client accounts on his own. He's reliable, professional, and easy to work with!"
+      ]
+    },
+    {
+      "id": "asad-rehman",
+      "name": "Asad Rehman",
+      "role": "Air University graduate",
+      "relation": "Reported to me directly",
+      "date": "2026-10-03",
+      "source": "linkedin",
+      "topics": ["teaching", "ai-agents", "twilio"],
+      "pull": "He'd be a great fit for any team that needs someone who can build the systems and train new people at the same time.",
+      "text": [
+        "When I joined the team, Ali Hassan was the one who got me up to speed. He walked me through the client's requirements and taught me most of what I know about GoHighLevel, Assistable AI, and Twilio, from building AI agents to A2P registrations and number setup. He was patient with my questions and explained things clearly, even the parts that took me a few tries to get. He'd be a great fit for any team that needs someone who can build the systems and train new people at the same time."
+      ]
+    },
+    {
+      "id": "daniel-ricalday",
+      "name": "Daniel Ricalday",
+      "role": "Customer Success Architect, B2B SaaS",
+      "relation": "Worked with me at Skye AI, on the customer success team",
+      "date": "2026-09-30",
+      "source": "linkedin",
+      "featured": 3,
+      "topics": ["ai-agents", "communication", "results"],
+      "pull": "No matter what I threw at him, he'd figure it out and explain it in a way that actually made sense.",
+      "text": [
+        "I worked with Ali for about a year at Skye AI. I was on the CSM team, and whenever something broke on the tech side, Ali was my guy. He built and debugged our GHL workflow automations, set up AI voice and chat agents with Assistable AI, CloseBot, Retell AI, and ElevenLabs, and got our Twilio numbers ready for AI calling, A2P 10DLC and all. If we needed GHL talking to Zoho, HubSpot, or Priceguide AI, he'd hook it up through Zapier, Make.com, or n8n. He even built a GHL audit system with his own Python code and MCP with Claude Code. No matter what I threw at him, he'd figure it out and explain it in a way that actually made sense. On top of that, he's just a genuinely good guy to work with. Any team looking for a solid GoHighLevel and AI automation specialist would be lucky to have him."
+      ]
+    },
+    {
+      "id": "shahrukh-haider",
+      "name": "Shahrukh Haider",
+      "role": "Co-Founder, GHL Success Path. Top Rated Plus on Upwork",
+      "relation": "My mentor",
+      "date": "2026-09-30",
+      "source": "linkedin",
+      "topics": ["ownership", "learning"],
+      "pull": "He now manages US client accounts with confidence, figures out problems without needing to be told how, and keeps learning new tools as the work changes.",
+      "text": [
+        "I interviewed Ali when he applied to GHL Success Path and saw real potential in him. Over the past year, it's been good to see that potential turn into results. He now manages US client accounts with confidence, figures out problems without needing to be told how, and keeps learning new tools as the work changes. I'm glad we gave him the platform to grow."
+      ]
+    },
+    {
+      "id": "danyal-anjum",
+      "name": "Danyal Anjum",
+      "role": "GoHighLevel Expert and Full Stack Developer",
+      "relation": "Senior to me on the team",
+      "date": "2026-09-30",
+      "source": "linkedin",
+      "topics": ["twilio", "learning", "results"],
+      "pull": "He learns quickly, applies what he learns right away, and consistently delivers results.",
+      "text": [
+        "Ali learned funnels, websites, and domain and DNS configuration, and he's now very comfortable with all of them. He demonstrated this recently by building a funnel and two webpages in HubSpot, connecting them to the correct URLs, and making the front-end changes required by Twilio for a Standard A2P campaign, which was successfully approved.",
+        "He learns quickly, applies what he learns right away, and consistently delivers results."
+      ]
+    },
+    {
+      "id": "mueez-khan",
+      "name": "Mueez Khan",
+      "role": "Marketing Professional, Customer Success Management, CRM Consultant",
+      "relation": "Managed me directly",
+      "date": "2026-09-29",
+      "source": "linkedin",
+      "featured": 2,
+      "topics": ["ownership", "communication", "ai-agents"],
+      "pull": "I could hand him something knowing it would be handled without me following up.",
+      "text": [
+        "I've managed Ali since his first day on the team. He's punctual, respectful, and always looking for a better way to solve a problem, especially with AI agents, where there's rarely one right answer. He took ownership of his work and his clients, and I could hand him something knowing it would be handled without me following up. He also communicates well in English and explains technical things clearly to US business owners, which made him a natural fit for client calls. Any team working with GoHighLevel and AI automation would be in good hands with Ali."
+      ]
+    },
+    {
+      "id": "muhammad-saeed-raza",
+      "name": "Muhammad Saeed Raza",
+      "role": "Email Marketing Specialist, GHL Expert and CRM Manager",
+      "relation": "Senior to me on the team",
+      "date": "2026-09-29",
+      "source": "linkedin",
+      "topics": ["twilio", "learning"],
+      "pull": "If you need someone who can take an A2P registration from start to approval, Ali can do it.",
+      "text": [
+        "Taught Ali the Twilio side of our work: customer profiles, brand registrations, and A2P campaign applications. He picked it up quickly and now knows Twilio as well as anyone on the team. He's also solid with GoHighLevel and integrations. If you need someone who can take an A2P registration from start to approval, Ali can do it."
+      ]
+    },
+    {
+      "id": "dayan-ahmed",
+      "name": "Dayan Ahmed",
+      "role": "Assistable Implementation Expert and GHL Implementation Specialist",
+      "relation": "Worked on the same team",
+      "date": "2026-09-29",
+      "source": "linkedin",
+      "excerpt": true,
+      "topics": ["teaching", "twilio"],
+      "pull": "He knows those clients and platforms inside out, and he shares what he knows without holding anything back.",
+      "text": [
+        "I've seen Ali grow from both sides.",
+        "He took me through every client he was managing and helped me with Assistable AI, Twilio, GHL sub-account audits, DNS configuration, and the workarounds that keep those accounts running. He knows those clients and platforms inside out, and he shares what he knows without holding anything back."
+      ]
+    },
+    {
+      "id": "basit-akbar",
+      "name": "Basit Akbar",
+      "role": "Account Manager at TheDBT.Ai",
+      "relation": "Worked on the same team",
+      "date": "2026-09-29",
+      "source": "linkedin",
+      "topics": ["teaching", "ai-agents"],
+      "pull": "He's easy to work with, picks things up quickly, and is always willing to help when you're stuck.",
+      "text": [
+        "Ali and I worked side by side, and it was one of the best working relationships I've had. We learned a lot from each other. I shared some AI prompting techniques and workarounds with him, and he helped me with Assistable AI, Twilio, and his approach to auditing GHL accounts, which was especially useful. He's easy to work with, picks things up quickly, and is always willing to help when you're stuck."
+      ]
+    },
+    {
+      "id": "ahmed-shahwar",
+      "name": "Ahmed Shahwar",
+      "role": "AI Automation Specialist at Atlas",
+      "relation": "My mentor",
+      "date": "2026-09-29",
+      "source": "linkedin",
+      "topics": ["learning", "ownership"],
+      "pull": "It's been great watching him become someone the rest of the team now goes to for help.",
+      "text": [
+        "Managed Ali during his first few months at Skye AI and taught him the technical side of the job, mainly GoHighLevel, Assistable AI, and the workarounds that come with them. What stood out was how quickly he turned what he learned into his own work. He was curious, asked the right questions, and before long he was solving problems on his own. It's been great watching him become someone the rest of the team now goes to for help."
+      ]
+    },
+    {
+      "id": "mike-audit",
+      "name": "Mike Nichols",
+      "role": "Co-Founder and COO, Skye AI",
+      "relation": "Team chat, on the audit reports",
+      "date": "2026-09",
+      "source": "chat",
+      "topics": ["results"],
+      "text": ["Loving these detail audit reports gents. Very helpful. thanks!"]
+    },
+    {
+      "id": "mike-communication",
+      "name": "Mike Nichols",
+      "role": "Co-Founder and COO, Skye AI",
+      "relation": "Team chat",
+      "date": "2026",
+      "source": "chat",
+      "topics": ["communication"],
+      "text": ["@Ali Hassan great client communication handling this week"]
+    },
+    {
+      "id": "zunera-jalil",
+      "name": "Dr. Zunera Jalil",
+      "role": "Air University, my final-year project supervisor",
+      "relation": "Reference letter",
+      "date": "2025-02-13",
+      "source": "letter",
+      "topics": ["ownership", "learning"],
+      "text": ["He approaches every task with unmatched discipline and a strong sense of responsibility."]
+    }
+  ],
+  "topicNames": {
+    "results": "Results",
+    "ownership": "Ownership",
+    "communication": "Client communication",
+    "ai-agents": "AI agents",
+    "twilio": "Twilio and A2P",
+    "teaching": "Teaching others",
+    "learning": "Learning fast"
+  },
+  "video": {
+    "id": "danny",
+    "person": "daniel-ricalday",
+    "title": "Danny, in his own words",
+    "note": "Two minutes, with captions.",
+    "about": "**Daniel Ricalday** worked on the customer success team at Skye AI, and is now a Customer Success Architect in B2B SaaS.",
+    "pull": "He would always figure out an answer and give it over to me, not in days or weeks, but in a very short and impressive time period."
+  }
+}

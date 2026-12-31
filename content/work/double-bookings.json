@@ -1,0 +1,52 @@
+{
+  "slug": "double-bookings",
+  "title": "Why a financial firm kept getting double-booked",
+  "short": "Double bookings",
+  "card": "The advisors' Outlook calendar reached the CRM through a feed that refreshed only every 8 to 24 hours.",
+  "lead": "Leads kept booking times when the advisors were already busy. The CRM wasn't broken and neither was Outlook. The problem was the slow road between them.",
+  "date": "2026-08",
+  "period": "August 2026",
+  "client": "US financial advisory firm",
+  "part": "I worked on it with the Skye AI team",
+  "state": "Plan delivered",
+  "metrics": [
+    { "n": "8 to 24 h", "t": "before a new meeting reached the CRM" },
+    { "n": "2", "t": "ways to fix it, with trade-offs" },
+    { "n": "1", "t": "test plan to prove the fix" }
+  ],
+  "topics": ["integrations", "crm"],
+  "skills": ["gohighlevel", "calendar-integrations", "google-calendar", "microsoft-365", "debugging", "client-communication"],
+  "roles": ["implementation-onboarding-specialist", "gohighlevel-crm-specialist"],
+  "art": { "kind": "delay" },
+  "sections": [
+    {
+      "h": "Where the time went",
+      "blocks": [
+        { "visual": { "kind": "flow", "caption": "The route a meeting took before the booking page knew about it", "breakAt": 1, "nodes": [
+          { "t": "Outlook", "d": "An advisor adds a meeting." },
+          { "t": "Subscribed feed", "d": "Read-only, and refreshed every 8 to 24 hours." },
+          { "t": "Google Calendar", "d": "Shows whatever the feed last delivered." },
+          { "t": "GoHighLevel", "d": "Still offers the time as free." }
+        ] } },
+        { "p": "Until the next refresh, the booking page had no way to know the advisor was busy." }
+      ]
+    },
+    {
+      "h": "Two ways out",
+      "blocks": [
+        { "list": [
+          "**A calendar sync service** that copies meetings across as private \"busy\" blocks. Quick to set up, about 20 to 30 minutes, but it adds another tool.",
+          "**A direct Microsoft connection**, approved by the firm's own administrator. Cleaner, but it depends on their IT approval."
+        ] },
+        { "p": "Both options were written up in plain language, with test steps and a fallback, ready for the client meeting." },
+        { "note": "I don't have a record of which option the firm chose, so this page covers the diagnosis and the plan." }
+      ]
+    }
+  ],
+  "quotes": [ { "id": "michaell-nichols", "text": "He can jump on a call with a US business owner and explain exactly what's going on in plain English, which is rare." } ],
+  "related": ["lead-count-mismatch", "silent-failure", "honest-booking-count"],
+  "seo": {
+    "title": "GoHighLevel double bookings: the Outlook feed problem",
+    "description": "Why GoHighLevel kept double-booking a financial advisory firm: an Outlook calendar feed that refreshed every 8 to 24 hours, and two ways to fix it."
+  }
+}

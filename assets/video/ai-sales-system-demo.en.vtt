@@ -1,0 +1,165 @@
+WEBVTT
+
+1
+00:00:01.860 --> 00:00:05.980
+Hi. In this video I'm going to give you a complete overview
+
+2
+00:00:06.000 --> 00:00:10.100
+of the AI sales and marketing system that we've built.
+
+3
+00:00:10.880 --> 00:00:15.060
+What this system actually does is it gives owners complete freedom
+
+4
+00:00:15.080 --> 00:00:20.300
+to go over the high-level stuff and big decisions for their businesses.
+
+5
+00:00:20.400 --> 00:00:26.340
+Rather than spending a lot of hours going over the leads,
+
+6
+00:00:26.360 --> 00:00:28.360
+the AI is going to handle all the things,
+
+7
+00:00:28.380 --> 00:00:34.140
+and owners just have to give 15 or 10 minutes a day to overview the system,
+
+8
+00:00:34.160 --> 00:00:37.120
+for just a couple of months in the beginning.
+
+9
+00:00:37.600 --> 00:00:41.360
+Also, what this system does is it works for the owners 24/7.
+
+10
+00:00:41.380 --> 00:00:45.860
+We are going to send a message to the lead, telling them about the details,
+
+11
+00:00:45.880 --> 00:00:49.760
+and after that we're going to check if they reply.
+
+12
+00:00:49.780 --> 00:00:53.760
+If they reply, we're going to classify them based on all that information.
+
+13
+00:00:53.780 --> 00:00:57.540
+We're also going to provide the pipeline to the owners,
+
+14
+00:00:57.560 --> 00:01:00.360
+so they can see what's happening under the hood.
+
+15
+00:01:00.380 --> 00:01:02.900
+After that, we're going to give them an AI call.
+
+16
+00:01:02.920 --> 00:01:08.420
+This AI is going to gather all the details, ask them qualifying questions,
+
+17
+00:01:08.440 --> 00:01:11.660
+qualify them and book them on the calendar straight away.
+
+18
+00:01:11.700 --> 00:01:15.200
+So this is Appointment Booked. What it does is,
+
+19
+00:01:15.220 --> 00:01:20.500
+after the AI has qualified the lead, gathered all the details and booked them on the calendar,
+
+20
+00:01:20.760 --> 00:01:27.100
+the automation in the back end is going to send the owner an internal SMS
+
+21
+00:01:27.120 --> 00:01:29.700
+with all the details that it has gathered.
+
+22
+00:01:29.720 --> 00:01:34.840
+It's going to give them the time of the appointment, meeting location, name, phone and email,
+
+23
+00:01:34.860 --> 00:01:37.980
+qualifying questions, and call summary as well.
+
+24
+00:01:38.000 --> 00:01:40.760
+Consultation reminder, or appointment reminder:
+
+25
+00:01:40.780 --> 00:01:48.200
+it gives a confirmation SMS and email to the owner and the lead as well.
+
+26
+00:01:48.220 --> 00:01:54.080
+After that, it's going to give a 24-hour reminder to the owner as well as the lead,
+
+27
+00:01:54.100 --> 00:01:57.640
+like "You have your appointment within 24 hours."
+
+28
+00:01:57.660 --> 00:02:00.160
+It's going to move them to the qualifying questions section.
+
+29
+00:02:00.180 --> 00:02:02.720
+It's going to ask them a couple of questions.
+
+30
+00:02:02.880 --> 00:02:08.520
+We can ask however many questions we want, but we would definitely recommend
+
+31
+00:02:08.540 --> 00:02:15.520
+that there should be three, or at max four, so that we don't lose the interest of the lead.
+
+32
+00:02:15.540 --> 00:02:20.460
+After that, we're going to use the tools to send the questions to the CRM,
+
+33
+00:02:20.480 --> 00:02:24.780
+and we are going to confirm the details.
+
+34
+00:02:25.920 --> 00:02:27.440
+Then we are going to book their appointment.
+
+35
+00:02:27.460 --> 00:02:29.640
+It has all the tools that we have built in the back end,
+
+36
+00:02:29.660 --> 00:02:35.380
+and the appointment is seamlessly and smoothly booked
+
+37
+00:02:35.400 --> 00:02:38.440
+on the Google calendar that is integrated in the back end.
+
+38
+00:02:38.460 --> 00:02:45.700
+So this is pretty much the stack that we use for all our AI agent builds and all of the systems.
+
+39
+00:02:45.720 --> 00:02:52.340
+So, that's all from my side. If you have any questions, you can let me know,
+
+40
+00:02:52.360 --> 00:02:58.640
+and we can also go over to a meeting and discuss this over the call as well.
+
+41
+00:02:58.660 --> 00:03:00.440
+Thank you, and have a nice day.

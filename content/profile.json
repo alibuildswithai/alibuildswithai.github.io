@@ -1,0 +1,85 @@
+{
+  "_help": "Who Ali is, how to reach him, and the words on the home and About pages. headline is what he does, not a job title he held. hero is the first screen. flagship is the big number under it: number is an id from numbers.json, and {light} draws a lit window. services: say = what a client would say. introduction is the text recruiters can copy on the resume page. bioMedium is what search engines and AI assistants read. oneLine is in the footer and on the contact card. about: the first paragraph opens the About page, and the first and last are also on the home page.",
+  "name": "Muhammad Ali Hassan",
+  "shortName": "Ali Hassan",
+  "firstName": "Ali",
+  "headline": "AI Automation & Integrations Engineer",
+  "brand": "Ali Builds With AI",
+  "email": "ali.buildswithai@gmail.com",
+  "phone": "+92 309 4777514",
+  "phoneDigits": "923094777514",
+  "location": {
+    "city": "Lahore",
+    "country": "Pakistan",
+    "countryCode": "PK",
+    "timeZone": "Asia/Karachi",
+    "utc": "UTC+5"
+  },
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/aleeh7n",
+    "linkedinRecommendations": "https://www.linkedin.com/in/aleeh7n/details/recommendations/",
+    "himalayas": "https://himalayas.app/@alihassan83",
+    "credly": "https://www.credly.com/users/muhammad-ali-hassan.0a52dd78",
+    "orcid": "https://orcid.org/0009-0000-6738-5943"
+  },
+  "availability": {
+    "label": "Open to new roles",
+    "start": "Available immediately",
+    "hours": "Full time, 40 hours a week",
+    "zones": "US, UK, Europe, Gulf and Australia hours",
+    "offer": "full time and remote",
+    "cover": "I can cover US, UK, European, Gulf or Australian hours.",
+    "setup": "Remote, with my own laptop, a backup PC, backup internet and solar power"
+  },
+  "languages": [
+    { "name": "English", "level": "Native level", "code": "en" },
+    { "name": "Urdu", "level": "Fluent", "code": "ur" },
+    { "name": "Russian", "level": "Intermediate", "code": "ru" },
+    { "name": "Korean", "level": "Basic", "code": "ko" }
+  ],
+  "hero": {
+    "title": "When a lead comes in at 8:42 PM, my systems answer.",
+    "text": "I build GoHighLevel systems and AI voice and chat agents that reply in seconds, book the appointment and win back the no-shows. One of them booked [353 qualified appointments in a single month](/work/353-appointments/)."
+  },
+  "flagship": {
+    "number": "appointments",
+    "title": "qualified appointments in one month",
+    "text": [
+      "Each lit window {light} is one appointment booked in August 2026 by a system I built for a US debt relief company. It averages 200+ a month.",
+      "Before, a quiet lead heard from them for about three days. Now it's 14 days of texts, emails and AI calls, then a 30-day sequence, then weekly."
+    ],
+    "href": "/work/353-appointments/",
+    "cta": "How it works"
+  },
+  "services": [
+    { "say": "We miss calls after five.", "t": "AI voice and chat agents", "d": "They answer calls and texts, ask your questions, book the calendar and know when to get a person.", "href": "/builds/#agents", "cta": "See the agents" },
+    { "say": "Leads go quiet and nobody notices.", "t": "GoHighLevel and CRM", "d": "Pipelines, calendars, workflows and snapshots, set up so no lead goes quiet.", "href": "/builds/#workflows", "cta": "See the workflows" },
+    { "say": "Half our texts never arrive.", "t": "Twilio, A2P 10DLC and phone setup", "d": "Numbers registered, approved and healthy, with opt-outs that really work.", "href": "/work/a2p-10dlc-approvals/", "cta": "See the approvals" },
+    { "say": "We type everything in twice.", "t": "Integrations", "d": "GoHighLevel talking to Zoho, HubSpot, Spectora or anything with an API, through Zapier, Make, n8n or a webhook.", "href": "/builds/#integrations", "cta": "See the connections" },
+    { "say": "Something is broken. Where?", "t": "Audits with Python and Claude", "d": "I export every workflow and message, find what's broken, check it by hand and fix it.", "href": "/work/crm-audit-system/", "cta": "See how it works" },
+    { "say": "We need more of the right leads.", "t": "Lead generation and sales support", "d": "Finding, qualifying and following up with B2B leads by phone, text, email and LinkedIn.", "href": "/hire/sales-development-representative/", "cta": "See my sales side" }
+  ],
+  "oneLine": "I build GoHighLevel systems and AI voice and chat agents that answer, follow up with and book leads for US businesses.",
+  "introduction": "Ali Hassan is an AI automation and integrations engineer in Lahore, Pakistan, working remotely for Skye AI in Florida. Ali builds GoHighLevel systems and AI voice and chat agents that capture leads, answer them and book appointments. One of them booked 353 qualified appointments in a single month. Cybersecurity degree, native-level English, and direct experience with US business owners.",
+  "bioMedium": "I'm Ali Hassan. I build GoHighLevel systems and AI agents for US businesses in debt relief, financial advisory, roofing, HVAC, dental, auto repair and more. Since September 2025 I've worked remotely for Skye AI, where I've built 2,000+ workflows (including snapshot deployments), put 200+ voice and chat agents into production and managed 70 Twilio accounts. One booking system I built produced 353 qualified appointments in a single month for a debt relief client. I also built Python tools that pull workflows and conversations out of a CRM so problems can be found and fixed. I hold a BS in Cybersecurity and have published peer-reviewed research.",
+  "about": [
+    "Most businesses don't have a lead problem. They have a follow-up problem. A lead fills in a form at 9 PM, nobody calls until Monday, and by then someone else has the job.",
+    "I build systems that close that gap. Using GoHighLevel and AI voice and chat agents, I set up the whole path: capture the lead, reply quickly, ask the right questions, book the right calendar, remind the person, and win back the ones who don't show up. For a debt relief client, [that system booked 353 qualified appointments in one month](/work/353-appointments/).",
+    "I also look after what happens behind the scenes: Twilio accounts, A2P 10DLC approvals, domains and DNS, and integrations with Zoho, HubSpot, Spectora and Priceguide AI. When something breaks, I find out why. I built [Python tools that export a client's workflows and conversations](/work/crm-audit-system/), then use Claude to look for gaps, and I check the findings by hand before changing anything.",
+    "My degree is in cybersecurity, and it shows in how I treat client data and consent. I work with US business owners directly and explain things without jargon. If you have a messy process, I'd like to see it."
+  ],
+  "salesStory": "I started on the sales side. At GHL Success Path I found and qualified US business owners, booked discovery calls and kept the pipeline clean before I moved into building. That's why my systems ask the questions a good sales rep would ask, and why I'm comfortable on a call with a client.",
+  "principles": [
+    { "t": "Ownership", "d": "I treat a client's account as mine until it works." },
+    { "t": "Root cause first", "d": "I find out why something failed before I change it." },
+    { "t": "Consent and privacy", "d": "Opt-in language, opt-outs and client data get checked, not assumed." },
+    { "t": "Plain English", "d": "A business owner should understand what the system does without a glossary." },
+    { "t": "Share what I know", "d": "I document fixes and teach the reason, not only the clicks." }
+  ],
+  "industries": [
+    "Debt relief", "Credit repair", "Financial advisory", "Advisor recruiting", "Insurance", "Consumer lending", "Tax consultation",
+    "Roofing", "Home improvement", "HVAC", "Outdoor living", "Septic services", "Home inspection", "Real estate",
+    "Auto repair", "Dental", "Clinics", "Medical licensing", "Fitness", "Leadership coaching",
+    "Government contracting", "Two-way radio and security systems", "SaaS", "Digital marketing", "Cybersecurity"
+  ]
+}

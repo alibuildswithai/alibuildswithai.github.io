@@ -1,0 +1,48 @@
+{
+  "slug": "agent-guardrails",
+  "title": "Fixing an AI agent that made promises",
+  "short": "AI agent guardrails",
+  "card": "A text agent was inventing arrival times for emergency customers. Reading nine calls and the full text history showed why.",
+  "lead": "A US septic service company used a voice agent and a text agent for enquiries, including emergencies. The text agent had started to promise things it couldn't know, such as when a truck would arrive. I worked on finding out why and rewriting the rules.",
+  "date": "2026-08",
+  "period": "2026",
+  "client": "US septic service company",
+  "part": "I worked on it with the Skye AI team",
+  "state": "Delivered",
+  "metrics": [
+    { "n": "9", "t": "call transcripts read in full" },
+    { "n": "34", "t": "double texts found across 15 threads" },
+    { "n": "0", "t": "arrival times it may promise without a confirmed booking" }
+  ],
+  "topics": ["ai-agents"],
+  "skills": ["prompt-engineering", "assistable-ai", "gohighlevel", "ai-voice-agents", "ai-chat-agents", "ai-safety", "debugging"],
+  "roles": ["ai-automation-engineer", "twilio-voice-ai-specialist"],
+  "art": { "kind": "promise" },
+  "sections": [
+    {
+      "h": "What the transcripts showed",
+      "blocks": [
+        { "list": [
+          "Arrival times that nobody had confirmed",
+          "Callback numbers that were never read back",
+          "34 double texts across 15 conversations",
+          "Instructions that contradicted each other, such as a 30-word limit that the required fee notice couldn't fit into"
+        ] },
+        { "p": "The last one matters most. When two rules can't both be followed, the model picks one, and you don't get to choose which." }
+      ]
+    },
+    {
+      "h": "The rules that replaced them",
+      "blocks": [
+        { "p": "These are the limits I now start from for any service business agent:" },
+        { "visual": { "kind": "code", "caption": "From my prompt library", "label": "Limits section of an agent prompt", "wrap": true, "code": "LIMITS\n- Never state or imply dispatch, an arrival time or a confirmed booking unless the booking tool has returned success.\n- If you don't know, say so and offer a call back from the team.\n- Confirm the best callback number on every call. Read it back.\n- If the caller asks for a person, transfer. If nobody answers, take a message and tell them when to expect a reply.\n- If the caller says stop, no thanks or take me off your list, use the opt-out tool and end politely." } }
+      ]
+    }
+  ],
+  "quotes": [ { "id": "mueez-khan", "text": "He's punctual, respectful, and always looking for a better way to solve a problem, especially with AI agents, where there's rarely one right answer." } ],
+  "related": ["silent-failure", "ai-sales-system", "arabic-receptionists"],
+  "seo": {
+    "title": "AI agent guardrails: stopping invented promises",
+    "description": "How an AI text agent was stopped from inventing arrival times: transcript review, conflicting prompt rules, and a limits section any service business can reuse."
+  }
+}

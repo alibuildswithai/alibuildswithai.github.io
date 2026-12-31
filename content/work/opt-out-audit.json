@@ -1,0 +1,50 @@
+{
+  "slug": "opt-out-audit",
+  "title": "Reading 465,861 messages to check that \"stop\" means stop",
+  "short": "Opt-out audit",
+  "card": "A quality check of a whole recruiting campaign: opt-outs, timing, delivery and repeats across 23,839 conversations.",
+  "lead": "A team had cleaned up its workflows by hand and wanted to know whether the fixes held up in the real message history. I worked on an audit of the complete campaign: 23,839 conversations and 465,861 messages.",
+  "date": "2026-09",
+  "period": "September 2026",
+  "client": "US recruiting campaign",
+  "part": "I worked on it with the Skye AI team",
+  "state": "Delivered",
+  "metrics": [
+    { "n": "465,861", "t": "messages exported and sorted" },
+    { "n": "332", "t": "opt-outs checked, 1 had slipped through" },
+    { "n": "<0.1%", "t": "of messages sent on a weekend" }
+  ],
+  "topics": ["python", "crm", "twilio"],
+  "skills": ["python", "gohighlevel", "claude", "sms-compliance", "data-analysis", "workflow-auditing"],
+  "roles": ["ai-automation-engineer", "twilio-voice-ai-specialist", "marketing-automation-specialist"],
+  "art": { "kind": "needle" },
+  "sections": [
+    {
+      "h": "First, separate the noise",
+      "blocks": [
+        { "p": "More than a third of the messages were internal alerts, not texts to leads. Counting them together would have hidden the real picture." },
+        { "visual": { "kind": "bars", "caption": "What the 465,861 messages were", "rows": [
+          { "label": "Texts that leads received", "value": 301706 },
+          { "label": "Internal notifications", "value": 164155, "soft": true }
+        ] } }
+      ]
+    },
+    {
+      "h": "Then, check the promises",
+      "blocks": [
+        { "list": [
+          "332 opt-outs were checked. One had slipped through.",
+          "Weekend sends stayed under 0.1% of all messages.",
+          "Delivery failures measured 1.9% and 3.0% across the two message streams."
+        ] },
+        { "p": "One missed opt-out in 332 sounds small. To that person it isn't, and US texting rules agree. So the fix was made for everyone: a single opt-out workflow that removes a lead from every automation at once, and another that stops texting numbers that return errors." }
+      ]
+    }
+  ],
+  "quotes": [],
+  "related": ["repeat-texts", "crm-audit-system", "a2p-10dlc-approvals"],
+  "seo": {
+    "title": "SMS compliance audit of 465,861 messages in GoHighLevel",
+    "description": "A quality audit of 23,839 conversations and 465,861 messages with Python and Claude: opt-outs, weekend sends, delivery failures and a global opt-out workflow."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "slug": "twilio-accounts",
+  "title": "Looking after 70 Twilio accounts, 40 of them live",
+  "short": "70 Twilio accounts",
+  "card": "Numbers, AI calling, carrier registration, SIP trunks, delivery problems and support cases for US clients.",
+  "lead": "Every client needs its own number, its own registration and its own sending reputation. One rejected campaign can stop that client's texts completely. I managed 70 Twilio accounts for US clients, 40 of them live, and kept them sending.",
+  "date": "2026-08",
+  "period": "2025 to 2026",
+  "client": "US clients of Skye AI",
+  "part": "I managed the accounts",
+  "state": "Live",
+  "metrics": [
+    { "n": "70", "t": "Twilio accounts managed" },
+    { "n": "40", "t": "of them live" },
+    { "n": "97/100", "t": "messaging health for one account, 14 to 20 August 2026" }
+  ],
+  "topics": ["twilio", "ai-agents"],
+  "skills": ["twilio", "sip-trunking", "a2p-10dlc", "gohighlevel", "assistable-ai", "dns", "ai-voice-agents", "technical-support"],
+  "roles": ["twilio-voice-ai-specialist", "ai-automation-engineer", "implementation-onboarding-specialist"],
+  "art": { "kind": "accounts", "n": 70, "on": 40 },
+  "sections": [
+    {
+      "h": "What the job covers",
+      "blocks": [
+        { "list": [
+          "Setting up accounts, numbers, messaging services and voice connections for AI calling",
+          "Keeping registrations moving, and correcting the rejected ones",
+          "Importing numbers over SIP trunks and moving existing numbers to new connections without losing them",
+          "Finding out why a text or call didn't arrive, and working support cases with Twilio",
+          "Writing a troubleshooting playbook, so the same fault isn't solved twice"
+        ] }
+      ]
+    },
+    {
+      "h": "What happens in one AI phone call",
+      "blocks": [
+        { "p": "When an AI agent calls a lead, three systems have to agree: the agent platform, the Twilio trunk and the phone network. Knowing the order of these messages is how I find where a call broke." },
+        { "visual": { "kind": "sequence", "caption": "An outbound call over a SIP trunk", "actors": ["AI agent", "Twilio trunk", "Phone network"], "messages": [
+          { "from": 0, "to": 1, "t": "INVITE", "d": "Please start a call" },
+          { "from": 1, "to": 0, "t": "100 Trying", "d": "Working on it", "back": true },
+          { "from": 1, "to": 2, "t": "Dial the number", "d": "Out to the carrier" },
+          { "from": 2, "to": 0, "t": "180 Ringing", "d": "The phone is ringing", "back": true },
+          { "from": 2, "to": 0, "t": "200 OK", "d": "Someone answered", "back": true },
+          { "from": 0, "to": 2, "t": "ACK", "d": "Confirmed" },
+          { "from": 0, "to": 2, "t": "Audio both ways", "d": "The conversation", "both": true },
+          { "from": 0, "to": 2, "t": "BYE", "d": "Hanging up" }
+        ] } }
+      ]
+    },
+    {
+      "h": "The result",
+      "blocks": [
+        { "p": "40 live accounts and [15 campaigns approved for 14 companies](/work/a2p-10dlc-approvals/). One account scored 97 out of 100 for messaging health, which Twilio rates as Excellent." },
+        { "visual": { "kind": "image", "src": "proof-twilio-health.webp", "alt": "Twilio console showing a messaging health score of 97 out of 100, rated Excellent.", "caption": "Messaging health for one account, 14 to 20 August 2026" } }
+      ]
+    }
+  ],
+  "quotes": [ { "id": "muhammad-saeed-raza", "text": "He picked it up quickly and now knows Twilio as well as anyone on the team." } ],
+  "related": ["a2p-10dlc-approvals", "silent-failure", "sms-cleanup-worker"],
+  "seo": {
+    "title": "Twilio specialist: 70 accounts, SIP trunks and AI calling",
+    "description": "How I managed 70 Twilio accounts for US clients: numbers, SIP trunking, AI calling, A2P 10DLC registration, delivery troubleshooting and support cases."
+  }
+}

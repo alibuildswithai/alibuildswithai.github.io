@@ -1,0 +1,20 @@
+{
+  "_help": "Companies whose A2P 10DLC campaigns were approved. Ali has permission to name them. Never link a name to a case study, a result or a problem. To hide the list, set showClientNames to false in site.config.json.",
+  "names": [
+    "Bay Diagnostic",
+    "Fractional Sales Inc.",
+    "Gotham Construction-Roofing",
+    "Impact Fitness Solutions",
+    "MiLend, Inc.",
+    "Nano Technologies of Lee County LLC",
+    "Net Gain Marketing, Inc. (MyGovWatch.com)",
+    "Procom",
+    "Rise North Capital LLC",
+    "Savant Homes",
+    "The Responsible Leader",
+    "ThriveCDs",
+    "TrustedDebtHelp.org",
+    "TruOak Financial Partners LLC"
+  ],
+  "note": "15 campaigns for 14 companies: one company has two."
+}

@@ -1,0 +1,34 @@
+{
+  "_help": "Every video on the site. file is in assets/video, with captions next to it (same name, ending in .en.vtt). poster is a picture in assets/img with the same shape as the video. chapters: at = the second it starts, t = its name. To put a video on a case study, set \"video\" to the id in that case study's file. Watch it to the end first: no customer names, phone numbers, emails or tokens may show.",
+  "items": [
+    {
+      "id": "demo",
+      "title": "The AI sales system, shown in three minutes",
+      "file": "ai-sales-system-demo.mp4",
+      "poster": "ai-sales-system-demo.webp",
+      "width": 1280,
+      "height": 720,
+      "seconds": 182,
+      "uploaded": "2026-12-31",
+      "note": "Three minutes, with captions. Private details are covered.",
+      "chapters": [
+        { "at": 20, "t": "What the system does" },
+        { "at": 42.6, "t": "First text, reply sorting and AI call" },
+        { "at": 71.4, "t": "Booking alert with a call summary" },
+        { "at": 97.6, "t": "Appointment reminders" },
+        { "at": 117.4, "t": "The voice agent: prompt, tasks and tools" },
+        { "at": 158.8, "t": "Integrations" }
+      ]
+    },
+    {
+      "id": "danny",
+      "title": "Danny Ricalday on working with me",
+      "file": "danny-ricalday.mp4",
+      "poster": "danny-ricalday.webp",
+      "width": 960,
+      "height": 640,
+      "seconds": 125,
+      "uploaded": "2026-09-29"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "what-gets-a-reply",
+  "title": "What gets a reply: a study of 203,829 texts",
+  "short": "Reply rate study",
+  "card": "Which opener works, which touch earns the answer, and who keeps getting texts after they've already replied.",
+  "lead": "A financial recruiting firm sent cold texts to advisors and wanted to know what to change. Instead of guessing, I worked on an analysis of 16,787 conversations and 203,829 texts, then delivered a rewritten eight-touch sequence.",
+  "featured": 7,
+  "date": "2026-05",
+  "period": "May 2026",
+  "client": "US financial recruiting firm",
+  "part": "I worked on it with the Skye AI team",
+  "state": "Delivered",
+  "metrics": [
+    { "n": "10.93%", "t": "reply rate for the best opener" },
+    { "n": "6.26%", "t": "for the opener it was compared with" },
+    { "n": "20.3%", "t": "overall reply rate across all touches" }
+  ],
+  "topics": ["marketing", "sales", "python"],
+  "skills": ["sms-marketing", "copywriting", "data-analysis", "python", "claude", "gohighlevel", "ab-testing", "outbound-prospecting", "customer-segmentation"],
+  "roles": ["marketing-automation-specialist", "sales-development-representative"],
+  "art": { "kind": "bars", "values": [10.93, 6.26] },
+  "sections": [
+    {
+      "h": "What the data said",
+      "blocks": [
+        { "visual": { "kind": "bars", "caption": "Reply rate by opener, measured in existing data", "unit": "%", "rows": [
+          { "label": "Best opener", "value": 10.93, "tone": "good" },
+          { "label": "Comparison opener", "value": 6.26 }
+        ] } },
+        { "list": [
+          "**The first two touches do most of the work.** In an earlier sample, 69% of replies came from them.",
+          "**One text isn't enough.** The first touch alone earned a 5.8% reply rate. All touches together reached 20.3%.",
+          "**Automation can be rude.** 6.6% of people kept getting automated texts after they had already replied."
+        ] }
+      ]
+    },
+    {
+      "h": "What changed",
+      "blocks": [
+        { "p": "The firm got a rewritten eight-touch sequence with timing, built on what its own data showed." },
+        { "note": "The gap between the two openers was measured in past data. It isn't a claim that the new sequence raised replies by that amount." }
+      ]
+    }
+  ],
+  "quotes": [],
+  "related": ["campaign-comparison", "when-to-text", "speed-to-lead"],
+  "seo": {
+    "title": "SMS reply rates: what 203,829 cold texts show",
+    "description": "An analysis of 203,829 texts in 16,787 conversations: reply rates by opener and touch, why the first two messages matter most, and what was changed."
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "_help": "The headline numbers. Use the exact wording everywhere. Change a number only when Ali confirms the new one and there is a source for it. same = the pattern the checker uses to find every place that repeats the number, so none is left behind.",
+  "items": [
+    {
+      "id": "appointments",
+      "n": "353",
+      "same": "(\\d[\\d,]*\\+?) qualified appointments",
+      "text": "qualified appointments booked in August 2026 by a system I built for a US debt relief company. It averages 200+ a month.",
+      "short": "appointments booked in one month",
+      "source": "Signed company letter and a co-founder's public recommendation",
+      "href": "/work/353-appointments/"
+    },
+    {
+      "id": "workflows",
+      "n": "2,000+",
+      "same": "(\\d[\\d,]*\\+) GoHighLevel workflows",
+      "text": "GoHighLevel workflows built, including snapshot deployments.",
+      "short": "GoHighLevel workflows, including snapshots",
+      "source": "Signed company letter, 30 September 2026",
+      "href": "/builds/#workflows"
+    },
+    {
+      "id": "agents",
+      "n": "200+",
+      "same": "(\\d[\\d,]*\\+?) (?:AI )?voice and chat agents",
+      "text": "AI voice and chat agents put into production with Assistable AI, Retell AI, CloseBot and ElevenLabs.",
+      "short": "AI agents in production",
+      "source": "Signed company letter, 30 September 2026",
+      "href": "/builds/#agents"
+    },
+    {
+      "id": "twilio",
+      "n": "70",
+      "same": "(\\d[\\d,]*\\+?) Twilio accounts",
+      "text": "Twilio accounts managed for US clients, 40 of them live.",
+      "short": "Twilio accounts managed, 40 live",
+      "source": "Signed company letter, 30 September 2026",
+      "href": "/work/twilio-accounts/"
+    },
+    {
+      "id": "a2p",
+      "n": "15",
+      "same": "(\\d[\\d,]*\\+?) A2P 10DLC (?:campaigns|approvals)",
+      "text": "A2P 10DLC campaigns approved for 14 US companies, including a Standard Mixed campaign.",
+      "short": "A2P campaigns approved for 14 companies",
+      "source": "My registration records and the Twilio console",
+      "href": "/work/a2p-10dlc-approvals/"
+    },
+    {
+      "id": "messages",
+      "n": "465,861",
+      "text": "text messages exported from one CRM account and checked with my own Python tools.",
+      "short": "messages in one account export",
+      "source": "Export log, 16 September 2026",
+      "href": "/work/crm-audit-system/"
+    }
+  ]
+}

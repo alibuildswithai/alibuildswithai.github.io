@@ -1,0 +1,47 @@
+{
+  "slug": "honest-booking-count",
+  "title": "18 reported bookings were really 12 people",
+  "short": "Honest booking count",
+  "card": "Bookings were being counted from alerts, and alerts can repeat. We matched them to people and reported the smaller, true number.",
+  "lead": "A US financial advisory firm's campaign reported 18 bookings. The number came from counting notification texts, and those can repeat. I worked on the audit that matched every booking to a real person.",
+  "date": "2026-09",
+  "period": "September 2026",
+  "client": "US financial advisory firm",
+  "part": "I worked on it with the Skye AI team",
+  "state": "Delivered",
+  "metrics": [
+    { "n": "12", "t": "real people behind 18 reported bookings" },
+    { "n": "67,333", "t": "messages checked in 10,190 conversations" },
+    { "n": "4", "t": "plain-word opt-outs found and flagged" }
+  ],
+  "topics": ["crm", "python", "marketing"],
+  "skills": ["python", "gohighlevel", "claude", "data-analysis", "workflow-auditing", "sms-compliance", "crm-data-hygiene"],
+  "roles": ["gohighlevel-crm-specialist", "marketing-automation-specialist"],
+  "art": { "kind": "people", "from": 18, "to": 12 },
+  "sections": [
+    {
+      "h": "Counting people, not alerts",
+      "blocks": [
+        { "visual": { "kind": "dots", "caption": "Of 18 reported bookings, 12 were different people", "total": 18, "on": 12, "onLabel": "12 people", "offLabel": "6 repeats" } },
+        { "p": "8 of the 28 alerts had been sent twice, and a loop in the consultation agent was booking the same person again. Once each booking was matched to a lead, the real number was 12." }
+      ]
+    },
+    {
+      "h": "What else the history showed",
+      "blocks": [
+        { "list": [
+          "1,080 STOP replies had been handled correctly.",
+          "Four people had opted out in ordinary words instead of STOP, and were missed. They were flagged.",
+          "A platform update had broken a field mapping, along with some tags and wait steps. Those were repaired."
+        ] },
+        { "p": "Nobody enjoys sending a smaller number to a client. But decisions made on a wrong number cost more." }
+      ]
+    }
+  ],
+  "quotes": [ { "id": "mueez-khan", "text": "He took ownership of his work and his clients, and I could hand him something knowing it would be handled without me following up." } ],
+  "related": ["lead-count-mismatch", "opt-out-audit", "crm-audit-system"],
+  "seo": {
+    "title": "CRM reporting audit: 18 bookings that were 12 people",
+    "description": "A CRM audit of 67,333 messages showed that 18 reported bookings were 12 people. How the count went wrong and what was fixed in GoHighLevel."
+  }
+}

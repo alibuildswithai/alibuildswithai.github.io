@@ -1,0 +1,80 @@
+{
+  "slug": "ai-sales-system",
+  "title": "A complete AI sales system for a personal training studio",
+  "short": "Complete AI sales system",
+  "card": "It texts and calls new leads, asks the qualifying questions, books the consultation, sends reminders and follows up with no-shows. Watch the 3-minute demo.",
+  "lead": "A US personal training studio runs Facebook ads for adults over 40. Every lead needs a quick reply, a few careful questions and a booked phone consultation, without the owner chasing everyone by hand. I built the whole system, from the form to the no-show follow-up.",
+  "featured": 3,
+  "date": "2026-12",
+  "period": "2026",
+  "client": "US personal training studio",
+  "part": "I built the whole system myself",
+  "state": "Delivered",
+  "metrics": [
+    { "n": "7", "t": "steps from the first form to the recorded outcome" },
+    { "n": "4", "t": "qualifying questions, asked one at a time" },
+    { "n": "1 click", "t": "for the owner to record who showed up" }
+  ],
+  "topics": ["ai-agents", "crm", "marketing", "sales"],
+  "skills": ["gohighlevel", "assistable-ai", "twilio", "elevenlabs", "claude", "ai-voice-agents", "ai-chat-agents", "facebook-lead-forms", "prompt-engineering", "appointment-setting", "lead-qualification"],
+  "roles": ["ai-automation-engineer", "gohighlevel-crm-specialist", "marketing-automation-specialist", "implementation-onboarding-specialist"],
+  "art": { "kind": "thread" },
+  "video": "demo",
+  "sections": [
+    {
+      "h": "One lead, seven steps",
+      "blocks": [
+        { "visual": {
+          "kind": "flow",
+          "caption": "What happens to every lead",
+          "nodes": [
+            { "t": "Capture", "d": "A Facebook form starts the workflow, which assigns and tags the lead." },
+            { "t": "First contact", "d": "A text that uses the lead's own form answer. No reply means an email and an AI call." },
+            { "t": "Sort the reply", "d": "Interested, not interested, call me back or stop. Each has its own next step." },
+            { "t": "Follow up", "d": "Separate workflows for days 2, 3, 4, 7 and 14." },
+            { "t": "Book", "d": "The agent books the calendar and the owner gets the answers with a call summary." },
+            { "t": "Remind", "d": "A confirmation, then reminders 24 hours, 1 hour and 10 minutes before." },
+            { "t": "Record the outcome", "d": "The owner answers \"Did they show?\" with one click. A no starts a rebooking sequence." }
+          ]
+        } }
+      ]
+    },
+    {
+      "h": "The voice agent, Kayla",
+      "blocks": [
+        { "p": "Kayla answers and makes calls for the studio. She greets inbound and outbound callers differently, mirrors how the person talks, and keeps replies under 40 words." },
+        { "list": [
+          "**Tasks in order:** greet, give the reason for the call, ask the questions, move to booking, confirm contact details, book, close.",
+          "**Tools:** save answers, check availability, book, record the reply status, mark not interested, opt out, schedule a callback.",
+          "**Firm rules:** she books phone consultations only, never offers an in-person session and never stacks questions.",
+          "**Limits:** 30 minutes at most, ends after 60 seconds of silence, detects voicemail and leaves a message, then sends the result to the CRM."
+        ] },
+        { "p": "The voice comes from ElevenLabs and the transcription from Deepgram. Kimi K2.6 runs the voice conversations and Claude Haiku 4.5 runs the text ones." },
+        { "visual": { "kind": "image", "src": "agent-prompt.webp", "alt": "A section of a voice agent prompt with rules for tone, empathy and style.", "caption": "Part of a production agent prompt: tone, empathy and style rules" } }
+      ]
+    },
+    {
+      "h": "\"Did they show?\"",
+      "blocks": [
+        { "p": "Most systems stop at the booking. Thirty minutes after each appointment, the owner or sales advisor gets one question with three links: they showed, they showed but haven't decided, or they didn't show. The answer updates the pipeline. A no-show goes straight into a rebooking sequence by text and email." },
+        { "visual": {
+          "kind": "branches",
+          "caption": "One click tells the system what to do next",
+          "from": "Did they show?",
+          "to": [
+            { "t": "Yes", "d": "The lead moves forward in the pipeline", "tone": "good" },
+            { "t": "Yes, but undecided", "d": "Follow-up continues with a different message" },
+            { "t": "No", "d": "A rebooking sequence starts by text and email", "tone": "bad" }
+          ]
+        } },
+        { "note": "I don't have booking figures for this studio to show, so this page is about the build. For results, see [the 353 appointments](/work/353-appointments/)." }
+      ]
+    }
+  ],
+  "quotes": [ { "id": "daniel-ricalday", "text": "No matter what I threw at him, he'd figure it out and explain it in a way that actually made sense." } ],
+  "related": ["353-appointments", "outdoor-living-contractor", "agent-guardrails"],
+  "seo": {
+    "title": "AI sales system demo: GoHighLevel, Twilio and voice AI",
+    "description": "Watch a 3-minute demo of a complete AI sales system built in GoHighLevel, Twilio and Assistable AI: lead intake, AI calls, booking, reminders and no-show follow-up."
+  }
+}

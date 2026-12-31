@@ -1,0 +1,81 @@
+{
+  "slug": "crm-audit-system",
+  "title": "A Python and Claude audit system that reads a whole CRM",
+  "short": "CRM audit system",
+  "card": "Exports every workflow and conversation, looks for dead ends and weak scripts, and turns them into a ranked list of fixes.",
+  "lead": "With dozens of client accounts, faults hide. A broken workflow or a weak AI script can lose leads for weeks before anyone notices. I built a repeatable audit: Python pulls everything out of GoHighLevel, Claude helps find the gaps, and I check each finding by hand before anything changes.",
+  "featured": 2,
+  "date": "2026-09",
+  "period": "2026",
+  "client": "Skye AI and its client accounts",
+  "part": "I designed it, built it with AI help and tested it on real accounts",
+  "state": "In use",
+  "metrics": [
+    { "n": "5,448", "t": "actions in 98 workflows exported with 0 failures" },
+    { "n": "465,861", "t": "messages exported from one account" },
+    { "n": "60", "t": "published workflows with no trigger, found in one account" }
+  ],
+  "topics": ["python", "crm", "integrations", "ai-agents"],
+  "skills": ["python", "rest-apis", "mcp", "claude", "claude-code", "gohighlevel", "json", "vs-code", "workflow-auditing", "prompt-engineering"],
+  "roles": ["ai-automation-engineer", "gohighlevel-crm-specialist", "implementation-onboarding-specialist"],
+  "art": { "kind": "scan" },
+  "sections": [
+    {
+      "h": "Why checking by hand doesn't work",
+      "blocks": [
+        { "p": "One client account can hold a hundred workflows and thousands of steps. Checking it by hand means opening every one, and things still get missed. I wanted a check that covers everything, every time." }
+      ]
+    },
+    {
+      "h": "How it works",
+      "blocks": [
+        { "visual": {
+          "kind": "flow",
+          "caption": "The audit, from export to fix",
+          "nodes": [
+            { "t": "Export", "d": "Python scripts pull workflows, conversations and call transcripts, with authorized account access." },
+            { "t": "Organize", "d": "Each workflow becomes JSON with an index and spreadsheets. Phone numbers are masked in reports." },
+            { "t": "Review", "d": "Claude, through Claude Code and MCP, looks for dead ends, missing triggers, weak scripts and repeat messages." },
+            { "t": "Check by hand", "d": "I confirm every finding in the account before it counts." },
+            { "t": "Fix", "d": "Workflows, message copy and agent instructions are corrected, worst problems first." }
+          ]
+        } },
+        { "p": "The hard part was making the export reliable. The scripts handle:" },
+        { "list": [
+          "Paging and rate limits, with parallel downloads that share one limit",
+          "Up to five retries with longer waits each time, and a 30-second timeout",
+          "Exports that pick up where they stopped after an interruption",
+          "Credentials read from the environment, never written in the code",
+          "Personal data masked in reports, so only the last digits of a phone number show"
+        ] }
+      ]
+    },
+    {
+      "h": "What it found",
+      "blocks": [
+        { "p": "One export covered 98 workflows, 22 triggers and 5,448 actions with 0 failures. Another pulled 23,839 conversations and 465,861 messages from a single account. In one account, 60 published workflows turned out to have no trigger at all, which gave the team a clean-up list." },
+        { "visual": { "kind": "images", "caption": "Export summaries from the scripts, with account details covered", "items": [
+          { "src": "proof-workflow-export.webp", "code": "\"summary\": {\n  \"totalWorkflows\": 98,\n  \"published\": 76,\n  \"draft\": 22,\n  \"totalTriggers\": 22,\n  \"totalActions\": 5448,\n  \"failed\": 0\n}", "date": "19 September 2026", "label": "Workflow export", "alt": "Terminal summary of a workflow export: 98 workflows, 76 published, 22 draft, 22 triggers, 5,448 actions, 0 failures." },
+          { "src": "proof-sms-export.webp", "code": "\"summary\": {\n  \"totalConversations\": 23839,\n  \"totalSmsMessages\": 465861\n}", "date": "16 September 2026", "label": "Conversation export", "alt": "Terminal summary of a conversation export: 23,839 conversations and 465,861 messages." }
+        ] } },
+        { "p": "The same process is behind several other stories on this site: [a repeat-text problem](/work/repeat-texts/), [a booking count that was too high](/work/honest-booking-count/) and [a search for missed opt-outs](/work/opt-out-audit/)." }
+      ]
+    },
+    {
+      "h": "What comes next",
+      "blocks": [
+        { "p": "I've designed the next version: a local database, 28 rule checks, AI grading and a client-ready report. It's a design, not a finished product, and I'm building toward it." },
+        { "note": "Did I write this Python myself? I designed what it should do, built it with AI help, tested it on real accounts, and I can walk you through how it works." }
+      ]
+    }
+  ],
+  "quotes": [
+    { "id": "mike-audit", "text": "Loving these detail audit reports gents. Very helpful. thanks!" },
+    { "id": "daniel-ricalday", "text": "He even built a GHL audit system with his own Python code and MCP with Claude Code." }
+  ],
+  "related": ["repeat-texts", "opt-out-audit", "silent-failure"],
+  "seo": {
+    "title": "GoHighLevel audit system with Python, MCP and Claude Code",
+    "description": "A repeatable CRM audit built with Python, REST APIs, MCP and Claude Code. One export covered 98 GoHighLevel workflows, 5,448 actions and 465,861 messages."
+  }
+}

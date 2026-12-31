@@ -1,0 +1,83 @@
+{
+  "_help": "The words at the top of each page. title and description are what Google shows (title up to 70 characters, description 70 to 170). share is the title on LinkedIn and WhatsApp. heading and lead are on the page. These are filled in by the build, so they never go out of date: {cases} {skills} {certificates} {linkedin} {reviews} {roles} {workflows} as figures, {Roles} {Workflows} as words, {issuers}, {employer} and {appointments}.",
+  "home": {
+    "title": "Ali Hassan | AI Automation Engineer, GoHighLevel and AI Agents",
+    "description": "I build GoHighLevel systems and AI voice and chat agents that answer, follow up with and book leads. {appointments} appointments booked in one month. Open to remote roles."
+  },
+  "work": {
+    "title": "Case studies: AI automation, GoHighLevel, Twilio | Ali Hassan",
+    "share": "Case studies",
+    "description": "{cases} case studies in AI automation, GoHighLevel, Twilio, SMS marketing and security. Each one shows the problem, what I did and the result.",
+    "heading": "Case studies",
+    "lead": "{cases} problems, what I did about them and what changed. Clients are described by industry, so no business has its problems next to its name."
+  },
+  "builds": {
+    "title": "GoHighLevel workflows and AI agents I built | Ali Hassan",
+    "share": "Workflows, agents and tools I built",
+    "description": "Real GoHighLevel workflows, AI voice and chat agents, integrations, Python tools and templates, with screenshots and the reason behind each one.",
+    "heading": "Things I've built",
+    "lead": "The working parts behind the case studies: workflows, agents, integrations, code and templates. The screenshots are from live accounts, checked so nobody's details show."
+  },
+  "experience": {
+    "title": "Experience and education | Ali Hassan",
+    "share": "Experience and education",
+    "description": "GoHighLevel and AI Automation Specialist at Skye AI, earlier B2B sales and cybersecurity. BS in Cybersecurity from Air University. Titles match signed letters.",
+    "heading": "Experience",
+    "lead": "I started in cybersecurity, moved into B2B sales, and now build the systems that sales teams run on."
+  },
+  "skills": {
+    "title": "Skills, with proof for each one | Ali Hassan",
+    "share": "Skills, with proof",
+    "description": "{skills} skills in GoHighLevel, AI agents, Twilio, Zapier, Make, n8n, Python, sales and marketing. Each has an honest level and links to the work behind it.",
+    "heading": "Skills, with proof",
+    "lead": "{skills} skills, an honest level for each, and links to where I used them."
+  },
+  "certifications": {
+    "title": "Certifications and courses | Ali Hassan",
+    "share": "Certifications and courses",
+    "description": "{certificates} certificates in AI, information security, Python and marketing from {issuers} and others, with links to check them.",
+    "heading": "Certifications and courses",
+    "lead": "{certificates} earned so far, each with a link or a copy you can check. I keep adding to this list."
+  },
+  "recommendations": {
+    "title": "Recommendations from colleagues | Ali Hassan",
+    "share": "What colleagues say about working with me",
+    "description": "{linkedin} LinkedIn recommendations and a video from people who managed Ali Hassan, worked beside him or learned from him at Skye AI and GHL Success Path.",
+    "heading": "What people I work with say",
+    "lead": "{linkedin} public LinkedIn recommendations, a video, and a few lines from a team chat and a reference letter. The words are theirs, the highlights are mine."
+  },
+  "about": {
+    "title": "About Ali Hassan, AI automation engineer in Lahore",
+    "share": "About Ali Hassan",
+    "description": "Ali Hassan builds GoHighLevel systems and AI agents for US businesses from Lahore, Pakistan. His story, how he works, and straight answers to what recruiters ask.",
+    "heading": "I'm Ali. I fix the gap between a lead and a call."
+  },
+  "hire": {
+    "title": "Roles I fit: AI automation, GoHighLevel, SDR | Ali Hassan",
+    "share": "Roles I fit",
+    "description": "Hiring for AI automation, GoHighLevel and CRM, sales development, marketing automation, Twilio and voice AI, or implementation? See the evidence for each.",
+    "heading": "Roles I fit",
+    "lead": "{Roles} kinds of job I apply for. Each page puts what the role usually needs next to my evidence, and says where I still have a gap."
+  },
+  "match": {
+    "title": "Check my fit against your job post | Ali Hassan",
+    "share": "Check my fit against your job post",
+    "description": "Paste a job description and see which requirements Ali Hassan meets, with links to the proof, and which he doesn't. It runs in your browser and nothing is sent.",
+    "heading": "Check me against your job post",
+    "lead": "Paste the description. You'll get a list of what I can do, with proof, and what I can't do yet."
+  },
+  "resume": {
+    "title": "Resume of Muhammad Ali Hassan (PDF, Word, text)",
+    "share": "Resume: Muhammad Ali Hassan",
+    "description": "One-page resume of Muhammad Ali Hassan: AI automation, GoHighLevel, CRM, marketing automation and sales development. Download as PDF, Word or plain text.",
+    "heading": "Resume",
+    "lead": "One page, made to be read by people and by applicant tracking systems."
+  },
+  "contact": {
+    "title": "Contact Ali Hassan: email, WhatsApp and LinkedIn",
+    "share": "Contact Ali Hassan",
+    "description": "Email, WhatsApp or LinkedIn. Ali Hassan is based in Lahore, Pakistan, and works remotely in US, UK, European, Gulf and Australian hours.",
+    "heading": "Let's talk",
+    "lead": "Email is the quickest way to send a job description."
+  }
+}

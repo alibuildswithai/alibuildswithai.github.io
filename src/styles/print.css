@@ -1,0 +1,43 @@
+/* Paper: only the content, in black on white. */
+@media print{
+  @page{margin:.6in}
+  @page resume{margin:.42in .55in}
+  :root,:root[data-theme=dark]{--page:#fff;--card:#fff;--ink:#000;--muted:#333;--line:#bbb;--tint:#fff;--peach:#fff;--link:#000;--chip:#fff;--chip-ink:#000;--soft:#999}
+  html:not(:has(.sheet)){font-size:12px}
+  body{line-height:1.45}
+  /* Small marks that carry meaning keep their colour on paper */
+  .dash li::before,.steps li::before,.dots i,.key i,.viz-bars .track i,.viz-axis li::before,.viz-sms .segs i,.viz-sms mark,.lvl i,.quote mark,.path li::before,.lit-key,.open i{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .viz-spans .part,.viz-spans .part.good,.viz-spans .part.bad{background:none;color:#000;box-shadow:inset 0 0 0 1px #777}
+  .viz-flow li,.tree li,.merge li,.seq li,.facts,.case-side{background:none}
+  .tree .root,.merge .to,.seq .actors b,.codebox{background:none;color:#000;box-shadow:inset 0 0 0 1px #777}
+  .codebox :is(p,pre,a){color:#000}
+  .codebox pre{white-space:pre-wrap}
+  .quote blockquote,.shot a,.areas .in{border:1px solid #bbb;box-shadow:none!important}
+  .chips{gap:2px 16px}.chips li>*,.chips.plain li{min-height:0;padding:0}
+  .site,#menu,.site-foot,.contact-band,.skip,.btns,.crumbs,.filters,.finder,.sim,.ground,.sky-day,.sky-night,.city.wide,.jump,.copy,.zoom,.film,.chapters,.video-note,.video:has(.chapters),.home .say>:first-child,.city-text .btn,.transcript summary,.transcript button,.zoom-box,.case-art,.card-art,.match-mini,.up-next{display:none!important}
+  .band,.head,.hero,.city-band{padding-block:14pt!important;background:none!important}
+  :is(.hero,.head,.blue,.city-band),:is(.hero,.head,.blue,.city-band) *{color:#000!important}
+  .hero>.wrap,.hero-text,.city-text{min-height:0;max-width:none;padding:0!important}
+  .city.tall{display:block;position:static;width:2.9in;margin-top:12pt}
+  .open i{background:#0f8a5f;box-shadow:none}
+  /* Answers that open on a click are printed open */
+  details::details-content{content-visibility:visible!important;block-size:auto!important;opacity:1!important}
+  .transcript>div{max-height:none;padding:0;overflow:visible;box-shadow:none}
+  .say{display:flex;flex-direction:column-reverse;gap:12pt}
+  .transcript p{display:inline}.transcript p+p::before{content:" "}
+  .wrap{max-width:none;padding:0}
+  .viz:not(.viz-flow,.viz-code,.viz-table),.viz li,.viz tr,.card,.quote,.certs li,.rec,.metrics,.areas li,.ledger li,.roles li,.path li,.steps li,.dash li{break-inside:avoid}
+  .recs,.companies ul{columns:auto}
+  h2,h3,.sec-top{break-after:avoid}
+  .resume-page :is(.head,.contact-band,#pass-on){display:none!important}
+  .resume-page .band{padding:0!important}
+  .sheet{page:resume;max-width:none;padding:0;box-shadow:none;font:var(--size)/1.25 Calibri,Carlito,Arial,sans-serif}
+  .sheet section{margin-top:5pt}
+  .sheet section p+p{margin-top:0}
+  .sheet h2{margin-bottom:2pt;padding-bottom:.5pt;font:700 1.08em/1.25 Calibri,Carlito,Arial,sans-serif;text-transform:uppercase}
+  .r-name{font:700 2.1em/1.1 Calibri,Carlito,Arial,sans-serif}
+  .r-head{margin-top:1pt;font-size:1.22em;font-weight:700}
+  .r-contact{margin-top:2pt}
+  .r-job+.r-job,.r-other{margin-top:3.5pt!important}
+  .sheet ul{margin-top:0;padding-left:11pt}.sheet li{margin-top:.5pt}
+}

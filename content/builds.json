@@ -1,0 +1,144 @@
+{
+  "_help": "Everything on the Builds page. A workflow image goes in assets/img. Check every image for names, phone numbers, emails, account IDs and tokens first.",
+  "intro": {
+    "workflows": "{Workflows} from the library, redrawn so you can read them. Each one has the real screenshot with it.",
+    "patterns": "The parts I choose from when I design a system. Few businesses need all of them.",
+    "agents": "Built with Assistable AI, Retell AI, CloseBot and ElevenLabs, connected to GoHighLevel and Twilio."
+  },
+  "workflows": [
+    {
+      "id": "call-now", "name": "Call now", "image": "workflow-call-now.webp",
+      "what": "Reaches a new lead as soon as it arrives.",
+      "shows": "Speed to lead",
+      "steps": ["Webhook receives the lead", "Find the contact, or create it", "AI call", "Wait five minutes", "Second AI call", "Text message"],
+      "alt": "GoHighLevel workflow: an inbound webhook finds or creates a contact, places an AI call, waits five minutes, then branches by reply: do not disturb, self callback, interested, not interested or none.",
+      "note": "The AI call steps are switched off in this copy."
+    },
+    {
+      "id": "opt-in-follow-ups", "name": "Opt-in follow-ups", "image": "workflow-opt-in-follow-ups.webp",
+      "what": "Follows up eight times and reads every reply.",
+      "shows": "A long journey",
+      "steps": ["Lead enters", "Eight timed touchpoints", "Wait for a reply after each", "Sort the reply", "AI call or next touch"],
+      "alt": "A large GoHighLevel workflow that fans out into eight parallel branches, one for each timed touchpoint, with reply checks and AI call steps under each."
+    },
+    {
+      "id": "weekly-follow-ups", "name": "Weekly follow-ups", "image": "workflow-weekly-follow-ups.webp",
+      "what": "Stays in touch without texting everyone on the same day.",
+      "shows": "Long-term nurture",
+      "steps": ["Long-term lead enters", "Check status", "Split by weekday", "Message on that day", "Repeat until a reply"],
+      "alt": "GoHighLevel workflow that splits long-term leads into five branches, Monday to Friday, then loops back for the next week."
+    },
+    {
+      "id": "booking-reminders", "name": "Booking reminders", "image": "workflow-booking-reminders.webp",
+      "what": "Helps people turn up to what they booked.",
+      "shows": "Preventing no-shows",
+      "steps": ["Appointment confirmed", "Team told", "Timed reminders", "Check it's still booked before each one"],
+      "alt": "A long vertical GoHighLevel workflow: appointment confirmed, team notifications, then timed reminders with a check before each one."
+    },
+    {
+      "id": "cancelled-bookings", "name": "Cancelled bookings", "image": "workflow-cancelled-bookings.webp",
+      "what": "Gives people who cancelled an easy way back.",
+      "shows": "Recovery",
+      "steps": ["Appointment cancelled", "First text", "Wait for a reply", "More texts, spaced out", "Quiet leads join weekly follow-up"],
+      "alt": "GoHighLevel workflow for cancelled bookings: a text, a wait for a reply, then either a new booking path or spaced follow-up texts."
+    },
+    {
+      "id": "self-schedule", "name": "Self-schedule webhook", "image": "workflow-self-schedule.webp",
+      "what": "Lets an AI agent book the callback a caller asked for.",
+      "shows": "Agent to calendar",
+      "steps": ["Agent calls the webhook", "Find the contact, or create it", "Book the appointment", "Tag as self callback"],
+      "alt": "GoHighLevel workflow: inbound webhook, find contact, book appointment, add the tag self callback. If the contact isn't found, it is created first."
+    },
+    {
+      "id": "response-status", "name": "Response status tool", "image": "workflow-response-status.webp",
+      "what": "Marks a lead as replied, so no other automation talks over it.",
+      "shows": "A custom tool for an AI agent",
+      "steps": ["Agent calls the webhook", "Find the contact", "Mark as responded"],
+      "alt": "GoHighLevel workflow: inbound webhook, find contact, set the status to responded, end."
+    },
+    {
+      "id": "email-reply-alert", "name": "Email reply alert", "image": "workflow-email-reply-alert.webp",
+      "what": "Makes sure an answer by email gets seen.",
+      "shows": "Internal alerts",
+      "steps": ["Customer replies by email", "Add a tag", "Alert the team"],
+      "alt": "GoHighLevel workflow: customer replied by email, add the tag email replied, send an internal notification."
+    },
+    {
+      "id": "disqualified-lead", "name": "Disqualified lead", "image": "workflow-disqualified-lead.webp",
+      "what": "Stops everything for a lead who isn't a fit.",
+      "shows": "A clean pipeline",
+      "steps": ["Stage changes to Disqualified", "Remove the AI tag", "Add the disqualified tag", "Leave all workflows"],
+      "alt": "GoHighLevel workflow: opportunity changed to disqualified, remove the AI agents tag, add the disqualified tag, remove from all workflows."
+    }
+  ],
+  "patterns": [
+    { "stage": "Capture", "items": ["Facebook lead forms", "Website forms", "Estimate tools", "Imported lists", "Missed-call text-back", "Find or create the contact"] },
+    { "stage": "First response", "items": ["Text in 30 seconds", "AI call within a minute", "Second call after 20 minutes", "Sending windows by time zone"] },
+    { "stage": "Follow-up", "items": ["Daily for the first 6 to 14 days", "10 touchpoints over 30 days", "Then weekly, by weekday"] },
+    { "stage": "Sort replies", "items": ["Interested", "Not interested", "Call me back", "Stop", "Any reply ends the sequence"] },
+    { "stage": "Book", "items": ["One master calendar", "Assignment by area and service", "Phone or in-person rules", "A limit on how far ahead people can book"] },
+    { "stage": "Protect", "items": ["Confirmation", "Reminders at 24 hours, 2 hours and 30 minutes", "C to confirm, R to reschedule", "No-show check by text"] },
+    { "stage": "Recover", "items": ["No-show sequence", "Cancellation sequence", "Win-back messages", "Service reminders at 190 and 350 days"] },
+    { "stage": "Look after", "items": ["Global opt-out", "Stop on SMS errors", "Team alerts", "Review requests", "Daily digest", "Reporting tags"] }
+  ],
+  "agents": [
+    { "name": "Kayla", "kind": "voice", "for": "Personal training studio", "job": "Answers and calls sign-ups, asks four questions and books a phone consultation.", "detail": "Empathy rules, separate greetings for inbound and outbound calls, and tools for booking, callbacks and opt-out.", "href": "/work/ai-sales-system/" },
+    { "name": "Sofia", "kind": "voice", "for": "Outdoor living contractor", "job": "Qualifies homeowners and books site visits.", "detail": "11 tools, from checking availability to after-hours alerts for the team.", "href": "/work/outdoor-living-contractor/" },
+    { "name": "After-hours receptionist", "kind": "voice", "for": "Service business", "job": "Takes calls when the office is closed and texts a summary to the team.", "detail": "The story behind its hardest fault is a case study.", "href": "/work/silent-failure/" },
+    { "name": "Clinic text assistant", "kind": "text", "for": "Medical clinic", "job": "Answers questions and books by text.", "detail": "Hands legal and insurance questions to a person, and gives no medical advice." },
+    { "name": "Recruiting agent", "kind": "voice", "for": "Financial advisor recruiting", "job": "Runs discovery calls with financial advisors.", "detail": "Structured questions in a script that sounds natural." },
+    { "name": "Outbound agent", "kind": "voice", "for": "Telecom and security reseller", "job": "Introduces the company and books a call.", "detail": "Handles an objection in two steps: acknowledge it, then ask a question." },
+    { "name": "Call transfer tool", "kind": "tool", "for": "Any phone agent", "job": "Sends Russian-speaking callers to the right person.", "detail": "Routing by language, in the middle of a call." },
+    { "name": "Sara, Noura, Faisal and Reem", "kind": "voice", "for": "Four Saudi businesses", "job": "Receptionists in Saudi Arabic, with English on request.", "detail": "Designs, not yet live.", "href": "/work/arabic-receptionists/" }
+  ],
+  "agentMethod": [
+    { "t": "Collect what the business knows", "d": "Questions, documents and website pages go into NotebookLM." },
+    { "t": "Test the answers first", "d": "A custom GPT made from those sources shows what's missing before any call." },
+    { "t": "Write the prompt in sections", "d": "Identity, tone, rules, tasks, tools and objections." },
+    { "t": "Connect the CRM fields", "d": "The agent knows what's already on file and doesn't ask again." },
+    { "t": "Build its tools", "d": "Webhooks to check availability, book, update a contact, opt out and alert the team." },
+    { "t": "Set the limits", "d": "No invented prices, times or promises, and a clear route to a person." },
+    { "t": "Test with awkward callers", "d": "Then read the transcripts, and correct." }
+  ],
+  "agentRules": [
+    "Confirm what's already on file instead of asking for it again.",
+    "Never book without a clear yes to the day and time.",
+    "Ask one question per reply, short enough to say aloud.",
+    "Read phone numbers back digit by digit.",
+    "Give price ranges only, and leave the exact figure to the consultation.",
+    "Never promise dispatch, arrival times or cover that the agent can't check.",
+    "For a clinic: no medical advice, and send emergencies to the emergency number."
+  ],
+  "integrations": [
+    { "a": "GoHighLevel", "b": "Zoho CRM", "how": "Zapier and webhooks", "d": "New and booked leads reach the sales team, under the right owner." },
+    { "a": "GoHighLevel", "b": "HubSpot", "how": "Zapier and native tools", "d": "Contact data, plus a consent funnel built in HubSpot." },
+    { "a": "GoHighLevel", "b": "Spectora", "how": "Zapier, one way", "d": "A new inspection client becomes a contact." },
+    { "a": "GoHighLevel", "b": "Priceguide AI", "how": "Webhook", "d": "An estimate request starts the follow-up." },
+    { "a": "GoHighLevel", "b": "AI agents", "how": "Webhooks and custom tools", "d": "Availability, booking, reply status and opt-out." },
+    { "a": "GoHighLevel", "b": "Twilio", "how": "Native and SIP", "d": "Texts, AI calls and imported numbers." },
+    { "a": "Claude", "b": "GoHighLevel data", "how": "MCP and Python exports", "d": "Account audits." },
+    { "a": "Google Calendar", "b": "Outlook", "how": "Sync service or Microsoft approval", "d": "Fixing double bookings." }
+  ],
+  "code": [
+    { "name": "export_conversations.py", "size": "About 1,260 lines of Python", "d": "Exports texts, calls, emails, social and web chat for one account. Read-only.", "points": ["Up to 5 retries, with longer waits each time", "Parallel downloads that share one rate limit", "Picks up where it stopped", "Phone numbers masked in reports"] },
+    { "name": "ghl_workflow_export.py", "size": "About 970 lines of Python", "d": "Exports every workflow's triggers and steps to JSON, with an index, spreadsheets and an audit report.", "points": ["98 workflows and 5,448 steps in one run, with no failures", "Credentials read from the environment, never written in the code"] },
+    { "name": "SMS clean-up Worker", "size": "Cloudflare Worker, with a guide", "d": "Cleans and shortens AI-written texts before they're sent.", "points": ["Replaces characters that raise the cost of a text", "Logs every change"], "href": "/work/sms-cleanup-worker/" }
+  ],
+  "codeNote": "I design these tools, test them on real accounts and use AI to help write the code. I can walk you through how they work.",
+  "templates": [
+    { "name": "Client onboarding form", "d": "Everything Twilio and the carriers ask for, collected in one go: business identity, website, message samples and consent.", "href": "https://docs.google.com/document/d/1G7MLpJHo9rKGiad7DJwAxXLrcAQJKhlFSjq3TIX_p3c/edit", "cta": "Open the template" },
+    { "name": "AI receptionist training checklist", "d": "Six layers to teach before launch: business identity, services and pricing, question library, calendar and booking logic, no-show follow-up, and when to hand over to a person." },
+    { "name": "Onboarding form in English and Arabic", "d": "Prepared for an automation service, with every question in both languages." }
+  ],
+  "short": [
+    { "t": "Spectora to GoHighLevel", "d": "A one-way Zapier link that adds or updates a contact in GoHighLevel when a client is created in Spectora. There was no native connection." },
+    { "t": "Priceguide AI to GoHighLevel", "d": "New estimates arrive by webhook, with the fields mapped, the source tagged and follow-up started." },
+    { "t": "Zoho sync", "d": "New and booked leads are synced, so the client's sales team could keep working in Zoho." },
+    { "t": "Training two teammates", "d": "Client accounts, AI agents, Twilio and DNS. [Both say so on LinkedIn](/recommendations/#asad-rehman)." },
+    { "t": "Clinic text assistant", "d": "Better rules for a medical clinic's text bot: one topic at a time, never ask again for known details, and hand legal and insurance questions to a person." },
+    { "t": "Dental call routing", "d": "A draft of routing by zip code, hours and insurance, which keeps a booking request separate from a confirmed booking." },
+    { "t": "Script safety review", "d": "Reviewed a CRM vendor's custom JavaScript for safety and explained what it did." },
+    { "t": "Work order template", "d": "A printable work order in GoHighLevel for a home maintenance company." },
+    { "t": "Sales closer procedure", "d": "Turned an internal sales procedure into a clear step-by-step guide." }
+  ]
+}

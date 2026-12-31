@@ -1,0 +1,49 @@
+{
+  "slug": "arabic-receptionists",
+  "title": "Arabic and English AI receptionists for four industries",
+  "short": "Arabic AI receptionists",
+  "card": "Sara, Noura, Faisal and Reem: four receptionist designs for Saudi businesses, built around local habits as much as language.",
+  "lead": "A clinic, an air conditioning company, a car business and a real estate office in Saudi Arabia need different receptionists. I designed all four, with Saudi Arabic by default and English on request: the prompts, the call tools, the phone line options and the launch plan.",
+  "date": "2026-06",
+  "period": "June 2026",
+  "client": "Design for the Saudi market",
+  "part": "My design",
+  "state": "Design",
+  "metrics": [
+    { "n": "4", "t": "complete agent prompts" },
+    { "n": "2", "t": "languages, switched on request" },
+    { "n": "5", "t": "tools in every agent" }
+  ],
+  "topics": ["ai-agents"],
+  "skills": ["elevenlabs", "prompt-engineering", "ai-voice-agents", "solution-design", "telephony", "data-privacy", "technical-writing"],
+  "roles": ["ai-automation-engineer", "twilio-voice-ai-specialist"],
+  "art": { "kind": "arabic" },
+  "sections": [
+    {
+      "h": "More than a translation",
+      "blocks": [
+        { "list": [
+          "Gulf Arabic, the way people speak on the phone",
+          "A Sunday to Thursday working week",
+          "Prayer times in the calendar logic",
+          "Saudi data protection law in the compliance notes"
+        ] },
+        { "p": "The agent and the CRM work anywhere. The phone line doesn't: it needs a licensed Saudi number and a local partner. The plan starts with that, because it decides the timeline." }
+      ]
+    },
+    {
+      "h": "What each agent can do",
+      "blocks": [
+        { "tags": ["Look up a customer", "Check availability", "Book", "Reschedule", "Transfer to a person"] },
+        { "p": "The package also has a checklist for each client, a cost model, compliance notes and a launch plan." },
+        { "note": "These are designs. They haven't taken live calls yet." }
+      ]
+    }
+  ],
+  "quotes": [],
+  "related": ["ai-sales-system", "agent-guardrails", "outdoor-living-contractor"],
+  "seo": {
+    "title": "Arabic AI receptionist design for Saudi businesses",
+    "description": "Four Arabic and English AI receptionist designs for a clinic, an AC company, a car business and real estate in Saudi Arabia, built for ElevenLabs."
+  }
+}
