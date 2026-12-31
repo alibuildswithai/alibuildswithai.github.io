@@ -577,7 +577,7 @@ Page: https://alibuildswithai.github.io/work/353-appointments/
 
 # The booking system behind 353 appointments in one month
 
-A US debt relief and credit repair company was paying for leads that went quiet after three days. I rebuilt its follow-up in GoHighLevel with AI agents that text, call, qualify and book. In August 2026 the system booked 353 qualified appointments. It averages 200+ a month.
+A US debt relief and credit repair company was losing leads that went quiet after three days. I rebuilt its follow-up in GoHighLevel with AI agents that text, call, qualify and book. In August 2026 the system booked 353 qualified appointments. It averages 200+ a month.
 
 - Client: US debt relief and credit repair company
 
@@ -595,7 +595,7 @@ A US debt relief and credit repair company was paying for leads that went quiet 
 
 ## What was going wrong
 
-The company was spending money on leads from several sources, and its own team took the consultations. In between sat a couple of basic automations and no AI.
+Leads came in from several sources, and the company’s own team took the consultations. In between sat a couple of basic automations and no AI.
 
 Before building anything, I looked at where leads were being lost. There were three places.
 
@@ -626,7 +626,7 @@ The last part, Protect, is the one many systems leave out. Someone who misses th
 ## Three decisions that mattered more than the tools
 
 - **Keep improving the first touch.** I kept refining the opening follow-up with the client after launch, because it’s the first thing every lead sees.
-- **Fit the team, not the tool.** His team already managed leads well in Zoho, so I synced new and booked leads there, under the right appointment owner, instead of moving them.
+- **Fit the team, not the tool.** The client’s team already managed leads well in Zoho, so I synced new and booked leads there, under the right appointment owner, instead of moving them.
 - **Be open about compliance.** Texting about debt relief is heavily restricted. We explained the business, the lead sources and the opt-in to Twilio openly, and the campaign was approved.
 
 ## The result

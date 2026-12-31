@@ -28,7 +28,7 @@ export function privacyRules(root, profile) {
     if (phones) for (const m of text.match(PHONE) ?? []) if (!digits(m).endsWith(profile.phoneDigits.slice(2)) && !invented(m) && !/^0+$/.test(digits(m))) found.push(`shows a phone number that isn't Ali's: ${m}`);
     if (secrets) for (const [what, rule] of SECRETS) if (rule.test(text)) found.push(`shows ${what}: ${rule.exec(text)[0].slice(0, 12)}...`);
     const name = wordRule?.exec(text);
-    if (name) found.push(`has a private name: ${name[0]}`);
+    if (name) found.push(`has a name or phrase from the private list: ${name[0]}`);
     return found;
   };
   return { find, hasNames: words.length > 0 };

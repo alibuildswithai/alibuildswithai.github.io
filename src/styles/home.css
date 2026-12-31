@@ -108,6 +108,8 @@
 
 .hero.small{min-height:min(860px,100dvh)}
 .hero.small>.wrap{grid-template-columns:minmax(0,1fr);padding-top:clamp(132px,13vw,200px)}
+/* No phone stands here, so the text itself keeps clear of the street */
+.hero.small .hero-text{padding-bottom:calc(var(--street) + 28px)}
 .lost .foot-scene{display:none}
 .hero.small h1{max-width:9.2em}
 

@@ -3,7 +3,7 @@
   "title": "The booking system behind 353 appointments in one month",
   "short": "353 appointments in a month",
   "card": "Follow-up stopped after three days and quiet leads were lost. I rebuilt the whole path, from the first text to no-show recovery.",
-  "lead": "A US debt relief and credit repair company was paying for leads that went quiet after three days. I rebuilt its follow-up in GoHighLevel with AI agents that text, call, qualify and book. In August 2026 the system booked 353 qualified appointments. It averages 200+ a month.",
+  "lead": "A US debt relief and credit repair company was losing leads that went quiet after three days. I rebuilt its follow-up in GoHighLevel with AI agents that text, call, qualify and book. In August 2026 the system booked 353 qualified appointments. It averages 200+ a month.",
   "featured": 1,
   "date": "2026-08",
   "period": "2026",
@@ -23,7 +23,7 @@
     {
       "h": "What was going wrong",
       "blocks": [
-        { "p": "The company was spending money on leads from several sources, and its own team took the consultations. In between sat a couple of basic automations and no AI." },
+        { "p": "Leads came in from several sources, and the company's own team took the consultations. In between sat a couple of basic automations and no AI." },
         { "p": "Before building anything, I looked at where leads were being lost. There were three places." },
         { "list": [
           "**Follow-up ended too early.** After about three days, a lead who wasn't ready was never contacted again in a planned way.",
@@ -63,7 +63,7 @@
       "blocks": [
         { "list": [
           "**Keep improving the first touch.** I kept refining the opening follow-up with the client after launch, because it's the first thing every lead sees.",
-          "**Fit the team, not the tool.** His team already managed leads well in Zoho, so I synced new and booked leads there, under the right appointment owner, instead of moving them.",
+          "**Fit the team, not the tool.** The client's team already managed leads well in Zoho, so I synced new and booked leads there, under the right appointment owner, instead of moving them.",
           "**Be open about compliance.** Texting about debt relief is heavily restricted. We explained the business, the lead sources and the opt-in to Twilio openly, and the campaign was approved."
         ] }
       ]
